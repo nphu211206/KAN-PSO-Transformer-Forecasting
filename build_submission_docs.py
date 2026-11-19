@@ -136,7 +136,7 @@ def create_cover_letter():
          "wavelets with softplus-bounded dilations (\u03c3 > 0) provide smooth C\u221e analytic gradients over \u211d."),
         ("Invertible RevIN with Detached Statistics: ",
          "Detached instance moments combined with clamped safe affine scaling (\u03b5_\u03b3 = 10\u207b\u2074) prevent autograd "
-         "leakage and inverse scaling singularities; omitting RevIN triggers a +59.40% MSE explosion under regime shift."),
+         "leakage and inverse scaling singularities; omitting RevIN increases MSE by +59.40% under regime shift."),
         ("Clerc-Constrained Leak-Free CLPSO: ",
          "Governed by Maurice Clerc's constriction factor (\u03c7 = 0.72984, \u03c6 = 4.1) over an 85/15 isolated training "
          "surrogate proxy (\u2264 8,640 timestamps), CLPSO tunes the 4D vector (\u03c9\u2080, log s, log \u03b1, log\u2081\u2080 \u03b7) "
@@ -172,11 +172,11 @@ def create_cover_letter():
          "Reduces MSE by 13.22% on average over co-evaluated DLinear across all 16 settings (up to +49.92% on "
          "ETTh1 L=96, H=720; 0.0587 \u00b1 0.0010 at L=96, H=96; 0.0548 \u00b1 0.0045 at L=336, H=96), achieving "
          "0.1312 / 0.2774 global MSE/MAE vs. DLinear (0.1568 / 0.3025), PatchTST Lite (0.1386 / 0.2853), and "
-         "B-Spline KAN (0.1322 / 0.2803), while outperforming NLinear on 5/8 volatile ETTh2 configurations."),
+         "B-Spline KAN (0.1322 / 0.2803), while achieving lower error than NLinear on 5 of 8 non-stationary ETTh2 configurations."),
         ("Wilcoxon\u2013Holm Significance: ",
-         "Exact two-sided Wilcoxon signed-rank testing verifies significant superiority over DLinear "
+         "Exact two-sided Wilcoxon signed-rank testing verifies statistically significant improvements over DLinear "
          "(W\u207a = 125.0, W\u207b = 11.0, z = +2.947, p_exact = 1.68\u00d710\u207b\u00b3, p_asymp = 3.20\u00d710\u207b\u00b3, Holm p_adj = 0.0084 < 0.01; "
-         "14/0/2 wins) and PatchTST Lite (12/0/4 wins, +4.14% gain, p_exact = 0.0290 < 0.05, Holm p_adj = 0.1160)."),
+         "lower error on 14 of 16 settings) and PatchTST Lite (lower error on 12 of 16 settings, +4.14% gain, p_exact = 0.0290 < 0.05, Holm p_adj = 0.1160)."),
         ("Edge-Embedded Resource Footprint: ",
          "Contains 49.8K\u2013800.7K parameters, uses 0.050\u20130.122 MB inference VRAM (B=1; 16.041\u201334.763 MB training "
          "VRAM), and sustains 3.61\u20133.88 ms synchronized T4 GPU inference latency."),
