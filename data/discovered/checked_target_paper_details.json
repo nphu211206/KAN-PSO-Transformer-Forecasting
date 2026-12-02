@@ -1,0 +1,199 @@
+{
+  "10.1109/tpwrd.2026.3748754": {
+    "id": "p3",
+    "title": "Data-Intensive Capacity Assessment and Overload Risk Mitigation of Distribution Transformers Under High Renewable Integration",
+    "year": 2026,
+    "journal": "IEEE Transactions on Power Delivery",
+    "doi": "10.1109/tpwrd.2026.3748754",
+    "authors": [
+      "Ahmet Aks\u00f6z",
+      "Mustafa \u015eeker",
+      "\u0130brahim \u015eafak"
+    ],
+    "institutions": [
+      "Sivas Cumhuriyet \u00dcniversitesi",
+      "Kayseri \u00dcniversitesi"
+    ],
+    "is_oa": false,
+    "oa_url": null,
+    "landing_page_url": "https://doi.org/10.1109/tpwrd.2026.3748754"
+  },
+  "10.1109/tpwrd.2022.3145003": {
+    "id": "p17",
+    "title": "Dynamic Thermal Model for Oil Directed Air Forced Power Transformers With Cooling Stage Representation",
+    "year": 2022,
+    "journal": "IEEE Transactions on Power Delivery",
+    "doi": "10.1109/tpwrd.2022.3145003",
+    "authors": [
+      "Luc Paulhiac",
+      "R\u00e9mi Desquiens"
+    ],
+    "institutions": [
+      "\u00c9lectricit\u00e9 de France (France)",
+      "EDF Lab Paris-Saclay (France)"
+    ],
+    "is_oa": false,
+    "oa_url": null,
+    "landing_page_url": "https://doi.org/10.1109/tpwrd.2022.3145003"
+  },
+  "10.1109/tpwrd.2022.3204333": {
+    "id": "p18",
+    "title": "Test and Analysis on Extended Temperature Rise of 110 kV Transformer Based on Distributed Temperature Sensing",
+    "year": 2022,
+    "journal": "IEEE Transactions on Power Delivery",
+    "doi": "10.1109/tpwrd.2022.3204333",
+    "authors": [
+      "Huan Li",
+      "Yunpeng Liu",
+      "Xinyu Zhuang",
+      "Hai Ping Xiao",
+      "Xiaozhou Fan",
+      "Jiaxue Wang",
+      "Xinye Li",
+      "Taofei Jiang"
+    ],
+    "institutions": [
+      "State Grid Nanjing Power Supply Company (China)",
+      "Harbin Institute of Technology",
+      "North China Electric Power University"
+    ],
+    "is_oa": false,
+    "oa_url": null,
+    "landing_page_url": "https://doi.org/10.1109/tpwrd.2022.3204333"
+  },
+  "10.1109/tpwrd.2021.3123957": {
+    "id": "p20",
+    "title": "Data Driven Transformer Thermal Model for Condition Monitoring",
+    "year": 2021,
+    "journal": "IEEE Transactions on Power Delivery",
+    "doi": "10.1109/tpwrd.2021.3123957",
+    "authors": [
+      "Atip Doolgindachbaporn",
+      "George Callender",
+      "Paul L. Lewin",
+      "Edward Simonson",
+      "Gordon Wilson"
+    ],
+    "institutions": [
+      "National Grid (United Kingdom)",
+      "University of Southampton"
+    ],
+    "is_oa": false,
+    "oa_url": null,
+    "landing_page_url": "https://doi.org/10.1109/tpwrd.2021.3123957"
+  },
+  "10.1016/j.epsr.2022.108447": {
+    "id": "p1",
+    "title": "Physics-informed neural networks for modelling power transformer\u2019s dynamic thermal behaviour",
+    "year": 2022,
+    "journal": "Electric Power Systems Research",
+    "doi": "10.1016/j.epsr.2022.108447",
+    "authors": [
+      "Federica Bragone",
+      "Kateryna Morozovska",
+      "Patrik Hilber",
+      "Tor Laneryd",
+      "Michele Luvisotto"
+    ],
+    "institutions": [
+      "Hitachi (Sweden)",
+      "KTH Royal Institute of Technology"
+    ],
+    "is_oa": true,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0378779622005855/pdf",
+    "landing_page_url": "https://doi.org/10.1016/j.epsr.2022.108447"
+  },
+  "10.3390/en19174224": {
+    "id": "p2",
+    "title": "Ambient Temperature-Dependent Parameterization of the IEC 60076-7 Top-Oil Thermal Model",
+    "year": 2026,
+    "journal": "Energies",
+    "doi": "10.3390/en19174224",
+    "authors": [
+      "Jo\u00e3o Pedro Da Costa Souza",
+      "Patrick Picher",
+      "Issouf Fofana",
+      "Arnaud Zinflou"
+    ],
+    "institutions": [
+      "Hydro-Qu\u00e9bec",
+      "Universit\u00e9 du Qu\u00e9bec \u00e0 Chicoutimi"
+    ],
+    "is_oa": true,
+    "oa_url": "https://doi.org/10.3390/en19174224",
+    "landing_page_url": "https://doi.org/10.3390/en19174224"
+  },
+  "10.1109/tpwrd.2020.2999822": {
+    "id": "p25",
+    "title": "Low-Cost Embedded Optical Sensing Systems For Distribution Transformer Monitoring",
+    "year": 2020,
+    "journal": "IEEE Transactions on Power Delivery",
+    "doi": "10.1109/tpwrd.2020.2999822",
+    "authors": [
+      "Ajay Raghavan",
+      "P. Kiesel",
+      "Mark Teepe",
+      "Fangzhou Cheng",
+      "Qiushu Chen",
+      "Todd Karin",
+      "Deokwoo Jung",
+      "Saman Mostafavi",
+      "Malcolm Smith",
+      "Robert Stinson",
+      "Bradley Kittrell",
+      "Jane Shin",
+      "Serena Blyth Lee",
+      "Nicholas LaCarrubba"
+    ],
+    "institutions": [
+      "General Electric (United States)",
+      "Consolidated Edison (United States)",
+      "Palo Alto Research Center"
+    ],
+    "is_oa": false,
+    "oa_url": null,
+    "landing_page_url": "https://doi.org/10.1109/tpwrd.2020.2999822"
+  },
+  "10.1016/j.rineng.2026.110645": {
+    "id": "tembo",
+    "title": "Data-driven vs traditional approaches to power transformer\u2019s top-oil temperature estimation",
+    "year": 2026,
+    "journal": "Results in Engineering",
+    "doi": "10.1016/j.rineng.2026.110645",
+    "authors": [
+      "Francis Tembo",
+      "Federica Bragone",
+      "Tor Laneryd",
+      "Matthieu Barreau",
+      "Kateryna Morozovska"
+    ],
+    "institutions": [
+      "Hitachi (Sweden)",
+      "Imperial College London",
+      "KTH Royal Institute of Technology"
+    ],
+    "is_oa": true,
+    "oa_url": "https://doi.org/10.1016/j.rineng.2026.110645",
+    "landing_page_url": "https://doi.org/10.1016/j.rineng.2026.110645"
+  },
+  "10.1016/j.ijepes.2021.107126": {
+    "id": "daminov",
+    "title": "Decentralized transactive energy management of multi-microgrid distribution systems based on ADMM",
+    "year": 2021,
+    "journal": "International Journal of Electrical Power & Energy Systems",
+    "doi": "10.1016/j.ijepes.2021.107126",
+    "authors": [
+      "Ali Rajaei",
+      "Sajjad Fattaheian\u2013Dehkordi",
+      "Mahmud Fotuhi\u2010Firuzabad",
+      "Moein Moeini\u2010Aghtaie"
+    ],
+    "institutions": [
+      "Aalto University",
+      "Sharif University of Technology"
+    ],
+    "is_oa": true,
+    "oa_url": "https://research.aalto.fi/files/64675901/ELEC_Rajaei_etal_Transactive_Energy_Management_IJEPES_2021_acceptedauthormanuscript.pdf",
+    "landing_page_url": "https://doi.org/10.1016/j.ijepes.2021.107126"
+  }
+}

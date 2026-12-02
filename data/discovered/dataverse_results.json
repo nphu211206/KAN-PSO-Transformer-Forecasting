@@ -1,0 +1,135 @@
+{
+  "doi:10.7910/DVN/SOMHXQ": {
+    "name": "High temperature FTIR data",
+    "global_id": "doi:10.7910/DVN/SOMHXQ",
+    "url": "https://doi.org/10.7910/DVN/SOMHXQ",
+    "pub_date": "2024-06-26T10:02:38Z",
+    "desc_snippet": "The statistical data in this document are all from the actual measurements of the members of the group, involving materials such as Al2O3, Ge, Nb, SiC, and a layer of TiN with a thickness of 200nm dep"
+  },
+  "doi:10.7910/DVN/QHPZOX": {
+    "name": "ED visits and temperature",
+    "global_id": "doi:10.7910/DVN/QHPZOX",
+    "url": "https://doi.org/10.7910/DVN/QHPZOX",
+    "pub_date": "2019-01-27T17:26:13Z",
+    "desc_snippet": "Emergency department visits and temperature for a selection of hospitals in the Netherlands, USA, Botswana, Pakistan, and Australia."
+  },
+  "doi:10.7910/DVN/WI6EWW": {
+    "name": "Emotional intelligence and counseling self-efficacy in Clinical Pastoral Education (CPE): Clinical education in healthcare chaplaincy dataset",
+    "global_id": "doi:10.7910/DVN/WI6EWW",
+    "url": "https://doi.org/10.7910/DVN/WI6EWW",
+    "pub_date": "2025-04-14T15:26:50Z",
+    "desc_snippet": "This research project aimed to investigate emotional intelligence (EI) and counseling self-efficacy (CSE) development among two types of Clinical Pastoral Education (CPE) participants: those enrolled "
+  },
+  "doi:10.7910/DVN/TWAF0Q": {
+    "name": "SSPT Library v1",
+    "global_id": "doi:10.7910/DVN/TWAF0Q",
+    "url": "https://doi.org/10.7910/DVN/TWAF0Q",
+    "pub_date": "2026-10-31T04:21:36Z",
+    "desc_snippet": "Version 1 of the SSPT library. Files are named as m(metallicity)_T(temperature)_ssp.npz, so that, e.g., a 20 K SSP at solar metallicity is m0200_T20_ssp.npz."
+  },
+  "doi:10.7910/DVN/9OV4YZ": {
+    "name": "SERCA-linked SR temperature oscillations in sinoatrial node cells",
+    "global_id": "doi:10.7910/DVN/9OV4YZ",
+    "url": "https://doi.org/10.7910/DVN/9OV4YZ",
+    "pub_date": "2026-11-18T15:02:27Z",
+    "desc_snippet": "Sets of experimental data from patch clamp recordings and Confocal imaging to examine SR-linked temperature in sinoatrial node cells from rabbit heart."
+  },
+  "doi:10.7910/DVN/27259": {
+    "name": "Next-generation sequencing of multiplexed transposon libraries constructed via phage-based transposition in Staphylococcus aureus",
+    "global_id": "doi:10.7910/DVN/27259",
+    "url": "https://doi.org/10.7910/DVN/27259",
+    "pub_date": "2015-02-05T00:00:00Z",
+    "desc_snippet": "Illumina sequencing data from Santiago et al."
+  },
+  "doi:10.7910/DVN/RLW9XI": {
+    "name": "Main project - Simulation and Model Training for \"Automatic Compressive Sensing of Shack-Hartmann Sensors based on Vision Transformer\"",
+    "global_id": "doi:10.7910/DVN/RLW9XI",
+    "url": "https://doi.org/10.7910/DVN/RLW9XI",
+    "pub_date": "2024-08-16T12:44:28Z",
+    "desc_snippet": "This dataset, referred to as the \"Main Project\", encompasses comprehensive simulation tools and model training resources developed for enhancing the comprehension and application of vision transformer"
+  },
+  "doi:10.7910/DVN/MKTWWQ": {
+    "name": "Embryo Development",
+    "global_id": "doi:10.7910/DVN/MKTWWQ",
+    "url": "https://doi.org/10.7910/DVN/MKTWWQ",
+    "pub_date": "2020-10-27T13:18:04Z",
+    "desc_snippet": "Mercenaria mercenaria embryonic and larval development following 48 h exposure to thermal and salinity stress in combination with crude oil, dispersant, or dispersed oil. Each embryo was individually "
+  },
+  "doi:10.7910/DVN/Q5KILY": {
+    "name": "Replication Data for: \"Make It Hot? How Food Temperature (Mis)Guides Product Judgments\"",
+    "global_id": "doi:10.7910/DVN/Q5KILY",
+    "url": "https://doi.org/10.7910/DVN/Q5KILY",
+    "pub_date": "2020-04-01T12:10:25Z",
+    "desc_snippet": "Replication for \"Make It Hot? How Food Temperature (Mis)Guides Product Judgments\""
+  },
+  "doi:10.7910/DVN/CEI6SY": {
+    "name": "Forming high temperature solder joints through liquid phase sintering of solder paste",
+    "global_id": "doi:10.7910/DVN/CEI6SY",
+    "url": "https://doi.org/10.7910/DVN/CEI6SY",
+    "pub_date": "2016-03-30T14:47:25Z",
+    "desc_snippet": "Eutectic lead-tin has been the solder of choice throughout the history of the electronics industry. Alternatives to this material are now being considered because of environmental concerns, as well as"
+  },
+  "doi:10.7910/DVN/28777": {
+    "name": "US Crude Oil Imports",
+    "global_id": "doi:10.7910/DVN/28777",
+    "url": "https://doi.org/10.7910/DVN/28777",
+    "pub_date": "2015-01-22T00:00:00Z",
+    "desc_snippet": "US Crude Oil Imports from 1973 to the Present"
+  },
+  "doi:10.7910/DVN/OP7JUL": {
+    "name": "The Jameel Index for Food Trade and Vulnerability: Methodological Framework",
+    "global_id": "doi:10.7910/DVN/OP7JUL",
+    "url": "https://doi.org/10.7910/DVN/OP7JUL",
+    "pub_date": "2025-02-02T02:32:51Z",
+    "desc_snippet": "This paper describes the Jameel Index for Food Trade and Vulnerability, a product of the Jameel Water and Food Systems Lab and the FACT Alliance at MIT."
+  },
+  "doi:10.7910/DVN/UNM2S7": {
+    "name": "Chapter 5: The paradox of progress",
+    "global_id": "doi:10.7910/DVN/UNM2S7",
+    "url": "https://doi.org/10.7910/DVN/UNM2S7",
+    "pub_date": "2025-08-26T13:06:03Z",
+    "desc_snippet": "Chapter 5: The paradox of progress"
+  },
+  "doi:10.7910/DVN/JO4KUY": {
+    "name": "Chapter 6: A shifting political system",
+    "global_id": "doi:10.7910/DVN/JO4KUY",
+    "url": "https://doi.org/10.7910/DVN/JO4KUY",
+    "pub_date": "2025-08-26T13:06:51Z",
+    "desc_snippet": "Chapter 6: A shifting political system"
+  },
+  "doi:10.7910/DVN/0GROZS": {
+    "name": "Chapter 9: October 18, 2019",
+    "global_id": "doi:10.7910/DVN/0GROZS",
+    "url": "https://doi.org/10.7910/DVN/0GROZS",
+    "pub_date": "2025-08-26T13:09:12Z",
+    "desc_snippet": "Chapter 9: October 18, 2019"
+  },
+  "doi:10.7910/DVN/9MM5JG": {
+    "name": "Chapter 7: The erosion of voter-party linkages and representation backsliding",
+    "global_id": "doi:10.7910/DVN/9MM5JG",
+    "url": "https://doi.org/10.7910/DVN/9MM5JG",
+    "pub_date": "2025-08-26T13:13:26Z",
+    "desc_snippet": "Chapter 7: The erosion of voter-party linkages and representation backsliding"
+  },
+  "doi:10.7910/DVN/S6243I": {
+    "name": "Chapter 16: The (second) constitutional council",
+    "global_id": "doi:10.7910/DVN/S6243I",
+    "url": "https://doi.org/10.7910/DVN/S6243I",
+    "pub_date": "2025-08-26T13:12:34Z",
+    "desc_snippet": "Chapter 16: The second constitutional council"
+  },
+  "doi:10.7910/DVN/JCFVYX": {
+    "name": "Chapter 12: The (first) constitutional convention",
+    "global_id": "doi:10.7910/DVN/JCFVYX",
+    "url": "https://doi.org/10.7910/DVN/JCFVYX",
+    "pub_date": "2025-08-26T13:12:57Z",
+    "desc_snippet": "Chapter 12: The first constitutional convention"
+  },
+  "doi:10.7910/DVN/NRRSIX": {
+    "name": "Chapter 15: From instability to realignment",
+    "global_id": "doi:10.7910/DVN/NRRSIX",
+    "url": "https://doi.org/10.7910/DVN/NRRSIX",
+    "pub_date": "2025-08-26T13:11:28Z",
+    "desc_snippet": "Chapter 15: From instability to realignment"
+  }
+}

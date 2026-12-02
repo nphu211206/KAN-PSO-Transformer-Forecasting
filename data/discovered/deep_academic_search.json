@@ -1,0 +1,502 @@
+{
+  "ieee_dataport": [],
+  "mendeley": [],
+  "zenodo": [
+    {
+      "id": 24157142,
+      "title": "TFT-AR: A temporal fusion transformer with autoregressive error correction for daily multi-step forecasting of water temperature downstream of large reservoirs",
+      "doi": "10.5281/zenodo.24157142",
+      "pub_date": "2026-11-12",
+      "files": []
+    },
+    {
+      "id": 23970069,
+      "title": "TRANSFORMER NAMEPLATES AS IN-SCENE REFERENCES FOR CORRECTING INFRARED SURVEYS OF SUBSTATION STATION SERVICE EQUIPMENT",
+      "doi": "10.67620/sai.510a0003",
+      "pub_date": "2026-11-05",
+      "files": [
+        "A-3.pdf"
+      ]
+    },
+    {
+      "id": 23893428,
+      "title": "Enhancement of Electrical Breakdown Voltage Properties of Transformer Oil Using Nano Particles",
+      "doi": "10.5281/zenodo.23893428",
+      "pub_date": "2019-12-30",
+      "files": [
+        "SHISRRJ19266.pdf"
+      ]
+    },
+    {
+      "id": 23654093,
+      "title": "Code and data for: Design of a six-point cascaded fibre Bragg grating array for transformer hot-spot monitoring",
+      "doi": "10.5281/zenodo.23654093",
+      "pub_date": "2026-10-26",
+      "files": [
+        "Supplementary_Code_and_Data.zip"
+      ]
+    },
+    {
+      "id": 23542051,
+      "title": "The Transformer as a Constrained Equilibrium: A Lattice of Protections for Adaptive Sequence Mixing, and Where the Room Is",
+      "doi": "10.5281/zenodo.23542051",
+      "pub_date": "2026-10-21",
+      "files": [
+        "Bruce2026_The_Transformer_as_a_Constrained_Equilibrium_v1.0.pdf"
+      ]
+    },
+    {
+      "id": 23606709,
+      "title": "Spatiotemporal transformer imputation of gauge-rainfall records under sensor-network attrition: a climate-analytics evaluation of flood-threshold exceedance error propagation",
+      "doi": "10.5281/zenodo.23606709",
+      "pub_date": "2026-10-24",
+      "files": [
+        "article.pdf",
+        "article.docx"
+      ]
+    },
+    {
+      "id": 23480782,
+      "title": "Machine Learning Assisted Fuzzy Logic for HVDC Converter Transformer Health Monitoring",
+      "doi": "10.5281/zenodo.23480782",
+      "pub_date": "2026-10-19",
+      "files": [
+        "JIST_V1_I3_11.pdf"
+      ]
+    },
+    {
+      "id": 23395405,
+      "title": "BHRR (v1.0): A two-stage Transformer framework for image-based bias correction and high-resolution restoration of climate model temperature fields",
+      "doi": "10.5281/zenodo.23395405",
+      "pub_date": "2026-10-15",
+      "files": [
+        "utils.py",
+        "README.md",
+        "apply_bias_correction_production.py",
+        "vit_bc_tas.pth",
+        "inference.py",
+        "main.py",
+        "model.py",
+        "Rs2.py",
+        "run.ipynb",
+        "train.py"
+      ]
+    },
+    {
+      "id": 22225401,
+      "title": "Adaptive multimodal transformer for wildfire spread prediction  using feature-weighted attention",
+      "doi": "10.11591/eei.v15i4.11326",
+      "pub_date": "2026-08-01",
+      "files": [
+        "27 11326.pdf"
+      ]
+    },
+    {
+      "id": 21751115,
+      "title": "Automatic Transformer Load Sharing and Protection System Using Arduino for Reliable Power Distribution",
+      "doi": "10.5281/zenodo.21751115",
+      "pub_date": "2026-03-23",
+      "files": [
+        "IJSRMME261024"
+      ]
+    },
+    {
+      "id": 21731299,
+      "title": "Transformer Health Monitoring System",
+      "doi": "10.5281/zenodo.21731299",
+      "pub_date": "2018-05-08",
+      "files": [
+        "CSEIT1846192.pdf"
+      ]
+    },
+    {
+      "id": 21590544,
+      "title": "Monitoring of Transformer via Internet of Things Using GSM Technology",
+      "doi": "10.5281/zenodo.21590544",
+      "pub_date": "2018-04-30",
+      "files": [
+        "4111.pdf"
+      ]
+    },
+    {
+      "id": 21587712,
+      "title": "GSM Based Transformer Healthcare Monitoring and Protection",
+      "doi": "10.5281/zenodo.21587712",
+      "pub_date": "2019-04-06",
+      "files": [
+        "5755.pdf"
+      ]
+    },
+    {
+      "id": 21585842,
+      "title": "Real Time Monitoring of a Distribution Transformer based on IoT",
+      "doi": "10.5281/zenodo.21585842",
+      "pub_date": "2020-04-30",
+      "files": [
+        "6282.pdf"
+      ]
+    },
+    {
+      "id": 21579111,
+      "title": "Transformer Health Monitoring System",
+      "doi": "10.5281/zenodo.21579111",
+      "pub_date": "2025-08-06",
+      "files": [
+        "IJSRSET2512134"
+      ]
+    },
+    {
+      "id": 18744721,
+      "title": "Data Driven Model Agnostic Methodology for Transformers Top Oil Anomaly Detection",
+      "doi": "10.1109/ISGTEurope64741.2025.11305473",
+      "pub_date": "2025-12-30",
+      "files": [
+        "Data Driven Model Agnostic Methodology for Transformers Top Oil Anomaly Detection.pdf"
+      ]
+    },
+    {
+      "id": 5529374,
+      "title": "Analysis of thermal models to determine the loss of life of mineral oil immersed transformers",
+      "doi": "10.11591/eei.v10i5.3131",
+      "pub_date": "2021-10-01",
+      "files": [
+        "1 3131 1570616375 m16375-askari edit ari baru.pdf"
+      ]
+    },
+    {
+      "id": 3407220,
+      "title": "MANAGING A GREENHOUSE COMPLEX USING THE SYNERGETIC APPROACH AND NEURAL NETWORKS",
+      "doi": "10.15587/1729-4061.2019.176157",
+      "pub_date": "2019-08-31",
+      "files": [
+        "Managing a greenhouse complex using the synergetic approach and neural networks.pdf"
+      ]
+    },
+    {
+      "id": 1078309,
+      "title": "Transformer Top-Oil Temperature Modeling and Simulation",
+      "doi": "10.5281/zenodo.1078309",
+      "pub_date": "2008-10-26",
+      "files": [
+        "11986.pdf"
+      ]
+    },
+    {
+      "id": 1111867,
+      "title": "An Investigation on Hot-Spot Temperature Calculation Methods of Power Transformers",
+      "doi": "10.5281/zenodo.1111867",
+      "pub_date": "2016-01-01",
+      "files": [
+        "10003802.pdf"
+      ]
+    },
+    {
+      "id": 11195755,
+      "title": "Hotspot temperature analysis of distribution transformer under unbalanced harmonic loads using finite element method",
+      "doi": "10.11591/ijece.v14i2.pp1287-1298",
+      "pub_date": "2024-04-01",
+      "files": [
+        "v 10 33460 IJECE DB Y.pdf"
+      ]
+    },
+    {
+      "id": 10409577,
+      "title": "Grey-box modeling for hot-spot temperature prediction of oil-immersed transformers in power distribution networks",
+      "doi": "10.1016/j.segan.2023.101048",
+      "pub_date": "2023-06-15",
+      "files": [
+        "1-s2.0-S2352467723000565-main.pdf"
+      ]
+    },
+    {
+      "id": 7068491,
+      "title": "Method for assessing unevenness of cellulose insulation layers aging of power transformers winding",
+      "doi": "10.20998/2074-272X.2022.5.08",
+      "pub_date": "2022-09-07",
+      "files": [
+        "Method for assessing unevenness of cellulose insulation layers aging of power transformers winding.pdf"
+      ]
+    },
+    {
+      "id": 5681056,
+      "title": "Determination of temperature distribution on windings of oil transformer based on the laws of heat transfer",
+      "doi": "10.21303/2313-8416.2021.002140",
+      "pub_date": "2021-10-29",
+      "files": [
+        "Determination of temperature distribution on windings of oil transformer based on the laws of heat transfer.pdf"
+      ]
+    },
+    {
+      "id": 5529374,
+      "title": "Analysis of thermal models to determine the loss of life of mineral oil immersed transformers",
+      "doi": "10.11591/eei.v10i5.3131",
+      "pub_date": "2021-10-01",
+      "files": [
+        "1 3131 1570616375 m16375-askari edit ari baru.pdf"
+      ]
+    },
+    {
+      "id": 4133580,
+      "title": "Top oil heat distribution pattern of ONAN corn oil based transformer with presence of hot spot study using FEMM",
+      "doi": "10.11591/eei.v8i3.1602",
+      "pub_date": "2019-09-01",
+      "files": [
+        "03 1602.pdf"
+      ]
+    },
+    {
+      "id": 3591713,
+      "title": "A Review of Transformer Winding Hot Spot Temperature",
+      "doi": "10.5281/zenodo.3591713",
+      "pub_date": "2019-08-21",
+      "files": [
+        "370 A Review of Transformer Winding Hot Spot Temperature.pdf"
+      ]
+    },
+    {
+      "id": 3577405,
+      "title": "Hot Spot Temperature Analysis of Transformer using FEM on COMSOL",
+      "doi": "10.31142/ijtsrd11280",
+      "pub_date": "2018-04-17",
+      "files": [
+        "212 Hot Spot Temperature Analysis of Transformer using FEM on COMSOL.pdf"
+      ]
+    },
+    {
+      "id": 24520180,
+      "title": "Governed or Monitored: An Open Yardstick for Scoring Transformer Life-Extension Measures Against IEEE C57.91-2025",
+      "doi": "10.5281/zenodo.24520180",
+      "pub_date": "2026-11-25",
+      "files": [
+        "Delgado_Governed_or_Monitored_v1.0.pdf"
+      ]
+    },
+    {
+      "id": 23641864,
+      "title": "Sun-Aware Transformer Thermal Calculator",
+      "doi": "10.5281/zenodo.23641864",
+      "pub_date": "2026-10-25",
+      "files": [
+        "hani194a-svg/transformer-solar-thermal-v0.2.0.zip"
+      ]
+    },
+    {
+      "id": 21683371,
+      "title": "The Hidden Heat: Why AI Data Center Loads May Be Quietly Aging Your Transformers",
+      "doi": "10.5281/zenodo.21683371",
+      "pub_date": "2026-07-29",
+      "files": [
+        "Transformer Thermal Stress AI Datacenters.pdf"
+      ]
+    },
+    {
+      "id": 1078309,
+      "title": "Transformer Top-Oil Temperature Modeling and Simulation",
+      "doi": "10.5281/zenodo.1078309",
+      "pub_date": "2008-10-26",
+      "files": [
+        "11986.pdf"
+      ]
+    },
+    {
+      "id": 1111867,
+      "title": "An Investigation on Hot-Spot Temperature Calculation Methods of Power Transformers",
+      "doi": "10.5281/zenodo.1111867",
+      "pub_date": "2016-01-01",
+      "files": [
+        "10003802.pdf"
+      ]
+    }
+  ],
+  "figshare": [
+    {
+      "id": 32544672,
+      "title": "Flow and temperature distributions in a disc type winding-Part II: Natural cooling modes",
+      "doi": "",
+      "url": "https://repository.mmu.ac.uk/articles/journal_contribution/Flow_and_temperature_distributions_in_a_disc_type_winding-Part_II_Natural_cooling_modes/32544672",
+      "pub_date": "2026-06-02T11:40:35Z"
+    },
+    {
+      "id": 32485713,
+      "title": "An estimation method for real-time thermal capacity of traction transformers under unbalanced loads",
+      "doi": "",
+      "url": "https://repository.mmu.ac.uk/articles/journal_contribution/An_estimation_method_for_real-time_thermal_capacity_of_traction_transformers_under_unbalanced_loads/32485713",
+      "pub_date": "2026-05-28T18:44:47Z"
+    },
+    {
+      "id": 32457963,
+      "title": "Top-oil temperature modelling by calibrating oil time constant for an oil natural air natural distribution transformer",
+      "doi": "",
+      "url": "https://repository.mmu.ac.uk/articles/journal_contribution/Top-oil_temperature_modelling_by_calibrating_oil_time_constant_for_an_oil_natural_air_natural_distribution_transformer/32457963",
+      "pub_date": "2026-05-28T11:13:26Z"
+    },
+    {
+      "id": 31755271,
+      "title": "Impact of high PV penetration on distribution transformer insulation life",
+      "doi": "",
+      "url": "https://curate.curtin.edu.au/articles/journal_contribution/Impact_of_high_PV_penetration_on_distribution_transformer_insulation_life/31755271",
+      "pub_date": "2026-03-26T01:00:57Z"
+    },
+    {
+      "id": 28347779,
+      "title": "Micronized Sugar Beet Pulp Particles As Pickering Emulsifiers: Mechanism and Applications",
+      "doi": "10.25439/rmt.28347779",
+      "url": "https://research-repository.rmit.edu.au/articles/thesis/Micronized_Sugar_Beet_Pulp_Particles_As_Pickering_Emulsifiers_Mechanism_and_Applications/28347779",
+      "pub_date": "2025-02-05T05:25:12Z"
+    },
+    {
+      "id": 20440317,
+      "title": "Pyrolysis of Sugarcane\n(Saccharum officinarum L.) Leaves and\nCharacterization of Products",
+      "doi": "10.1021/acsomega.2c02076.s001",
+      "url": "https://acs.figshare.com/articles/journal_contribution/Pyrolysis_of_Sugarcane_Saccharum_officinarum_L_Leaves_and_Characterization_of_Products/20440317",
+      "pub_date": "2022-08-05T15:20:04Z"
+    },
+    {
+      "id": 16852777,
+      "title": "Multilevel\nSelf-Healing Characteristics of Smart Polymeric\nComposite Coatings",
+      "doi": "10.1021/acsami.1c14406.s001",
+      "url": "https://acs.figshare.com/articles/journal_contribution/Multilevel_Self-Healing_Characteristics_of_Smart_Polymeric_Composite_Coatings/16852777",
+      "pub_date": "2021-10-22T05:43:47Z"
+    },
+    {
+      "id": 13476902,
+      "title": "Effect of the Physicochemical Structure of Mudstone\non Readsorption Behavior of Water",
+      "doi": "10.1021/acs.energyfuels.0c03101.s001",
+      "url": "https://acs.figshare.com/articles/journal_contribution/Effect_of_the_Physicochemical_Structure_of_Mudstone_on_Readsorption_Behavior_of_Water/13476902",
+      "pub_date": "2020-12-22T15:35:57Z"
+    },
+    {
+      "id": 11848455,
+      "title": "Gas Transport Properties of Teflon AF2400/Ceramic\nComposite Hollow Fiber Membranes in Dissolved-Gas-in-Oil Extraction",
+      "doi": "10.1021/acs.iecr.9b06026.s001",
+      "url": "https://acs.figshare.com/articles/journal_contribution/Gas_Transport_Properties_of_Teflon_AF2400_Ceramic_Composite_Hollow_Fiber_Membranes_in_Dissolved-Gas-in-Oil_Extraction/11848455",
+      "pub_date": "2020-02-13T15:37:20Z"
+    },
+    {
+      "id": 9792974,
+      "title": "Effect of Aging in Nitrogen and Air on the Properties\nof Biocrude Produced by Hydrothermal Liquefaction of Spirulina",
+      "doi": "10.1021/acs.energyfuels.9b01846.s001",
+      "url": "https://acs.figshare.com/articles/journal_contribution/Effect_of_Aging_in_Nitrogen_and_Air_on_the_Properties_of_Biocrude_Produced_by_Hydrothermal_Liquefaction_of_Spirulina/9792974",
+      "pub_date": "2019-09-10T15:44:30Z"
+    },
+    {
+      "id": 13403891,
+      "title": "Impact of high PV penetration on distribution transformer insulation life",
+      "doi": "",
+      "url": "https://acquire.cqu.edu.au/articles/journal_contribution/Impact_of_high_PV_penetration_on_distribution_transformer_insulation_life/13403891",
+      "pub_date": "2017-12-06T00:00:00Z"
+    },
+    {
+      "id": 9243086,
+      "title": "Structured microparticles with tailored properties produced by membrane emulsification",
+      "doi": "",
+      "url": "https://repository.lboro.ac.uk/articles/journal_contribution/Structured_microparticles_with_tailored_properties_produced_by_membrane_emulsification/9243086",
+      "pub_date": "2015-09-29T13:16:37Z"
+    },
+    {
+      "id": 34904975,
+      "title": "Deciphering Hot-Carrier\nEffects on Multiple Elementary\nSteps in Ammonia Decomposition",
+      "doi": "10.1021/jacs.6c14152.s001",
+      "url": "https://acs.figshare.com/articles/journal_contribution/Deciphering_Hot-Carrier_Effects_on_Multiple_Elementary_Steps_in_Ammonia_Decomposition/34904975",
+      "pub_date": "2026-11-03T19:09:06Z"
+    },
+    {
+      "id": 34887085,
+      "title": "Visualizing\nKinetic Control and Thermodynamic Selection\nin Nanocluster Structural Evolution",
+      "doi": "10.1021/acsnano.6c15817.s001",
+      "url": "https://acs.figshare.com/articles/journal_contribution/Visualizing_Kinetic_Control_and_Thermodynamic_Selection_in_Nanocluster_Structural_Evolution/34887085",
+      "pub_date": "2026-11-02T15:04:51Z"
+    },
+    {
+      "id": 34716145,
+      "title": "Crack-free laser powder bed fusion processing and stress-assisted phase transformations during high-temperature creep of Al<sub>85</sub>Cu<sub>5</sub>Li<sub>4</sub>Mg<sub>3</sub>Zn<sub>3</sub> lightweight Al-based entropy alloy",
+      "doi": "10.6084/m9.figshare.34716145.v1",
+      "url": "https://tandf.figshare.com/articles/journal_contribution/Crack-free_laser_powder_bed_fusion_processing_and_stress-assisted_phase_transformations_during_high-temperature_creep_of_Al_sub_85_sub_Cu_sub_5_sub_Li_sub_4_sub_Mg_sub_3_sub_Zn_sub_3_sub_lightweight_Al-based_entropy_alloy/34716145",
+      "pub_date": "2026-10-20T16:38:57Z"
+    },
+    {
+      "id": 34679508,
+      "title": "Process development using oscillatory baffled mesoreactors",
+      "doi": "",
+      "url": "https://outputs.ncl.ac.uk/articles/thesis/Process_development_using_oscillatory_baffled_mesoreactors/34679508",
+      "pub_date": "2026-10-17T23:22:39Z"
+    },
+    {
+      "id": 34679334,
+      "title": "An evaluation of dynamic thermal ratings for load accommodation in power distribution networks",
+      "doi": "",
+      "url": "https://outputs.ncl.ac.uk/articles/thesis/An_evaluation_of_dynamic_thermal_ratings_for_load_accommodation_in_power_distribution_networks/34679334",
+      "pub_date": "2026-10-17T23:19:20Z"
+    },
+    {
+      "id": 34545039,
+      "title": "Comparative safety analysis of current and next-generation battery technologies",
+      "doi": "10.25405/ncl.34545039.v1",
+      "url": "https://outputs.ncl.ac.uk/articles/journal_contribution/Comparative_safety_analysis_of_current_and_next-generation_battery_technologies/34545039",
+      "pub_date": "2026-10-15T14:46:34Z"
+    },
+    {
+      "id": 34503354,
+      "title": "Enhancing Hygrothermal Performance in Multi-Zone Constructions through Phase Change Material Integration",
+      "doi": "10.25405/ncl.34503354.v1",
+      "url": "https://outputs.ncl.ac.uk/articles/journal_contribution/Enhancing_Hygrothermal_Performance_in_Multi-Zone_Constructions_through_Phase_Change_Material_Integration/34503354",
+      "pub_date": "2026-10-14T14:31:13Z"
+    },
+    {
+      "id": 34393680,
+      "title": "Chance-Constrained Optimization for Multi-Energy Hub System with Dynamic Thermal Rating",
+      "doi": "10.25405/ncl.34393680.v1",
+      "url": "https://outputs.ncl.ac.uk/articles/conference_contribution/Chance-Constrained_Optimization_for_Multi-Energy_Hub_System_with_Dynamic_Thermal_Rating/34393680",
+      "pub_date": "2026-10-13T00:03:47Z"
+    },
+    {
+      "id": 32862617,
+      "title": "Transmission Electron Microscopy Study of Domains in Ferroelectrics",
+      "doi": "10.17034/32862617.v1",
+      "url": "https://orr.qub.ac.uk/articles/thesis/Transmission_Electron_Microscopy_Study_of_Domains_in_Ferroelectrics/32862617",
+      "pub_date": "2026-10-01T16:06:56Z"
+    },
+    {
+      "id": 33836365,
+      "title": "Uneven degradation and condition monitoring of multi-chip power modules for wind turbines",
+      "doi": "10.82444/warw.33836365",
+      "url": "https://figshare.warwick.ac.uk/articles/thesis/Uneven_degradation_and_condition_monitoring_of_multi-chip_power_modules_for_wind_turbines/33836365",
+      "pub_date": "2026-09-16T09:16:00Z"
+    },
+    {
+      "id": 33416379,
+      "title": "Thermally Regulated\nAl Coordination in Layered Double\nHydroxide-Derived Oxides for Enhanced Nitrate Loading and Slow Release",
+      "doi": "10.1021/acs.langmuir.6c03742.s001",
+      "url": "https://acs.figshare.com/articles/journal_contribution/Thermally_Regulated_Al_Coordination_in_Layered_Double_Hydroxide-Derived_Oxides_for_Enhanced_Nitrate_Loading_and_Slow_Release/33416379",
+      "pub_date": "2026-09-02T13:05:49Z"
+    },
+    {
+      "id": 33342352,
+      "title": "Dehydration-Induced\n\u03b4\u2011to\u2011\u03b2\nPhase Transformation in Vanadium Bronzes: Enabling High-Rate Lithium\nStorage via Morphology and Redox Modulation",
+      "doi": "10.1021/acs.chemmater.6c00287.s001",
+      "url": "https://acs.figshare.com/articles/journal_contribution/Dehydration-Induced_to_Phase_Transformation_in_Vanadium_Bronzes_Enabling_High-Rate_Lithium_Storage_via_Morphology_and_Redox_Modulation/33342352",
+      "pub_date": "2026-08-26T17:10:37Z"
+    },
+    {
+      "id": 33322668,
+      "title": "Developing Operando Spectrometric Techniques to Elucidate Room-Temperature Electrocatalytic Transformations",
+      "doi": "10.25394/PGS.33322668.v1",
+      "url": "https://hammer.purdue.edu/articles/thesis/Developing_Operando_Spectrometric_Techniques_to_Elucidate_Room-Temperature_Electrocatalytic_Transformations/33322668",
+      "pub_date": "2026-08-24T18:40:14Z"
+    },
+    {
+      "id": 33280019,
+      "title": "Carboxylic Acid-Cured Epoxidised Soybean Oil under\nCatalyst-Free Conditions: Kinetics and Sustainable Packaging Potential",
+      "doi": "10.1021/acsomega.5c11969.s001",
+      "url": "https://acs.figshare.com/articles/journal_contribution/Carboxylic_Acid-Cured_Epoxidised_Soybean_Oil_under_Catalyst-Free_Conditions_Kinetics_and_Sustainable_Packaging_Potential/33280019",
+      "pub_date": "2026-08-18T16:46:17Z"
+    },
+    {
+      "id": 33065781,
+      "title": "Impact of Permeability\nof Triply Periodic Minimal\nSurface-Based Substrates on Multiwalled Carbon Nanotube Growth",
+      "doi": "10.1021/acs.iecr.6c01128.s001",
+      "url": "https://acs.figshare.com/articles/journal_contribution/Impact_of_Permeability_of_Triply_Periodic_Minimal_Surface-Based_Substrates_on_Multiwalled_Carbon_Nanotube_Growth/33065781",
+      "pub_date": "2026-07-22T23:46:18Z"
+    }
+  ]
+}

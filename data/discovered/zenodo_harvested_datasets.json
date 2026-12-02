@@ -1,0 +1,804 @@
+[
+  {
+    "id": 19439517,
+    "title": "YacineBelHadj/operational_state_from_autoencoder: operational_state_from_autoencoder_WES",
+    "doi": "10.5281/zenodo.19439517",
+    "pub_date": "2026-04-06",
+    "data_files": [
+      {
+        "name": "YacineBelHadj/operational_state_from_autoencoder-v1.0.1.zip",
+        "size": 315179,
+        "link": "https://zenodo.org/api/records/19439517/files/YacineBelHadj/operational_state_from_autoencoder-v1.0.1.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>This release accompanies the submission to Wind Energy Science (WES).</p> <p>This repository provides an implementation for wind turbine operational state identification using deep learning autoencoders. The codebase transforms earlier notebook-based research into a maintainable and reproducible framework built on PyTorch and PyTorch Lightning.</p> <p>What's included Data processing pipelines f",
+    "url": "https://zenodo.org/records/19439517"
+  },
+  {
+    "id": 18471709,
+    "title": "Graph Neural Networks for SCADA data imputation",
+    "doi": "10.5281/zenodo.18471709",
+    "pub_date": "2026-02-03",
+    "data_files": [
+      {
+        "name": "farmnet-v1.0.0.tar.gz",
+        "size": 27535360,
+        "link": "https://zenodo.org/api/records/18471709/files/farmnet-v1.0.0.tar.gz/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Graph Neural Network models for SCADA data imputation. This is part of the project&nbsp;<a href=\"https://data.snf.ch/grants/grant/228975\">Data imputation for SCADA data using Graph Neural Networks and Transfer Learning.</a></p> <p><a href=\"https://doi.org/10.5281/zenodo.18430474\">FarmGATv2 model weights</a> were made available separately.&nbsp;</p>",
+    "url": "https://zenodo.org/records/18471709"
+  },
+  {
+    "id": 20927130,
+    "title": "MV/LV Transformer Station Load Measurements \u2014 Slovenian pilot site network (STREAM Project, 2025)",
+    "doi": "10.5281/zenodo.20927130",
+    "pub_date": "2026-06-26",
+    "data_files": [
+      {
+        "name": "control_measurements_Q_2025.csv",
+        "size": 3978067,
+        "link": "https://zenodo.org/api/records/20927130/files/control_measurements_Q_2025.csv/content"
+      },
+      {
+        "name": "control_measurements_P_2025.csv",
+        "size": 3505062,
+        "link": "https://zenodo.org/api/records/20927130/files/control_measurements_P_2025.csv/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>This dataset contains active power (P) and reactive power (Q) measurements recorded at MV/LV (20/0.4 kV) transformer stations in the Ajdov&scaron;\u010dina distribution network in western Slovenia. The measurements were collected as part of the STREAM project (Horizon Europe, Grant Agreement No. 101069681).</p> <p>The dataset covers the year 2025 at 15-minute resolution. All timestamps are in UTC (U",
+    "url": "https://zenodo.org/records/20927130"
+  },
+  {
+    "id": 21793212,
+    "title": "Supplementary data and analytical materials for \"Open regulatory data for transformer-level distributed-PV screening: Evidence and governance implications from Chile\"",
+    "doi": "10.5281/zenodo.21793212",
+    "pub_date": "2026-08-05",
+    "data_files": [
+      {
+        "name": "Supplementary_S1_a_ENEL.xlsx",
+        "size": 25632948,
+        "link": "https://zenodo.org/api/records/21793212/files/Supplementary_S1_a_ENEL.xlsx/content"
+      },
+      {
+        "name": "Supplementary_S1_b_CGE.xlsx",
+        "size": 17217223,
+        "link": "https://zenodo.org/api/records/21793212/files/Supplementary_S1_b_CGE.xlsx/content"
+      },
+      {
+        "name": "Supplementary_S1.xlsx",
+        "size": 42054128,
+        "link": "https://zenodo.org/api/records/21793212/files/Supplementary_S1.xlsx/content"
+      },
+      {
+        "name": "Supplementary_S2_b_CGE.xlsx",
+        "size": 11005841,
+        "link": "https://zenodo.org/api/records/21793212/files/Supplementary_S2_b_CGE.xlsx/content"
+      },
+      {
+        "name": "Supplementary_S2_a_ENEL.xlsx",
+        "size": 15095171,
+        "link": "https://zenodo.org/api/records/21793212/files/Supplementary_S2_a_ENEL.xlsx/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>This repository contains the processed transformer-level datasets for ENEL and CGE, methodological documentation, scenario outputs, supplementary analyses, and reproducible materials supporting the manuscript \"Open regulatory data for transformer-level distributed-PV screening: Evidence and governance implications from Chile\". The repository allows replication of the analytical workflow, includ",
+    "url": "https://zenodo.org/records/21793212"
+  },
+  {
+    "id": 21237184,
+    "title": "Aggregated Hourly Load and Generation Profiles for the Kurzeme Region, Latvia, 2025",
+    "doi": "10.5281/zenodo.21237184",
+    "pub_date": "2026-07-07",
+    "data_files": [
+      {
+        "name": "Kurzeme_LV_summary_active_reactive_2025.xlsx",
+        "size": 445396,
+        "link": "https://zenodo.org/api/records/21237184/files/Kurzeme_LV_summary_active_reactive_2025.xlsx/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>This dataset provides aggregated hourly electrical load and generation profiles for the Kurzeme region of Latvia for the year 2025. The Kurzeme region is a western region of Latvia located along the Baltic Sea coast, characterised by a mixed urban, rural and coastal energy demand profile and increasing integration of renewable energy generation. The dataset is based on measurements from 17 tran",
+    "url": "https://zenodo.org/records/21237184"
+  },
+  {
+    "id": 14880966,
+    "title": "Global High Voltage Solid State Transformer Market 2025 To 2034",
+    "doi": "10.5281/zenodo.14880966",
+    "pub_date": "2024-05-18",
+    "data_files": [
+      {
+        "name": "Global High Voltage Solid State Transformer Market.csv",
+        "size": 608,
+        "link": "https://zenodo.org/api/records/14880966/files/Global%20High%20Voltage%20Solid%20State%20Transformer%20Market.csv/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>High Voltage Solid State Transformer Market Size, Trends and Insights By Type (Power Transformer, Distribution Transformer, Traction Transformer), By Stage (One Stage SST, Two Stage SST, Three Stage SST), By Application (Power Generation, Power Grid, Electric Vehicle Charging, Traction Locomotive, Others), and By Region - Global Industry Overview, Statistical Data, Competitive Analysis, Share, ",
+    "url": "https://zenodo.org/records/14880966"
+  },
+  {
+    "id": 14898216,
+    "title": "North America Solid State Transformer Market 2025 To 2034",
+    "doi": "10.5281/zenodo.14898216",
+    "pub_date": "2024-01-25",
+    "data_files": [
+      {
+        "name": "North America Solid State Transformer Market.csv",
+        "size": 544,
+        "link": "https://zenodo.org/api/records/14898216/files/North%20America%20Solid%20State%20Transformer%20Market.csv/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>North America Solid State Transformer Market Size, Trends and Insights By Type (Distribution Solid State Transformer, Power Solid State Transformer, Traction Solid State Transformer), By Component (Converters, High-frequency Transformers, Switches, Others), By Application (Alternative Power Generation, Electric Vehicle Charging Stations, Power Distribution, Traction Locomotives), By End-use (En",
+    "url": "https://zenodo.org/records/14898216"
+  },
+  {
+    "id": 6401308,
+    "title": "Daily load and flexibility profiles (2020) of the electricity transmission system from Portugal \u2013 ATTEST project",
+    "doi": "10.25747/gna2-mw65",
+    "pub_date": "2022-02-15",
+    "data_files": [
+      {
+        "name": "21---pttx2020.zip",
+        "size": 323196,
+        "link": "https://zenodo.org/api/records/6401308/files/21---pttx2020.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>This dataset was prepared under the framework of the ATTEST project, financed by the European Commission with grant number 864298. The dataset contains information about the full transmission test network of Portugal as in 2020. The grid topology has been anonymized and contains 304 nodes, 557 branches and 7 interconnections with Spain. It is operated at 400 kV, 220 kV and 150 kV. There are 270",
+    "url": "https://zenodo.org/records/6401308"
+  },
+  {
+    "id": 19672259,
+    "title": "Component level cable and transformer cost dataset for synthetic electric distribution system analysis",
+    "doi": "10.5281/zenodo.19672259",
+    "pub_date": "2026-04-20",
+    "data_files": [
+      {
+        "name": "Cable and Transformer Data- Clean Version - Cable.csv",
+        "size": 5973,
+        "link": "https://zenodo.org/api/records/19672259/files/Cable%20and%20Transformer%20Data-%20Clean%20Version%20-%20Cable.csv/content"
+      },
+      {
+        "name": "Cable and Transformer Data- Clean Version - Transformer.csv",
+        "size": 1780,
+        "link": "https://zenodo.org/api/records/19672259/files/Cable%20and%20Transformer%20Data-%20Clean%20Version%20-%20Transformer.csv/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>This dataset contains cleaned component level cost and technical specification data for power distribution cables and transformers. It includes separate CSV files for cables and transformers, with variables describing component characteristics and cost values. Missing cable and transformer costs are completed using interpolation methods developed in this study, including regression based estima",
+    "url": "https://zenodo.org/records/19672259"
+  },
+  {
+    "id": 22677633,
+    "title": "Code and Sample Data for Machine-Learning Post-Processing of Global MPAS-A Forecasts",
+    "doi": "10.5281/zenodo.22677633",
+    "pub_date": "2026-09-09",
+    "data_files": [
+      {
+        "name": "Training_scripts.zip",
+        "size": 95002,
+        "link": "https://zenodo.org/api/records/22677633/files/Training_scripts.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>This record provides source code and sample data for machine-learning post-processing of global MPAS-A forecasts using ERA5 as the reference. The code implements U-Net, Vision Transformer, Swin Transformer, and Elucidated Diffusion Model approaches for correcting 10-m winds and 2-m temperature at forecast lead times from 6 to 48 hours. The included MPAS-A and ERA5 Zarr samples demonstrate the r",
+    "url": "https://zenodo.org/records/22677633"
+  },
+  {
+    "id": 17085011,
+    "title": "Temperature measurements of transformer in R2D2 Greek substation",
+    "doi": "10.5281/zenodo.17085011",
+    "pub_date": "2025-09-09",
+    "data_files": [
+      {
+        "name": "temperatures_greek_substation.csv",
+        "size": 167740,
+        "link": "https://zenodo.org/api/records/17085011/files/temperatures_greek_substation.csv/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>This dataset contains a timeseries of thermal measurements of the Greek pilot transformer, covering different periods in 2024 and 2025.&nbsp;</p> <p>These data have been recorded using a thermal camera. The thermal measurements have been extracted from the individual fotograms.</p> <p>For each timestamp, the maximum, minimum and average temperature is provided (covering all the measurements sin",
+    "url": "https://zenodo.org/records/17085011"
+  },
+  {
+    "id": 7187451,
+    "title": "The Meltwater Pulse1A Triggered an Extreme Cooling Event: Evidence From Southern China. Meltwater Pulse Cooling Event (MCE). Winter temperature data during the last deglacial of Huguangyan Maar lake, Surface water temperature and seasonal diatom assemblage data of Huguangyan and Yunlong Lake.",
+    "doi": "10.5281/zenodo.7187451",
+    "pub_date": "2022-10-12",
+    "data_files": [
+      {
+        "name": "Dataset S1.xlsx",
+        "size": 10019,
+        "link": "https://zenodo.org/api/records/7187451/files/Dataset%20S1.xlsx/content"
+      },
+      {
+        "name": "Dataset S6.xlsx",
+        "size": 18539,
+        "link": "https://zenodo.org/api/records/7187451/files/Dataset%20S6.xlsx/content"
+      },
+      {
+        "name": "Dataset S5.xlsx",
+        "size": 91851,
+        "link": "https://zenodo.org/api/records/7187451/files/Dataset%20S5.xlsx/content"
+      },
+      {
+        "name": "Dataset S4.xlsx",
+        "size": 11479,
+        "link": "https://zenodo.org/api/records/7187451/files/Dataset%20S4.xlsx/content"
+      },
+      {
+        "name": "Dataset S3.xlsx",
+        "size": 101740,
+        "link": "https://zenodo.org/api/records/7187451/files/Dataset%20S3.xlsx/content"
+      },
+      {
+        "name": "Dataset S2.xlsx",
+        "size": 14631,
+        "link": "https://zenodo.org/api/records/7187451/files/Dataset%20S2.xlsx/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Here&nbsp;we present results of&nbsp;The lake averaged monthly mean surface water temperature over the period from September 2013 to August 2015 from Yunlong Tianchi Lake(YL)(25&deg;52.2&prime;N, 99&deg;16.8&prime;E, altitude: 2551 m a.s.l),&nbsp;southwestern China.&nbsp;The dataset include sediment trap main diatom percentages over the period from September 2013 to August 2015 from YL.&nbsp;La",
+    "url": "https://zenodo.org/records/7187451"
+  },
+  {
+    "id": 17223516,
+    "title": "Supporting data for thermomechanical modelling of clamping force in power transformer in operation",
+    "doi": "10.5281/zenodo.17223516",
+    "pub_date": "2025-09-29",
+    "data_files": [
+      {
+        "name": "Barug2025_sensordata.csv",
+        "size": 873041,
+        "link": "https://zenodo.org/api/records/17223516/files/Barug2025_sensordata.csv/content"
+      },
+      {
+        "name": "Barug2025_calculated.csv",
+        "size": 480949,
+        "link": "https://zenodo.org/api/records/17223516/files/Barug2025_calculated.csv/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Supporting data for paper on thermomechanical modelling of clamping force in transformers (to be published).<br>If you use this data in your work, please cite the paper once it is published.</p> <p>Dataset from on-line direct monitoring of transformer temperatures and clamping force for 2024 for 40 MVA ONAN transformer in operation in the south of Norway.&nbsp;<br>The dataset contains operating",
+    "url": "https://zenodo.org/records/17223516"
+  },
+  {
+    "id": 7033859,
+    "title": "CNN-LSTMs and Transformer RNNs for Sequential Data Prediction - COVID19 Case Study",
+    "doi": "10.5281/zenodo.7033859",
+    "pub_date": "2022-08-30",
+    "data_files": [
+      {
+        "name": "Compiled271121.csv",
+        "size": 47087,
+        "link": "https://zenodo.org/api/records/7033859/files/Compiled271121.csv/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>This is the code and data repository for deep learning research work. The python code is for LSTM, CNN and Transformer implementation using Keras framework. COVID19&nbsp; Data is extracted for approximate 600 days and used as a multivariate&nbsp;</p>",
+    "url": "https://zenodo.org/records/7033859"
+  },
+  {
+    "id": 8370625,
+    "title": "eolphd/transformer-forecasting: transformer-forecasting",
+    "doi": "10.5281/zenodo.8370625",
+    "pub_date": "2023-09-22",
+    "data_files": [
+      {
+        "name": "eolphd/transformer-forecasting-transformer-forecasting.zip",
+        "size": 45717759,
+        "link": "https://zenodo.org/api/records/8370625/files/eolphd/transformer-forecasting-transformer-forecasting.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Main code and modules of a transformer neural network for environmental time series forecasting, including input data used for test.  Orozco-L\u00f3pez and Kaplan \"Interpretable Transformer Neural Network Prediction of Diverse Environmental Time Series Using Weather Forecasts\"</p>",
+    "url": "https://zenodo.org/records/8370625"
+  },
+  {
+    "id": 10053730,
+    "title": "Scripts and datasets to \"Generating Robust Representations of Structures in OpenSSH Heap Dumps\"",
+    "doi": "10.5281/zenodo.10053730",
+    "pub_date": "2023-10-30",
+    "data_files": [
+      {
+        "name": "distilber_masking_heaps.zip",
+        "size": 247506351,
+        "link": "https://zenodo.org/api/records/10053730/files/distilber_masking_heaps.zip/content"
+      },
+      {
+        "name": "distilbert_class_heaps.zip",
+        "size": 247453338,
+        "link": "https://zenodo.org/api/records/10053730/files/distilbert_class_heaps.zip/content"
+      },
+      {
+        "name": "structs_train.zip",
+        "size": 101444443,
+        "link": "https://zenodo.org/api/records/10053730/files/structs_train.zip/content"
+      },
+      {
+        "name": "scripts.zip",
+        "size": 15462,
+        "link": "https://zenodo.org/api/records/10053730/files/scripts.zip/content"
+      },
+      {
+        "name": "structs_eval.zip",
+        "size": 17755413,
+        "link": "https://zenodo.org/api/records/10053730/files/structs_eval.zip/content"
+      },
+      {
+        "name": "embeddings_from_distilbert_masking_heaps.zip",
+        "size": 2729121239,
+        "link": "https://zenodo.org/api/records/10053730/files/embeddings_from_distilbert_masking_heaps.zip/content"
+      },
+      {
+        "name": "embeddings_from_distilbert_class_heaps.zip",
+        "size": 2724669862,
+        "link": "https://zenodo.org/api/records/10053730/files/embeddings_from_distilbert_class_heaps.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>These are all scripts for reproducibility of \"Generating Robust Representations of Structures in OpenSSH Heap Dumps\".</p><ul><li><strong>save_and_reduce_struct_dataset.py</strong> - Extract raw data structures from heap dumps dataset and label.</li><li><strong>masking_pretraining.py</strong> - Pre-Training with Masked Language Modeling of DistilBERT Transformer</li><li><strong>seq-class_finetun",
+    "url": "https://zenodo.org/records/10053730"
+  },
+  {
+    "id": 23654093,
+    "title": "Code and data for: Design of a six-point cascaded fibre Bragg grating array for transformer hot-spot monitoring",
+    "doi": "10.5281/zenodo.23654093",
+    "pub_date": "2026-10-26",
+    "data_files": [
+      {
+        "name": "Supplementary_Code_and_Data.zip",
+        "size": 1744667,
+        "link": "https://zenodo.org/api/records/23654093/files/Supplementary_Code_and_Data.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Python scripts and data that regenerate all figures and tables of the article 'Design of a six-point cascaded fibre Bragg grating array for transformer hot-spot monitoring: the effect of measured nonlinear thermal response on calibration, channel planning and accuracy'. Includes a transfer-matrix FBG model, textbook and measured-coefficient thermal models, peak estimators, Monte Carlo accuracy ",
+    "url": "https://zenodo.org/records/23654093"
+  },
+  {
+    "id": 18671058,
+    "title": "IISDIA  : An interpolation and anomaly detection algorithm especially adapted to cases where data is sparse (\u300830), clustered and/or uncertain",
+    "doi": "10.5281/zenodo.18671058",
+    "pub_date": "2026-02-17",
+    "data_files": [
+      {
+        "name": "iisdia_1.0.zip",
+        "size": 2246722,
+        "link": "https://zenodo.org/api/records/18671058/files/iisdia_1.0.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>A new method of interpolation and anomaly detection especially designed for sparse, clustered or imprecise environmental data (SIC). Such data cannot be processed by current state of the art spatial methods and models, including the most widely used, such as kriging. Indeed, the statistics obtained on SIC data (on the order of 5&ndash;30) do not allow us to define a covariance or to calibrate t",
+    "url": "https://zenodo.org/records/18671058"
+  },
+  {
+    "id": 4321588,
+    "title": "Spatial-temporal growth, distribution, and diffusion of marine microplastic research and national plastic policies",
+    "doi": "10.5061/dryad.47d7wm3c2",
+    "pub_date": "2020-12-14",
+    "data_files": [
+      {
+        "name": "MP_Papers_Dryad.xls",
+        "size": 419328,
+        "link": "https://zenodo.org/api/records/4321588/files/MP_Papers_Dryad.xls/content"
+      },
+      {
+        "name": "Plastic_Policies_Dryad.xls",
+        "size": 39424,
+        "link": "https://zenodo.org/api/records/4321588/files/Plastic_Policies_Dryad.xls/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Plastic accounts for 80% of material waste in the ocean. The field of marine microplastic research is relatively new and is growing rapidly, in terms of published papers as well as institutions and countries conducting research. To combat plastic pollution, there is sufficient evidence that policies can lead to reduced plastic production and consumption both locally and globally. We aim to unde",
+    "url": "https://zenodo.org/records/4321588"
+  },
+  {
+    "id": 5813527,
+    "title": "GIS Protocol for Multy-Scale Emerging Hot Spot Analysis",
+    "doi": "10.5281/zenodo.5813527",
+    "pub_date": "2022-01-02",
+    "data_files": [
+      {
+        "name": "Area1401.zip",
+        "size": 29836,
+        "link": "https://zenodo.org/api/records/5813527/files/Area1401.zip/content"
+      },
+      {
+        "name": "__Sites2022_v01.zip",
+        "size": 279053,
+        "link": "https://zenodo.org/api/records/5813527/files/__Sites2022_v01.zip/content"
+      }
+    ],
+    "pdf_files": [
+      "2022_EMA_GIS_Protocol_Zenodo.pdf"
+    ],
+    "description": "<p>This GIS protocol is primarily intended as supplementary material to the article (\u0160tular et al., 2022). The article contains important contextual information about its intended use. In short, this GIS protocol was developed for the purposes of archaeological regional analysis of spatial data. The data are provided elsewhere in spreadsheet format (\u0160tular et al., 2021). Data in GIS format are inc",
+    "url": "https://zenodo.org/records/5813527"
+  },
+  {
+    "id": 6506717,
+    "title": "Assessing changes in clusters of wildlife road mortalities after the construction wildlife mitigation structures",
+    "doi": "10.5061/dryad.qnk98sfhb",
+    "pub_date": "2022-04-29",
+    "data_files": [
+      {
+        "name": "WildlifeRoadMortalities_20191025.xlsx",
+        "size": 146622,
+        "link": "https://zenodo.org/api/records/6506717/files/WildlifeRoadMortalities_20191025.xlsx/content"
+      },
+      {
+        "name": "LandClassification_20191121.zip",
+        "size": 62793595,
+        "link": "https://zenodo.org/api/records/6506717/files/LandClassification_20191121.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Collisions with vehicles can be a major threat to wildlife populations, so wildlife mitigation structures, including exclusionary fencing and wildlife crossings, are often constructed. To assess mitigation structure effectiveness, it is useful to compare wildlife road mortalities (WRMs) before, during, and after mitigation structure construction; however, differences in survey methodologies may",
+    "url": "https://zenodo.org/records/6506717"
+  },
+  {
+    "id": 12509999,
+    "title": "Ildar-Daminov/Demand-response-coupled-with-DTR-of-transformers: First Release",
+    "doi": "10.5281/zenodo.12509999",
+    "pub_date": "2024-06-23",
+    "data_files": [
+      {
+        "name": "Ildar-Daminov/Demand-response-coupled-with-DTR-of-transformers-1.0.0.zip",
+        "size": 72919558,
+        "link": "https://zenodo.org/api/records/12509999/files/Ildar-Daminov/Demand-response-coupled-with-DTR-of-transformers-1.0.0.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "MATLAB code and data for the research article : I. Daminov, R. Rigo-Mariani, R. Caire, A. Prokhorov, M-C Alvarez-Herault, \"Demand Response Coupled with Dynamic Thermal Rating for Increased Transformer Reserve and Lifetime\" in Energies (IF: 2.702, Q2), 2021",
+    "url": "https://zenodo.org/records/12509999"
+  },
+  {
+    "id": 6830724,
+    "title": "Data and code - Improving Distributed PV Integration with Dynamic Thermal Rating of Power Distribution Equipment",
+    "doi": "10.5281/zenodo.6830724",
+    "pub_date": "2022-07-14",
+    "data_files": [
+      {
+        "name": "Yinxiao-Li/DTR-v1.0.1.zip",
+        "size": 51969608,
+        "link": "https://zenodo.org/api/records/6830724/files/Yinxiao-Li/DTR-v1.0.1.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Data and code - Improving Distributed PV Integration with Dynamic Thermal Rating of Power Distribution Equipment</p>  <p>In the folder of each case, there are 4 folders named&nbsp;<strong>code</strong>,&nbsp;<strong>weather_from_2011_to_2020</strong>,&nbsp;<strong>weather_2025</strong>&nbsp;and&nbsp;<strong>weather_2100</strong>.</p>  <p>The code folder includes the parameters of distribution s",
+    "url": "https://zenodo.org/records/6830724"
+  },
+  {
+    "id": 22904790,
+    "title": "Transformer Telemetry Integrity Audit",
+    "doi": "10.5281/zenodo.22904790",
+    "pub_date": "2026-09-22",
+    "data_files": [
+      {
+        "name": "MohamedMehery/transformer-telemetry-integrity-audit-v0.1.0.zip",
+        "size": 898229,
+        "link": "https://zenodo.org/api/records/22904790/files/MohamedMehery/transformer-telemetry-integrity-audit-v0.1.0.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "Transformer Telemetry Integrity Audit tools and documentation. Raw Kaggle dataset files are NOT included (gitignored; hashes/manifests only).",
+    "url": "https://zenodo.org/records/22904790"
+  },
+  {
+    "id": 7672262,
+    "title": "Data for: Movements and residency of fin whales (Balaenoptera physalus) in the California Current System",
+    "doi": "10.5061/dryad.pg4f4qrsr",
+    "pub_date": "2023-02-23",
+    "data_files": [
+      {
+        "name": "one-per-day.csv",
+        "size": 326496,
+        "link": "https://zenodo.org/api/records/7672262/files/one-per-day.csv/content"
+      },
+      {
+        "name": "one-per-region-year.csv",
+        "size": 202040,
+        "link": "https://zenodo.org/api/records/7672262/files/one-per-region-year.csv/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>This dataset represents the sighting histories of 932 individual fin whales (<em>Balaentoptera physalus</em>) photographed along the west coast of the continental United States and northern Mexico, 1987\u20132018. Because the fin whale is an endangered species, the sighting locations have been generalized. The full resolution sighting location data files and the R code used to conduct the analyses f",
+    "url": "https://zenodo.org/records/7672262"
+  },
+  {
+    "id": 6800385,
+    "title": "Dataset of code metrics",
+    "doi": "10.5281/zenodo.6800385",
+    "pub_date": "2022-07-05",
+    "data_files": [
+      {
+        "name": "OnlyTrivial_dt.csv",
+        "size": 51158315,
+        "link": "https://zenodo.org/api/records/6800385/files/OnlyTrivial_dt.csv/content"
+      },
+      {
+        "name": "OnlyNonTrivial_dt.csv",
+        "size": 115302000,
+        "link": "https://zenodo.org/api/records/6800385/files/OnlyNonTrivial_dt.csv/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Datasets based on software project code metrics.</p>",
+    "url": "https://zenodo.org/records/6800385"
+  },
+  {
+    "id": 7820168,
+    "title": "Dataset of code metrics - Extension",
+    "doi": "10.5281/zenodo.7820168",
+    "pub_date": "2023-04-12",
+    "data_files": [
+      {
+        "name": "Summary.xlsx",
+        "size": 42829,
+        "link": "https://zenodo.org/api/records/7820168/files/Summary.xlsx/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Dataset of code metrics</p>",
+    "url": "https://zenodo.org/records/7820168"
+  },
+  {
+    "id": 15080493,
+    "title": "data",
+    "doi": "10.5281/zenodo.15080493",
+    "pub_date": "2025-03-25",
+    "data_files": [
+      {
+        "name": "U_component_of_850hPa_wind.zip",
+        "size": 7755399643,
+        "link": "https://zenodo.org/api/records/15080493/files/U_component_of_850hPa_wind.zip/content"
+      },
+      {
+        "name": "U_component_of_200hPa_wind.zip",
+        "size": 7921535840,
+        "link": "https://zenodo.org/api/records/15080493/files/U_component_of_200hPa_wind.zip/content"
+      },
+      {
+        "name": "V_component_of_200hPa_wind.zip",
+        "size": 7061843306,
+        "link": "https://zenodo.org/api/records/15080493/files/V_component_of_200hPa_wind.zip/content"
+      },
+      {
+        "name": "V_component_of_850hPa_wind.zip",
+        "size": 6870122121,
+        "link": "https://zenodo.org/api/records/15080493/files/V_component_of_850hPa_wind.zip/content"
+      },
+      {
+        "name": "U_component_of_500hPa_wind.zip",
+        "size": 7763200883,
+        "link": "https://zenodo.org/api/records/15080493/files/U_component_of_500hPa_wind.zip/content"
+      },
+      {
+        "name": "Sea_Surface_Temperature.zip",
+        "size": 4167766623,
+        "link": "https://zenodo.org/api/records/15080493/files/Sea_Surface_Temperature.zip/content"
+      },
+      {
+        "name": "Tracked_Cyclone.zip",
+        "size": 54632308,
+        "link": "https://zenodo.org/api/records/15080493/files/Tracked_Cyclone.zip/content"
+      },
+      {
+        "name": "500_hPa_Vertical_velocity.zip",
+        "size": 4272710171,
+        "link": "https://zenodo.org/api/records/15080493/files/500_hPa_Vertical_velocity.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "",
+    "url": "https://zenodo.org/records/15080493"
+  },
+  {
+    "id": 7139754,
+    "title": "Orkut Dataset",
+    "doi": "10.5281/zenodo.7139754",
+    "pub_date": "2022-10-03",
+    "data_files": [
+      {
+        "name": "orkut.zip",
+        "size": 623982930,
+        "link": "https://zenodo.org/api/records/7139754/files/orkut.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Orkut Dataset</p>",
+    "url": "https://zenodo.org/records/7139754"
+  },
+  {
+    "id": 7134230,
+    "title": "Friendster Dataset",
+    "doi": "10.5281/zenodo.7134230",
+    "pub_date": "2022-10-02",
+    "data_files": [
+      {
+        "name": "friendster.zip",
+        "size": 12065648807,
+        "link": "https://zenodo.org/api/records/7134230/files/friendster.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Friendster Dataset</p>",
+    "url": "https://zenodo.org/records/7134230"
+  },
+  {
+    "id": 7139621,
+    "title": "Twitter Dataset",
+    "doi": "10.5281/zenodo.7139621",
+    "pub_date": "2022-10-03",
+    "data_files": [
+      {
+        "name": "twitter.zip",
+        "size": 3651096567,
+        "link": "https://zenodo.org/api/records/7139621/files/twitter.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Twitter Dataset</p>",
+    "url": "https://zenodo.org/records/7139621"
+  },
+  {
+    "id": 7139731,
+    "title": "LiveJournal Dataset",
+    "doi": "10.5281/zenodo.7139731",
+    "pub_date": "2022-10-03",
+    "data_files": [
+      {
+        "name": "livejournal.zip",
+        "size": 202942003,
+        "link": "https://zenodo.org/api/records/7139731/files/livejournal.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>LiveJournal Dataset</p>",
+    "url": "https://zenodo.org/records/7139731"
+  },
+  {
+    "id": 8417027,
+    "title": "Hydrological dataset of Selected Rivers in South Eastern Nigeria",
+    "doi": "10.5281/zenodo.8417027",
+    "pub_date": "2023-10-06",
+    "data_files": [
+      {
+        "name": "Rivers's Dataset.xlsx",
+        "size": 119785,
+        "link": "https://zenodo.org/api/records/8417027/files/Rivers's%20Dataset.xlsx/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>The dataset was obtained from NASA/MERRA-2, which spans from 1981-2019. The hydrological properties are&nbsp;relative humidity (H), atmospheric pressure (P), wind speed (S), rainfall (F), radiation (R), air temperature (Ta), earth-skin temperature (Ts), and discharge (Q).</p>",
+    "url": "https://zenodo.org/records/8417027"
+  },
+  {
+    "id": 7131715,
+    "title": "UK-Union Dataset",
+    "doi": "10.5281/zenodo.7131715",
+    "pub_date": "2022-10-01",
+    "data_files": [
+      {
+        "name": "uk-union.zip",
+        "size": 6103762463,
+        "link": "https://zenodo.org/api/records/7131715/files/uk-union.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>UK-Union Dataset</p>",
+    "url": "https://zenodo.org/records/7131715"
+  },
+  {
+    "id": 7119052,
+    "title": "Yahoo Dataset",
+    "doi": "10.5281/zenodo.7119052",
+    "pub_date": "2022-09-28",
+    "data_files": [
+      {
+        "name": "yahoo.zip",
+        "size": 10454576334,
+        "link": "https://zenodo.org/api/records/7119052/files/yahoo.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Yahoo Dataset</p>",
+    "url": "https://zenodo.org/records/7119052"
+  },
+  {
+    "id": 10870592,
+    "title": "Mashail8/Code-Smells: Code Smell Taxonomy Research Materials",
+    "doi": "10.5281/zenodo.10870592",
+    "pub_date": "2024-03-25",
+    "data_files": [
+      {
+        "name": "Mashail8/Code-Smells-Dataset.zip",
+        "size": 52077683,
+        "link": "https://zenodo.org/api/records/10870592/files/Mashail8/Code-Smells-Dataset.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>Code Smell Taxonomy Research Materials</p> <p>This repository contains the materials used in the research study &quot;A Novel Taxonomy to Capture Code Smells Caused by Refactoring&quot;.</p> <p>Contents</p> <p>\u2022 experiments_projects/ - ZIP file containing all experiment projects. Each experiment is a folder named after the smell relationship, e.g. Data Clumps_Extract Class_Lazy Class. Inside ar",
+    "url": "https://zenodo.org/records/10870592"
+  },
+  {
+    "id": 15172285,
+    "title": "VULTURE public dataset",
+    "doi": "10.5281/zenodo.15172285",
+    "pub_date": "2024",
+    "data_files": [
+      {
+        "name": "signature.zip",
+        "size": 13007051221,
+        "link": "https://zenodo.org/api/records/15172285/files/signature.zip/content"
+      },
+      {
+        "name": "aligned_patch_commits.zip",
+        "size": 85374145,
+        "link": "https://zenodo.org/api/records/15172285/files/aligned_patch_commits.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "<p>This is the public dataset for VULTURE</p> <p>the dataset is orgnized as following, can be used to detect 1-day&nbsp; vulnerabilities in the wild.</p> <ol> <li><strong>aligned_patch_commits.zip : </strong>dataset for LLM based commit mapping <ol> <li><strong>aligned_cpe</strong>: Each <code>&lt;product&gt;.json</code> file contains CVEs and related CPEs for the corresponding <code>&lt;product&g",
+    "url": "https://zenodo.org/records/15172285"
+  },
+  {
+    "id": 22700609,
+    "title": "Sediment Reference Dataset Source Processing Scripts",
+    "doi": "10.5281/zenodo.22700609",
+    "pub_date": "2026-09-11",
+    "data_files": [
+      {
+        "name": "jellywzx/Sed_data-v1.0.0.zip",
+        "size": 440796,
+        "link": "https://zenodo.org/api/records/22700609/files/jellywzx/Sed_data-v1.0.0.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "Python scripts and shared utilities for converting multi-source river sediment observations into CF-1.8 / ACDD-1.3 NetCDF products used by the sediment reference dataset workflow.",
+    "url": "https://zenodo.org/records/22700609"
+  },
+  {
+    "id": 22700611,
+    "title": "Sediment Reference Dataset data integration workflow",
+    "doi": "10.5281/zenodo.22700611",
+    "pub_date": "2026-09-11",
+    "data_files": [
+      {
+        "name": "jellywzx/sed_data_integration-v1.0.0.zip",
+        "size": 762072,
+        "link": "https://zenodo.org/api/records/22700611/files/jellywzx/sed_data_integration-v1.0.0.zip/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "Python workflow for building a basin-based sediment reference dataset from multi-source river sediment observations, including temporal resolution classification, upstream basin tracing, station clustering, NetCDF export, geospatial sidecars, and publication audit checks.",
+    "url": "https://zenodo.org/records/22700611"
+  },
+  {
+    "id": 23157550,
+    "title": "Immersive Technology in Forensic Psychology Context: A Literature Review and Risk-Mitigation Checklist",
+    "doi": "10.5281/zenodo.23157550",
+    "pub_date": "2026-10-05",
+    "data_files": [
+      {
+        "name": "Included papers in the review.xlsx",
+        "size": 33477,
+        "link": "https://zenodo.org/api/records/23157550/files/Included%20papers%20in%20the%20review.xlsx/content"
+      },
+      {
+        "name": "Selection process for the articles included.xlsx",
+        "size": 127845,
+        "link": "https://zenodo.org/api/records/23157550/files/Selection%20process%20for%20the%20articles%20included.xlsx/content"
+      }
+    ],
+    "pdf_files": [],
+    "description": "",
+    "url": "https://zenodo.org/records/23157550"
+  }
+]

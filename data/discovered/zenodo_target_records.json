@@ -1,0 +1,106 @@
+{
+  "23654093": {
+    "title": "Code and data for: Design of a six-point cascaded fibre Bragg grating array for transformer hot-spot monitoring",
+    "doi": "10.5281/zenodo.23654093",
+    "pub_date": "2026-10-26",
+    "description": "<p>Python scripts and data that regenerate all figures and tables of the article 'Design of a six-point cascaded fibre Bragg grating array for transformer hot-spot monitoring: the effect of measured nonlinear thermal response on calibration, channel planning and accuracy'. Includes a transfer-matrix FBG model, textbook and measured-coefficient thermal models, peak estimators, Monte Carlo accuracy analysis and an IEEE C57.91 transformer thermal model. Run python3 code/run_all.py (requires NumPy and Matplotlib).</p>",
+    "files": [
+      {
+        "name": "Supplementary_Code_and_Data.zip",
+        "size": 1744667,
+        "link": "https://zenodo.org/api/records/23654093/files/Supplementary_Code_and_Data.zip/content"
+      }
+    ]
+  },
+  "12509999": {
+    "title": "Ildar-Daminov/Demand-response-coupled-with-DTR-of-transformers: First Release",
+    "doi": "10.5281/zenodo.12509999",
+    "pub_date": "2024-06-23",
+    "description": "MATLAB code and data for the research article : I. Daminov, R. Rigo-Mariani, R. Caire, A. Prokhorov, M-C Alvarez-Herault, \"Demand Response Coupled with Dynamic Thermal Rating for Increased Transformer Reserve and Lifetime\" in Energies (IF: 2.702, Q2), 2021",
+    "files": [
+      {
+        "name": "Ildar-Daminov/Demand-response-coupled-with-DTR-of-transformers-1.0.0.zip",
+        "size": 72919558,
+        "link": "https://zenodo.org/api/records/12509999/files/Ildar-Daminov/Demand-response-coupled-with-DTR-of-transformers-1.0.0.zip/content"
+      }
+    ]
+  },
+  "12509818": {
+    "title": "Ildar-Daminov/Assessment_Dynamic_Thermal_Rating_of_Transformers: First release",
+    "doi": "10.5281/zenodo.12509818",
+    "pub_date": "2024-06-23",
+    "description": "MATLAB code and data for the article \ud83d\udccb: I. Daminov, A. Prokhorov, R. Caire, M-C Alvarez-Herault, \"Assessment of dynamic transformer rating, considering current and temperature limitations\" in International Journal of Electrical Power &amp; Energy Systems (IF: 3,588, Q1), 2021",
+    "files": [
+      {
+        "name": "Ildar-Daminov/Assessment_Dynamic_Thermal_Rating_of_Transformers-1.0.0.zip",
+        "size": 1892964,
+        "link": "https://zenodo.org/api/records/12509818/files/Ildar-Daminov/Assessment_Dynamic_Thermal_Rating_of_Transformers-1.0.0.zip/content"
+      }
+    ]
+  },
+  "10409577": {
+    "title": "Grey-box modeling for hot-spot temperature prediction of oil-immersed transformers in power distribution networks",
+    "doi": "10.1016/j.segan.2023.101048",
+    "pub_date": "2023-06-15",
+    "description": "<p><a title=\"Learn more about Power transformers from ScienceDirect's AI-generated Topic Pages\" href=\"https://www.sciencedirect.com/topics/engineering/power-transformer\">Power transformers</a>&nbsp;are one of the most costly assets in power grids. Due to increasing electricity demand and levels of&nbsp;<a title=\"Learn more about distributed generation from ScienceDirect's AI-generated Topic Pages\" href=\"https://www.sciencedirect.com/topics/engineering/distributed-power-generation\">distributed generation</a>, they are more and more often loaded above their rated limits. Transformer ratings are traditionally set as static limits, set in a controlled environment with conservative margins. Through dynamic transformer rating, the rating is instead adapted to the actual working conditions of the transformers. This can help distribution system operators (DSOs) to unlock unused capacity and postpone costly grid investments. To this end, real-time information of the transformer operating conditions, and in particular of its hot-spot and oil temperature, is required. This work proposes a grey-box model that can be used for online estimation and forecasting of the transformer temperature. It relies on a limited set of non-intrusive measurements and was developed using&nbsp;<a title=\"Learn more about experimental data from ScienceDirect's AI-generated Topic Pages\" href=\"https://www.sciencedirect.com/topics/mathematics/experimental-data\">experimental data</a> from a DSO in Jutland, Denmark. The thermal model has proven to be able to predict the temperature of the transformers with a high accuracy and low computational time, which is particularly relevant for online applications. With a six-hour prediction horizon the mean average error was 0.4&ndash;0.6&nbsp;&deg;C. By choosing a stochastic data-driven modeling approach we can also provide prediction intervals and account for the uncertainty.</p>",
+    "files": [
+      {
+        "name": "1-s2.0-S2352467723000565-main.pdf",
+        "size": 2468386,
+        "link": "https://zenodo.org/api/records/10409577/files/1-s2.0-S2352467723000565-main.pdf/content"
+      }
+    ]
+  },
+  "18744721": {
+    "title": "Data Driven Model Agnostic Methodology for Transformers Top Oil Anomaly Detection",
+    "doi": "10.1109/ISGTEurope64741.2025.11305473",
+    "pub_date": "2025-12-30",
+    "description": "<p>Predictive maintenance and advanced asset management strategies have emerged to accurately diagnose transformer failures, helping to mitigate safety risks, reduce service interruptions, and enhance operational efficiency. Among various indicators, oil temperature is a key parameter for assessing a transformer's operational health. This work presents a methodology for detecting anomalies in transformer top-oil temperature, aiming to identify potential critical conditions and assist system operators in making informed maintenance decisions. The proposed approach leverages historical data typically collected through the transformer&rsquo;s online monitoring system. A machine learning (ML) model is developed to predict the expected top-oil temperature under normal operating conditions. To detect deviations from this baseline and identify them as anomalies, Statistical Process Control (SPC) techniques are applied. The effectiveness of the methodology is validated using additional transformer measurements, which serve as reliable indicators of anomalous behavior, as well as an existing published algorithm.</p>",
+    "files": [
+      {
+        "name": "Data Driven Model Agnostic Methodology for Transformers Top Oil Anomaly Detection.pdf",
+        "size": 779602,
+        "link": "https://zenodo.org/api/records/18744721/files/Data%20Driven%20Model%20Agnostic%20Methodology%20for%20Transformers%20Top%20Oil%20Anomaly%20Detection.pdf/content"
+      }
+    ]
+  },
+  "1078309": {
+    "title": "Transformer Top-Oil Temperature Modeling and Simulation",
+    "doi": "10.5281/zenodo.1078309",
+    "pub_date": "2008-10-26",
+    "description": "The winding hot-spot temperature is one of the most\ncritical parameters that affect the useful life of the power\ntransformers. The winding hot-spot temperature can be calculated as\nfunction of the top-oil temperature that can estimated by using the\nambient temperature and transformer loading measured data. This\npaper proposes the estimation of the top-oil temperature by using a\nmethod based on Least Squares Support Vector Machines approach.\nThe estimated top-oil temperature is compared with measured data of\na power transformer in operation. The results are also compared with\nmethods based on the IEEE Standard C57.91-1995/2000 and\nArtificial Neural Networks. It is shown that the Least Squares\nSupport Vector Machines approach presents better performance than\nthe methods based in the IEEE Standard C57.91-1995/2000 and\nartificial neural networks.",
+    "files": [
+      {
+        "name": "11986.pdf",
+        "size": 634549,
+        "link": "https://zenodo.org/api/records/1078309/files/11986.pdf/content"
+      }
+    ]
+  },
+  "4133580": {
+    "title": "Top oil heat distribution pattern of ONAN corn oil based transformer with presence of hot spot study using FEMM",
+    "doi": "10.11591/eei.v8i3.1602",
+    "pub_date": "2019-09-01",
+    "description": "<p>Transformer thermal modelling is a crucial aspect to be considered as this may help the determination of heat capacity of transformer. This paper present, simulation study on Oil Natural Air Natural (ONAN) transformer heat distribution pattern with and without presence of hot spot temperature (HST). This paper aims to compare the effects of different HST value at different locations inside the transformer unit as well as to evaluate the top oil thermal behaviour of corn oil as cooling mechanism in a transformer. To achieve aforementioned objectives, three HSTs were introduced to the 30 MVA transformer winding to find the total heat build-up in the top of the transformer tank. The outcome of thermal properties is examined using x-y temperature plot. From the results found that the location of HST affects overall transformer&rsquo;s temperature. HST at the top of the winding give a significant effect compared to when HST is at the bottom of the winding. It is also evident that the usage of corn oil reduced the temperature distribution of the transformer. The findings suggest that the temperature distribution study especially on transformer is important to monitor in-service transformer in a non-invasive manner.</p>",
+    "files": [
+      {
+        "name": "03 1602.pdf",
+        "size": 529442,
+        "link": "https://zenodo.org/api/records/4133580/files/03%201602.pdf/content"
+      }
+    ]
+  },
+  "7944160": {
+    "title": "Impact of Power Transformer Oil-Temperature on the Measurement Uncertainty of All-Acoustic Non-Iterative Partial Discharge Location",
+    "doi": "10.3390/ma14061385",
+    "pub_date": "2023-05-17",
+    "description": "<p>Abstract</p>\n\n<p>In this paper, the influence of the variation in transformer oil temperature on the accuracy of the all-acoustic non-iterative method for partial discharge location in a power transformer is researched. The research can improve power transformers&rsquo; testing and monitoring, particularly given the large transformer oil temperature variations during real-time monitoring. The research is based on quantifying the contribution of oil temperature to the standard combined measurement uncertainty of the non-iterative algorithm by using analytical, statistical, and Monte Carlo methods. The contribution can be quantified and controlled. The contribution varied significantly with different mutual placements of partial discharge and acoustic sensors. The correlation between the contribution and the mean distance between partial discharge and acoustic sensors was observed. Based on these findings, the procedure to quantify and control the contribution in practice was proposed. The procedure considers the specificity of the method&rsquo;s mathematical model (the assumption that the oil temperature is constant), the non-iterative algorithm&rsquo;s nonlinearity, and the large variations in transformer oil temperature. Existing studies did not consider the significant effect of the oil temperature on the combined measurement uncertainty of partial discharge location influenced by those phenomena. The research is limited to partial discharge located in the transformer oil.</p>",
+    "files": [
+      {
+        "name": "materials-14-01385-v2.pdf",
+        "size": 9003325,
+        "link": "https://zenodo.org/api/records/7944160/files/materials-14-01385-v2.pdf/content"
+      }
+    ]
+  }
+}

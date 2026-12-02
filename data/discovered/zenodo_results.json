@@ -1,0 +1,453 @@
+{
+  "4133580": {
+    "id": 4133580,
+    "doi": "10.11591/eei.v8i3.1602",
+    "title": "Top oil heat distribution pattern of ONAN corn oil based transformer with presence of hot spot study using FEMM",
+    "pub_date": "2019-09-01",
+    "files": [
+      "03 1602.pdf"
+    ],
+    "url": "https://zenodo.org/records/4133580",
+    "desc_snippet": "<p>Transformer thermal modelling is a crucial aspect to be considered as this may help the determination of heat capacity of transformer. This paper present, simulation study on Oil Natural Air Natural (ONAN) transformer heat distribution pattern wit"
+  },
+  "7944160": {
+    "id": 7944160,
+    "doi": "10.3390/ma14061385",
+    "title": "Impact of Power Transformer Oil-Temperature on the Measurement Uncertainty of All-Acoustic Non-Iterative Partial Discharge Location",
+    "pub_date": "2023-05-17",
+    "files": [
+      "materials-14-01385-v2.pdf"
+    ],
+    "url": "https://zenodo.org/records/7944160",
+    "desc_snippet": "<p>Abstract</p>  <p>In this paper, the influence of the variation in transformer oil temperature on the accuracy of the all-acoustic non-iterative method for partial discharge location in a power transformer is researched. The research can improve po"
+  },
+  "6500206": {
+    "id": 6500206,
+    "doi": "10.5281/zenodo.6500206",
+    "title": "Performing Temperature Regulation and Monitoring in an Oil Aging Test System",
+    "pub_date": "2012-11-10",
+    "files": [
+      "Performing temperature regulation and monitoring in an oil aging test systems.pdf"
+    ],
+    "url": "https://zenodo.org/records/6500206",
+    "desc_snippet": "<p>We developed a system that continuously monitors, logs, and regulates transformer oil temperature during the aging process and maintains temperature consistency within strict limits. A microcontroller system was developed using two PWM regulation "
+  },
+  "5681056": {
+    "id": 5681056,
+    "doi": "10.21303/2313-8416.2021.002140",
+    "title": "Determination of temperature distribution on windings of oil transformer based on the laws of heat transfer",
+    "pub_date": "2021-10-29",
+    "files": [
+      "Determination of temperature distribution on windings of oil transformer based on the laws of heat transfer.pdf"
+    ],
+    "url": "https://zenodo.org/records/5681056",
+    "desc_snippet": "Object of research: development of a technology for determining the temperature of the winding of a power oil transformer, in particular, the analysis of thermal processes in the winding of a power transformer during short-term overloads, taking into"
+  },
+  "7759978": {
+    "id": 7759978,
+    "doi": "10.5281/zenodo.7759978",
+    "title": "Layer-Type Power Transformer Thermal Analysis Considering Effective Parameters On The Temperature Rise",
+    "pub_date": "2023-03-22",
+    "files": [
+      "22 aeij paper.pdf"
+    ],
+    "url": "https://zenodo.org/records/7759978",
+    "desc_snippet": "<p>Since large power transformers belong to the most valuable assets in electrical power networks it is suitable to pay higher attention to these operating resources. Thermal impact leads not only to long-term oil/paper-insulation degradation; it is "
+  },
+  "3385403": {
+    "id": 3385403,
+    "doi": "10.5281/zenodo.3385403",
+    "title": "Layer-Type Power Transformer Thermal Analysis Considering Effective Parameters On The Temperature Rise",
+    "pub_date": "2019-09-04",
+    "files": [
+      "1.pdf"
+    ],
+    "url": "https://zenodo.org/records/3385403",
+    "desc_snippet": "<p>Since large power transformers belong to the most valuable assets in electrical power networks it is suitable to pay higher attention to these operating resources. Thermal impact leads not only to long-term oil/paper-insulation degradation; it is "
+  },
+  "18310921": {
+    "id": 18310921,
+    "doi": "10.5281/zenodo.18310921",
+    "title": "Automatic Fan for Transformer Cooling",
+    "pub_date": "2026-01-20",
+    "files": [
+      "AUTOMATIC FAN FOR TRANSFORMER COOLING -Formatted Paper.pdf"
+    ],
+    "url": "https://zenodo.org/records/18310921",
+    "desc_snippet": "<p><em><span lang=\"EN-US\">Transformers experience continuous thermal stress due to load variations, copper losses, and environmental conditions. Excessive heat <span>accelerates</span><span> </span><span>insulation ageing, reduces reliability, and </"
+  },
+  "11091253": {
+    "id": 11091253,
+    "doi": "10.11591/ijape.v13.i2.pp335-342",
+    "title": "Investigating the effects of corrosion parameters on the surface resistivity of transformer's insulating paper using a two-level factorial design",
+    "pub_date": "2024-04-30",
+    "files": [
+      "08 20856.pdf"
+    ],
+    "url": "https://zenodo.org/records/11091253",
+    "desc_snippet": "<p>The integrity of the insulation in oil-filled power transformers, shunt reactors, and high voltage bushings can be affected when copper dissolves in the insulating oil and then deposits onto the paper insulation. The presence of dissolved copper i"
+  },
+  "20495640": {
+    "id": 20495640,
+    "doi": "10.5281/zenodo.20495640",
+    "title": "ANALYSIS OF TRANSFORMER COOLING METHODS AND THEIR PERFORMANCE",
+    "pub_date": "2026-06-01",
+    "files": [
+      "259-263.pdf"
+    ],
+    "url": "https://zenodo.org/records/20495640",
+    "desc_snippet": "<p class=\"MsoNormal\">Power transformers are among the most important components of modern electrical power systems. During operation, transformers generate significant amounts of heat due to core and winding losses. Effective cooling systems are esse"
+  },
+  "4569553": {
+    "id": 4569553,
+    "doi": "10.20998/2074-272X.2021.1.02",
+    "title": "Reproducing of the humidity curve of power transformers oil using adaptive neuro-fuzzy systems",
+    "pub_date": "2021-02-25",
+    "files": [
+      "Reproducing of the humidity curve of power transformers oil using adaptive neuro-fuzzy systems.pdf"
+    ],
+    "url": "https://zenodo.org/records/4569553",
+    "desc_snippet": "<p><strong><em>Introduction</em></strong><em>. One of the parameters that determine the state of the insulation of power transformers is the degree of moisture content of cellulose insulation and transformer oil. Modern systems of continuous monitori"
+  },
+  "21751211": {
+    "id": 21751211,
+    "doi": "10.5281/zenodo.21751211",
+    "title": "Automatic Recloser System of Transformer Using PLC and Scada",
+    "pub_date": "2025-03-25",
+    "files": [
+      "IJSRMME25924"
+    ],
+    "url": "https://zenodo.org/records/21751211",
+    "desc_snippet": "This project proposes an automatic recloser system for transformers using Programmable Logic Controllers (PLC) and Supervisory Control and Data Acquisition (SCADA) systems. The proposed system aims to improve the reliability and efficiency of power d"
+  },
+  "17878617": {
+    "id": 17878617,
+    "doi": "10.37410/EMERG.2025.2.10",
+    "title": "EXPERIMENTAL RESULTS AND ANALYSIS ON UNBALANCED REGIMES ON A WYE-DELTA TRANSFORMER",
+    "pub_date": "2025",
+    "files": [
+      "202509_UPB.pdf"
+    ],
+    "url": "https://zenodo.org/records/17878617",
+    "desc_snippet": "<p>Low voltage (LV) networks are frequently operating with&nbsp;substantial unbalanced regimes, thus bringing power quality issues which need to be addressed. The present work presents experimental results of non-symmetric regimes on a reduced scale "
+  },
+  "20490357": {
+    "id": 20490357,
+    "doi": "10.5281/zenodo.20490357",
+    "title": "THE ROLE OF AUTOMATED MONITORING SYSTEMS IN INCREASING THE RELIABILITY AND EXTENSION OF THE SERVICE LIFE OF TRANSFORMERS IN DISTRIBUTION NETWORKS",
+    "pub_date": "2026-06-01",
+    "files": [
+      "144-148.pdf"
+    ],
+    "url": "https://zenodo.org/records/20490357",
+    "desc_snippet": "<p class=\"MsoNormal\">&nbsp;The quality of power supply and network stability largely depend on the technical condition of distribution transformers. In recent approaches, the model based on periodic inspections is being replaced by automated monitori"
+  },
+  "3559837": {
+    "id": 3559837,
+    "doi": "10.5281/zenodo.3559837",
+    "title": "Estimating uncertainty in loss measurement of power transformers",
+    "pub_date": "2019-08-30",
+    "files": [
+      "2019 Bergman_Estimating uncertainty in loss measurement of power transformers_ISH2019-conference proceedings.pdf"
+    ],
+    "url": "https://zenodo.org/records/3559837",
+    "desc_snippet": "<p>The Eco-design directive issued by the European Commission has led to requirements on efficiency of power transformers. In the case of large power transformers used in grid applications, serious problems are encountered in establishing how reliabl"
+  },
+  "11320727": {
+    "id": 11320727,
+    "doi": "10.5281/zenodo.11320727",
+    "title": "Enhancing Reliability: A Comprehensive Approach to Detecting and Monitoring of Electrical Power Failures in Low Voltage Distribution Network",
+    "pub_date": "2024-05-26",
+    "files": [
+      "Enhancing Reliability A Comprehensive Approach to Detection Low Voltage Network.pdf"
+    ],
+    "url": "https://zenodo.org/records/11320727",
+    "desc_snippet": "<p><span>Power failure on low voltage distribution lines became a significant challenge in many of the power utilities' lines. Research had shown that most power failures were due to the short-circuiting of power lines during heavy rains, lightning, "
+  },
+  "3589724": {
+    "id": 3589724,
+    "doi": "10.5281/zenodo.3589724",
+    "title": "Monitoring and Control of Solar Power System using Reliance SCADA",
+    "pub_date": "2019-07-15",
+    "files": [
+      "152 Monitoring and Control of Solar Power System Using Reliance SCADA.pdf"
+    ],
+    "url": "https://zenodo.org/records/3589724",
+    "desc_snippet": "<p>This system presents the monitoring and control of real time data acquisition of a solar power system in reliance SCADA. SCADA supervisory control and data acquisition systems are currently employed in many applications, such as home automation, g"
+  },
+  "1452365": {
+    "id": 1452365,
+    "doi": "10.5281/zenodo.1452365",
+    "title": "FAULT DETECTION OF 3 PHASE INDUCTION MOTOR USING PIC MICROCONTROLLER AND SCADA MONITORING SYSTEM",
+    "pub_date": "2017-04-25",
+    "files": [
+      "20150285-fault-detection-of-induction-motor.PDF"
+    ],
+    "url": "https://zenodo.org/records/1452365",
+    "desc_snippet": "<p>In most of the induction motor industry (I.M..), it has been used in low cost and high efficiency. During working condition of three phases I.M following faults are occurred such over voltages, over current, overheating and vibration. Suchfailurea"
+  },
+  "21572276": {
+    "id": 21572276,
+    "doi": "10.5281/zenodo.21572276",
+    "title": "Supervisory Control and Data Acquisition System (SCADA)",
+    "pub_date": "2017-12-31",
+    "files": [
+      "2144.pdf"
+    ],
+    "url": "https://zenodo.org/records/21572276",
+    "desc_snippet": "In India, we have huge number of road network which plays an important role in development of a country and provides large number of economic development as well. Main challenge our country faces at current times is road qualities and its maintenance"
+  },
+  "19439517": {
+    "id": 19439517,
+    "doi": "10.5281/zenodo.19439517",
+    "title": "YacineBelHadj/operational_state_from_autoencoder: operational_state_from_autoencoder_WES",
+    "pub_date": "2026-04-06",
+    "files": [
+      "YacineBelHadj/operational_state_from_autoencoder-v1.0.1.zip"
+    ],
+    "url": "https://zenodo.org/records/19439517",
+    "desc_snippet": "<p>This release accompanies the submission to Wind Energy Science (WES).</p> <p>This repository provides an implementation for wind turbine operational state identification using deep learning autoencoders. The codebase transforms earlier notebook-ba"
+  },
+  "3834801": {
+    "id": 3834801,
+    "doi": "10.1109/COMST.2020.2987688",
+    "title": "A Survey on SCADA Systems: Secure Protocols, Incidents, Threats and Tactics",
+    "pub_date": "2020-04-14",
+    "files": [
+      "[17] Survey on SCADA Systems Secure Protocols, Incidents, Threats and Tactics.pdf"
+    ],
+    "url": "https://zenodo.org/records/3834801",
+    "desc_snippet": "<p>Supervisory Control and Data Acquisition (SCADA) systems are the underlying monitoring and control components of critical infrastructures, such as power, telecommunication, transportation, pipelines, chemicals and manufacturing plants. Legacy SCAD"
+  },
+  "12509999": {
+    "id": 12509999,
+    "doi": "10.5281/zenodo.12509999",
+    "title": "Ildar-Daminov/Demand-response-coupled-with-DTR-of-transformers: First Release",
+    "pub_date": "2024-06-23",
+    "files": [
+      "Ildar-Daminov/Demand-response-coupled-with-DTR-of-transformers-1.0.0.zip"
+    ],
+    "url": "https://zenodo.org/records/12509999",
+    "desc_snippet": "MATLAB code and data for the research article : I. Daminov, R. Rigo-Mariani, R. Caire, A. Prokhorov, M-C Alvarez-Herault, \"Demand Response Coupled with Dynamic Thermal Rating for Increased Transformer Reserve and Lifetime\" in Energies (IF: 2.702, Q2)"
+  },
+  "10409577": {
+    "id": 10409577,
+    "doi": "10.1016/j.segan.2023.101048",
+    "title": "Grey-box modeling for hot-spot temperature prediction of oil-immersed transformers in power distribution networks",
+    "pub_date": "2023-06-15",
+    "files": [
+      "1-s2.0-S2352467723000565-main.pdf"
+    ],
+    "url": "https://zenodo.org/records/10409577",
+    "desc_snippet": "<p><a title=\"Learn more about Power transformers from ScienceDirect's AI-generated Topic Pages\" href=\"https://www.sciencedirect.com/topics/engineering/power-transformer\">Power transformers</a>&nbsp;are one of the most costly assets in power grids. Du"
+  },
+  "12509818": {
+    "id": 12509818,
+    "doi": "10.5281/zenodo.12509818",
+    "title": "Ildar-Daminov/Assessment_Dynamic_Thermal_Rating_of_Transformers: First release",
+    "pub_date": "2024-06-23",
+    "files": [
+      "Ildar-Daminov/Assessment_Dynamic_Thermal_Rating_of_Transformers-1.0.0.zip"
+    ],
+    "url": "https://zenodo.org/records/12509818",
+    "desc_snippet": "MATLAB code and data for the article \ud83d\udccb: I. Daminov, A. Prokhorov, R. Caire, M-C Alvarez-Herault, \"Assessment of dynamic transformer rating, considering current and temperature limitations\" in International Journal of Electrical Power &amp; Energy Sys"
+  },
+  "12510146": {
+    "id": 12510146,
+    "doi": "10.5281/zenodo.12510146",
+    "title": "Ildar-Daminov/Receding-horizon-algorithm-for-dynamic-transformer-rating: First Release",
+    "pub_date": "2024-06-23",
+    "files": [
+      "Ildar-Daminov/Receding-horizon-algorithm-for-dynamic-transformer-rating-1.0.0.zip"
+    ],
+    "url": "https://zenodo.org/records/12510146",
+    "desc_snippet": "MATLAB code and data for the paper Ildar Daminov, Anton Prokhorov, Raphael Caire, Marie-C\u00e9cile Alvarez-Herault, \"Receding horizon control application for dynamic transformer ratings in a real-time economic dispatch,\"in IEEE PES Powertech, Milan, Ital"
+  },
+  "19119674": {
+    "id": 19119674,
+    "doi": "10.5281/zenodo.19119674",
+    "title": "Risk-Based Dynamic Thermal Rating in Distribution Transformers via Probabilistic Forecasting",
+    "pub_date": "2026-03-19",
+    "files": [
+      "Risk Day Poster Final.pdf"
+    ],
+    "url": "https://zenodo.org/records/19119674",
+    "desc_snippet": ""
+  },
+  "10634680": {
+    "id": 10634680,
+    "doi": "10.1109/tpwrd.2019.2899363",
+    "title": "A multiphysical model to study moisture dynamics in transformers",
+    "pub_date": "2024-02-08",
+    "files": [
+      "A Multiphysical model to study moisture dynamics in transformers.pdf"
+    ],
+    "url": "https://zenodo.org/records/10634680",
+    "desc_snippet": "<p>Moisture is one of the key variables that must be considered when determining the load profiles that can be safely applied to a transformer. The presence of high amount of water accelerates the aging rate of the transformers solid insulation, shor"
+  },
+  "5564660": {
+    "id": 5564660,
+    "doi": "10.5281/zenodo.5564660",
+    "title": "H2020 OSMOSE Project: the Italian demonstrator.  Testing flexibilities resources in a coordinated approach",
+    "pub_date": "2021-08-31",
+    "files": [
+      "H2020 OSMOSE PROJECT THE ITALIAN DEMONSTRATOR_ISGT_rev10-08.pdf"
+    ],
+    "url": "https://zenodo.org/records/5564660",
+    "desc_snippet": "<p>Among the many &ldquo;low carbon electricity&rdquo; initiatives launched by the Horizon2020 programm, the OSMOSE&nbsp;project&nbsp;aims to assess all possible ways to provide flexibility to the European power system. This article provides a brief&"
+  },
+  "3590578": {
+    "id": 3590578,
+    "doi": "10.5281/zenodo.3590578",
+    "title": "Study and Analysis of Insulator used in Substation",
+    "pub_date": "2019-07-15",
+    "files": [
+      "221 Study And Analysis of Insulator Used in Substation.pdf"
+    ],
+    "url": "https://zenodo.org/records/3590578",
+    "desc_snippet": "<p>The main purpose of this paper was that to compare design of post insulators and their performance of different post insulator the relative performance of different insulator materials used in substation as lightning arrester, current transformer "
+  },
+  "5647087": {
+    "id": 5647087,
+    "doi": "10.15587/1729-4061.2021.240233",
+    "title": "Analysis of loss on single-phase dry transformers with non-linear load",
+    "pub_date": "2021-10-31",
+    "files": [
+      "Analysis of loss on single-phase dry transformers with non-linear load.pdf"
+    ],
+    "url": "https://zenodo.org/records/5647087",
+    "desc_snippet": "<p>The paper studies power losses in transformers due to non-linear loads. The research aims to analyze the power loss in a single-phase dry transformer under a non-linear load. The research uses an SW43W Power supply type, FlukeView Power Quality An"
+  },
+  "7763455": {
+    "id": 7763455,
+    "doi": "10.5281/zenodo.7763455",
+    "title": "Monitoring of OH Transmission Lines",
+    "pub_date": "2020-09-09",
+    "files": [
+      "Monitoring of OH Transmission Lines_final.pdf"
+    ],
+    "url": "https://zenodo.org/records/7763455",
+    "desc_snippet": "<p>The monitoring of overhead line has become an essential part of operating transmission systems in the past few decades. In some countries, it is already a standard tool for managing energy flow while others monitor the grid elements to improve the"
+  },
+  "18744721": {
+    "id": 18744721,
+    "doi": "10.1109/ISGTEurope64741.2025.11305473",
+    "title": "Data Driven Model Agnostic Methodology for Transformers Top Oil Anomaly Detection",
+    "pub_date": "2025-12-30",
+    "files": [
+      "Data Driven Model Agnostic Methodology for Transformers Top Oil Anomaly Detection.pdf"
+    ],
+    "url": "https://zenodo.org/records/18744721",
+    "desc_snippet": "<p>Predictive maintenance and advanced asset management strategies have emerged to accurately diagnose transformer failures, helping to mitigate safety risks, reduce service interruptions, and enhance operational efficiency. Among various indicators,"
+  },
+  "23970069": {
+    "id": 23970069,
+    "doi": "10.67620/sai.510a0003",
+    "title": "TRANSFORMER NAMEPLATES AS IN-SCENE REFERENCES FOR CORRECTING INFRARED SURVEYS OF SUBSTATION STATION SERVICE EQUIPMENT",
+    "pub_date": "2026-11-05",
+    "files": [
+      "A-3.pdf"
+    ],
+    "url": "https://zenodo.org/records/23970069",
+    "desc_snippet": "<p>Quantitative infrared surveys of substation equipment are limited by two quantities that are rarely measured in the field: the emissivity of bare metal and the reflected apparent temperature. This study shows that metallic nameplates fixed to pain"
+  },
+  "21587712": {
+    "id": 21587712,
+    "doi": "10.5281/zenodo.21587712",
+    "title": "GSM Based Transformer Healthcare Monitoring and Protection",
+    "pub_date": "2019-04-06",
+    "files": [
+      "5755.pdf"
+    ],
+    "url": "https://zenodo.org/records/21587712",
+    "desc_snippet": "Power transformers are one of the most important electrical equipment that are used in power transmission system as they perform the function of transforming the voltage levels. Hence maintenance of power transformer is mandatory; as they are located"
+  },
+  "7068491": {
+    "id": 7068491,
+    "doi": "10.20998/2074-272X.2022.5.08",
+    "title": "Method for assessing unevenness of cellulose insulation layers aging of power transformers winding",
+    "pub_date": "2022-09-07",
+    "files": [
+      "Method for assessing unevenness of cellulose insulation layers aging of power transformers winding.pdf"
+    ],
+    "url": "https://zenodo.org/records/7068491",
+    "desc_snippet": "<p><strong><em>Introduction</em></strong><em>. Improving the methods of estimating the insulation aging of the oil-immersed power transformer windings is an urgent task for transformer condition monitoring systems. The&nbsp;<strong>scientific</strong"
+  },
+  "10820447": {
+    "id": 10820447,
+    "doi": "10.5281/zenodo.10820447",
+    "title": "HEATING OF TRANSFORMER - PROCESS IDENTIFICATION BY USING ARX MODEL",
+    "pub_date": "2018-09-24",
+    "files": [
+      "R-1.22 ZAGREVANJE TRANSFORMATORA IDENTIFIKACIJA PROCESA PRIMENOM ARX MODELA_2018.07.02 11.42.08.pdf"
+    ],
+    "url": "https://zenodo.org/records/10820447",
+    "desc_snippet": "<p>XI CONFERENCE ON ELECTRICITY DISTRIBUTION<br>with regional participation<br>Serbia, Kopaonik, Grand Hotel<br>September 24-28, 2018</p> <p>Izdava\u010d / Publisher: Nacionalni komitetCIRED Srbija<br>CIRED Liaison Committee of Serbia<br>Elektrovojvodina,"
+  },
+  "11637144": {
+    "id": 11637144,
+    "doi": "10.5937/zeint33-47927",
+    "title": "Primeri ispitivanja energetskih transformatora nakon ispada iz pogona i lo\u0161ih rezultata hemijske analize uzorka ulja",
+    "pub_date": "2023-12-21",
+    "files": [
+      "2-47927-Momcilo.pdf"
+    ],
+    "url": "https://zenodo.org/records/11637144",
+    "desc_snippet": "<p>Energetski transformatori predstavljaju jednu od najva\u017enijih komponenti u pogledu proizvodnje, prenosa i distribucije elektri\u010dne energije. Ba&scaron; zato neophodno je da im se posveti izvesna pa\u017enja po pitanju preventivnih elektri\u010dnih merenja kak"
+  },
+  "4835802": {
+    "id": 4835802,
+    "doi": "10.5281/zenodo.4835802",
+    "title": "DESIGN AND IMPLEMENTATION OF AN AUTO-TEMP CONTROL SYSTEM FOR DISTRIBUTION TRANSFORMER",
+    "pub_date": "2021-05-28",
+    "files": [
+      "ojes2020010202.pdf"
+    ],
+    "url": "https://zenodo.org/records/4835802",
+    "desc_snippet": "<p>Unreliability and interruptions facing power supply are evidence of the excessive heat generated in power systems, as a result of the inefficiency of oil cooling medium employed in distribution transformers. The design and implementation of a prot"
+  },
+  "4668031": {
+    "id": 4668031,
+    "doi": "10.5281/zenodo.4668031",
+    "title": "DESIGN AND IMPLEMENTATION OF AN AUTO-TEMP CONTROL SYSTEM FOR DISTRIBUTION TRANSFORMER",
+    "pub_date": "2021-04-07",
+    "files": [
+      "ojes2020010202.pdf"
+    ],
+    "url": "https://zenodo.org/records/4668031",
+    "desc_snippet": "<p>Unreliability and interruptions facing power supply are evidence of the excessive heat generated in power systems, as a result of the inefficiency of oil cooling medium employed in distribution transformers. The design and implementation of a prot"
+  },
+  "5760804": {
+    "id": 5760804,
+    "doi": "10.3390/s21237939",
+    "title": "Numerical and Experimental Evaluation and Heat Transfer Characteristics of a Soft Magnetic Transformer Built from Laminated Steel Plates",
+    "pub_date": "2021-11-28",
+    "files": [
+      "sensors-21-07939-v2.pdf"
+    ],
+    "url": "https://zenodo.org/records/5760804",
+    "desc_snippet": "<p>The present work evaluates, both experimentally and numerically, the heat transfer characteristics of a 5 kW three-phase transformer built from laminated steel sheets. The transformer is operated at different powers, and its temperature distributi"
+  },
+  "8008559": {
+    "id": 8008559,
+    "doi": "10.11591/ijeecs.v30.i3.pp1297-1307",
+    "title": "Investigating and calculating the temperature of hot-spot factor for transformers",
+    "pub_date": "2023-06-01",
+    "files": [
+      "25366-62858-1-PB.pdf"
+    ],
+    "url": "https://zenodo.org/records/8008559",
+    "desc_snippet": "<p>This article explores the measurement of temperature in transient states, utilizing the principles of heat transfer and thermal-electrical metaphor. The study focuses on the nonlinear thermal resistances present in various locations within a distr"
+  },
+  "21585842": {
+    "id": 21585842,
+    "doi": "10.5281/zenodo.21585842",
+    "title": "Real Time Monitoring of a Distribution Transformer based on IoT",
+    "pub_date": "2020-04-30",
+    "files": [
+      "6282.pdf"
+    ],
+    "url": "https://zenodo.org/records/21585842",
+    "desc_snippet": "In this project represents the real time monitoring of a distribution transformation based on iot, i.e. Implemented on a mobile embedded system to measure to load current, voltage, temperature and humidity. The internet of things is an online based w"
+  }
+}

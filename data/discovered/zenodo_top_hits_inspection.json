@@ -1,0 +1,346 @@
+{
+  "17085011": {
+    "title": "Temperature measurements of transformer in R2D2 Greek substation",
+    "doi": "10.5281/zenodo.17085011",
+    "pub_date": "2025-09-09",
+    "url": "https://zenodo.org/records/17085011",
+    "description": "<p>This dataset contains a timeseries of thermal measurements of the Greek pilot transformer, covering different periods in 2024 and 2025.&nbsp;</p>\n<p>These data have been recorded using a thermal camera. The thermal measurements have been extracted from the individual fotograms.</p>\n<p>For each timestamp, the maximum, minimum and average temperature is provided (covering all the measurements since the last timestamp). Also the difference of the maximum value with the thermal limit is given. This thermal limit is 65&ordm; Celsius above the external temperature</p>",
+    "files_inspected": {
+      "temperatures_greek_substation.csv": {
+        "type": "csv",
+        "columns": [
+          "time;max;min;mean;difference"
+        ],
+        "sample": [
+          {
+            "time;max;min;mean;difference": 6982574001301
+          },
+          {
+            "time;max;min;mean;difference": 613373422513856
+          },
+          {
+            "time;max;min;mean;difference": 595495228865556
+          }
+        ]
+      }
+    }
+  },
+  "17223516": {
+    "title": "Supporting data for thermomechanical modelling of clamping force in power transformer in operation",
+    "doi": "10.5281/zenodo.17223516",
+    "pub_date": "2025-09-29",
+    "url": "https://zenodo.org/records/17223516",
+    "description": "<p>Supporting data for paper on thermomechanical modelling of clamping force in transformers (to be published).<br>If you use this data in your work, please cite the paper once it is published.</p>\n<p>Dataset from on-line direct monitoring of transformer temperatures and clamping force for 2024 for 40 MVA ONAN transformer in operation in the south of Norway.&nbsp;<br>The dataset contains operating parameters (Voltage, Current), transformer temperatures and clamping force measurements required to validate transformer clamping force models.<br>In addition, the calculated temperatures and changes in clamping force are available in a separate file.<br>Note that there are some gaps in the data, due to technical issues and special operations.</p>\n<p>The dataset is split into files for the measured sensor data and the calculated values from the model:</p>\n<p>Barug2025_sensordata.csv:<br>Voltage [kV], Current [A], Ambient [degC], Top oil [degC], Bottom oil [degC], Mid-spot HV [degC], Mid-spot LV [degC], Hot-spot HV [degC], Hot-spot LV [degC], Clamping force [kN], Clamping pressure [MPa]</p>\n<p>Barug2025_calculated.csv:<br>Top oil (calculated) [degC], Bottom oil (calculated) [degC], HV average (calculated) [degC], LV average (calculated) [degC], Core average (calculated) [degC],, Clamping force change (calculated) [kN]</p>\n<p>The clamping force is is measured by sensors under the blocks on top of the windings.&nbsp;<br>For more information on monitoring methodology, see:<br>Madshaven, Inge, et al. \"On-line direct clamping pressure monitoring of power transformer windings.\" 2022 7th International Advanced Research Workshop on Transformers (ARWtr). IEEE, 2022. DOI: 10.23919/ARWtr54586.2022.9959909.</p>\n<p>Detailed description of modelling methodology will be available in full paper.</p>\n<p>This dataset was developed in the DynaLoad project, a Knowledge-building Project for Industry supported by The Research Council of Norway (RCN) under the RCN contract 319289. The DynaLoad consortium consists of SINTEF Energy, Norwegian University of Science and Technology (NTNU), Royal Institute of Technology (KTH), Weidmann Electrical Technology, Electricit&eacute; de France (EDF), Elvia AS, Kolektor Etra, Siemens Energy, Statkraft Energy, Statnett SF, and SP Energy Networks.</p>",
+    "files_inspected": {
+      "Barug2025_sensordata.csv": {
+        "type": "csv",
+        "columns": [
+          "Timestamp",
+          "Voltage [kV]",
+          "Current [A]",
+          "Ambient [degC]",
+          "Top oil [degC]",
+          "Bottom oil [degC]",
+          "Mid-spot HV [degC]",
+          "Mid-spot LV [degC]",
+          "Hot-spot HV [degC]",
+          "Hot-spot LV [degC]",
+          "Clamping force [kN]",
+          "Clamping pressure [MPa]"
+        ],
+        "sample": [
+          {
+            "Timestamp": "2024-01-01 00:00:00",
+            "Voltage [kV]": 17.6875,
+            "Current [A]": 37.420002,
+            "Ambient [degC]": -2.2425,
+            "Top oil [degC]": 9.3475,
+            "Bottom oil [degC]": 1.06875,
+            "Mid-spot HV [degC]": 6.3375,
+            "Mid-spot LV [degC]": 7.77,
+            "Hot-spot HV [degC]": 9.9800005,
+            "Hot-spot LV [degC]": 11.61,
+            "Clamping force [kN]": 229.65,
+            "Clamping pressure [MPa]": 2.63
+          },
+          {
+            "Timestamp": "2024-01-01 01:00:00",
+            "Voltage [kV]": 17.5725,
+            "Current [A]": 37.3975,
+            "Ambient [degC]": -2.2825,
+            "Top oil [degC]": 9.0375,
+            "Bottom oil [degC]": 1.02125,
+            "Mid-spot HV [degC]": 6.245,
+            "Mid-spot LV [degC]": 7.7075,
+            "Hot-spot HV [degC]": 9.77375,
+            "Hot-spot LV [degC]": 11.51,
+            "Clamping force [kN]": 229.38,
+            "Clamping pressure [MPa]": 2.63
+          },
+          {
+            "Timestamp": "2024-01-01 02:00:00",
+            "Voltage [kV]": 17.585,
+            "Current [A]": 37.9625,
+            "Ambient [degC]": -2.33,
+            "Top oil [degC]": 8.875,
+            "Bottom oil [degC]": 1.0350001,
+            "Mid-spot HV [degC]": 6.2425,
+            "Mid-spot LV [degC]": 7.77,
+            "Hot-spot HV [degC]": 9.764999,
+            "Hot-spot LV [degC]": 11.58,
+            "Clamping force [kN]": 229.42,
+            "Clamping pressure [MPa]": 2.63
+          }
+        ]
+      },
+      "Barug2025_calculated.csv": {
+        "type": "csv",
+        "columns": [
+          "Timestamp",
+          "Top oil (calculated) [degC]",
+          "Bottom oil (calculated) [degC]",
+          "HV average (calculated) [degC]",
+          "LV average (calculated) [degC]",
+          "Core average (calculated) [degC]",
+          "Clamping force change (calculated) [kN]"
+        ],
+        "sample": [
+          {
+            "Timestamp": "2024-01-01 00:00:00",
+            "Top oil (calculated) [degC]": 13.02,
+            "Bottom oil (calculated) [degC]": 3.11,
+            "HV average (calculated) [degC]": 11.15,
+            "LV average (calculated) [degC]": 9.48,
+            "Core average (calculated) [degC]": 18.36,
+            "Clamping force change (calculated) [kN]": 0.0
+          },
+          {
+            "Timestamp": "2024-01-01 01:00:00",
+            "Top oil (calculated) [degC]": 12.96,
+            "Bottom oil (calculated) [degC]": 3.05,
+            "HV average (calculated) [degC]": 11.09,
+            "LV average (calculated) [degC]": 9.43,
+            "Core average (calculated) [degC]": 18.3,
+            "Clamping force change (calculated) [kN]": -0.18
+          },
+          {
+            "Timestamp": "2024-01-01 02:00:00",
+            "Top oil (calculated) [degC]": 12.91,
+            "Bottom oil (calculated) [degC]": 3.0,
+            "HV average (calculated) [degC]": 11.06,
+            "LV average (calculated) [degC]": 9.4,
+            "Core average (calculated) [degC]": 18.25,
+            "Clamping force change (calculated) [kN]": -0.24
+          }
+        ]
+      }
+    }
+  },
+  "20927130": {
+    "title": "MV/LV Transformer Station Load Measurements \u2014 Slovenian pilot site network (STREAM Project, 2025)",
+    "doi": "10.5281/zenodo.20927130",
+    "pub_date": "2026-06-26",
+    "url": "https://zenodo.org/records/20927130",
+    "description": "<p>This dataset contains active power (P) and reactive power (Q) measurements recorded at MV/LV (20/0.4 kV) transformer stations in the Ajdov&scaron;\u010dina distribution network in western Slovenia. The measurements were collected as part of the STREAM project (Horizon Europe, Grant Agreement No. 101069681).</p>\n<p>The dataset covers the year 2025 at 15-minute resolution. All timestamps are in UTC (UTC+0). Transformer identities are anonymised (TR1, TR2, &hellip;). A separate dataset provides the corresponding technical parameters for each transformer (rated power, impedance characteristics, and losses).</p>",
+    "files_inspected": {
+      "control_measurements_Q_2025.csv": {
+        "type": "csv",
+        "columns": [
+          "timestamp",
+          "TR1",
+          "TR2",
+          "TR3",
+          "TR4",
+          "TR6",
+          "TR8",
+          "TR9",
+          "TR11",
+          "TR12",
+          "TR14",
+          "TR15",
+          "TR16"
+        ],
+        "sample": [
+          {
+            "timestamp": "2025-01-01 00:00:00",
+            "TR1": 8.24,
+            "TR2": 4.76,
+            "TR3": -10.16,
+            "TR4": -10.2,
+            "TR6": -26.44,
+            "TR8": -1.16,
+            "TR9": 1.56,
+            "TR11": -6.6,
+            "TR12": -1.4800000000000002,
+            "TR14": -6.44,
+            "TR15": -18.48,
+            "TR16": -14.52
+          },
+          {
+            "timestamp": "2025-01-01 00:15:00",
+            "TR1": 8.48,
+            "TR2": 4.48,
+            "TR3": -14.48,
+            "TR4": -8.24,
+            "TR6": -27.72,
+            "TR8": -0.8399999999999999,
+            "TR9": 9.48,
+            "TR11": -5.6,
+            "TR12": -1.64,
+            "TR14": -6.72,
+            "TR15": -18.64,
+            "TR16": -14.2
+          },
+          {
+            "timestamp": "2025-01-01 00:30:00",
+            "TR1": 11.52,
+            "TR2": 7.12,
+            "TR3": -14.08,
+            "TR4": -10.44,
+            "TR6": -30.28,
+            "TR8": -0.92,
+            "TR9": 5.72,
+            "TR11": -5.76,
+            "TR12": -3.28,
+            "TR14": -8.12,
+            "TR15": -18.2,
+            "TR16": -12.24
+          }
+        ]
+      },
+      "control_measurements_P_2025.csv": {
+        "type": "csv",
+        "columns": [
+          "timestamp",
+          "TR1",
+          "TR2",
+          "TR3",
+          "TR4",
+          "TR6",
+          "TR8",
+          "TR9",
+          "TR11",
+          "TR12",
+          "TR14",
+          "TR15",
+          "TR16"
+        ],
+        "sample": [
+          {
+            "timestamp": "2025-01-01 00:00:00",
+            "TR1": 233.6,
+            "TR2": 192.36,
+            "TR3": 91.2,
+            "TR4": 128.6,
+            "TR6": 166.92,
+            "TR8": 34.68,
+            "TR9": 55.28,
+            "TR11": 30.52,
+            "TR12": 39.64,
+            "TR14": 67.68,
+            "TR15": 47.72,
+            "TR16": 137.8
+          },
+          {
+            "timestamp": "2025-01-01 00:15:00",
+            "TR1": 239.4,
+            "TR2": 191.36,
+            "TR3": 82.08,
+            "TR4": 125.52,
+            "TR6": 165.84,
+            "TR8": 35.28,
+            "TR9": 70.64,
+            "TR11": 28.4,
+            "TR12": 41.8,
+            "TR14": 65.84,
+            "TR15": 46.48,
+            "TR16": 143.76
+          },
+          {
+            "timestamp": "2025-01-01 00:30:00",
+            "TR1": 242.48,
+            "TR2": 200.72,
+            "TR3": 74.6,
+            "TR4": 124.64,
+            "TR6": 156.52,
+            "TR8": 35.96,
+            "TR9": 60.08,
+            "TR11": 24.88,
+            "TR12": 41.96,
+            "TR14": 61.8,
+            "TR15": 50.32,
+            "TR16": 146.44
+          }
+        ]
+      }
+    }
+  },
+  "6830724": {
+    "title": "Data and code - Improving Distributed PV Integration with Dynamic Thermal Rating of Power Distribution Equipment",
+    "doi": "10.5281/zenodo.6830724",
+    "pub_date": "2022-07-14",
+    "url": "https://zenodo.org/records/6830724",
+    "description": "<p>Data and code - Improving Distributed PV Integration with Dynamic Thermal Rating of Power Distribution Equipment</p>\n\n<p>In the folder of each case, there are 4 folders named&nbsp;<strong>code</strong>,&nbsp;<strong>weather_from_2011_to_2020</strong>,&nbsp;<strong>weather_2025</strong>&nbsp;and&nbsp;<strong>weather_2100</strong>.</p>\n\n<p>The code folder includes the parameters of distribution systems, the soil characteristic parameters and the codes to perform the one-year operating simulation and calculate the installed capacities and investment benefits of customers&rsquo; PV systems.</p>\n\n<p><strong>test_main.m</strong>&nbsp;is the code file to calculate the installed capacities and investment benefits of customers&rsquo; PV systems.</p>\n\n<p><strong>f_STR.m</strong>&nbsp;and&nbsp;<strong>f_DTR.m</strong>&nbsp;are the code files to perform the one-year operating simulation and calculated PV curtailment ratio in Scenario STR and Scenario DTR, respectively.</p>\n\n<p>In the&nbsp;<strong>test_main.m</strong>&nbsp;file, the code&nbsp;<strong>weather = xlsread(&#39;weather_2020.xlsx&#39;);</strong>&nbsp;refers to reading weather data in 2020.</p>\n\n<p><strong>weather_2020.xlsx</strong>&nbsp;can be replaced to other weather data files to calculate the installed capacities and investment benefits of customers&rsquo; PV systems using weather data of other years.</p>\n\n<p>The weather data from 2011 to 2020 are included in the folder named&nbsp;<strong>weather_from_2011_to_2020</strong>. The weather data in 2025 are included in the folder named&nbsp;<strong>weather_2025</strong>. The weather data in 2100 are included in the folder named&nbsp;<strong>weather_2100</strong>.</p>\n\n<p><strong>Capacity2100.m</strong>&nbsp;is the code file to calculate the STR of equipment in 2100 according to the weather data in 2025 and 2100.</p>\n\n<p>To calculate the installed capacities and investment benefits of customers&rsquo; PV systems using weather data in 2100 in Scenario STR (assuming the equipment capacity as STR), the STR of equipment in 2100 should be calculated first and then brought into the distribution network parameters file and then run the&nbsp;<strong>test_main.m</strong>.</p>\n\n<p><strong>policy.m</strong>&nbsp;is the code file to calculate the installed capacities and investment benefits of customers&rsquo; PV systems under the other two PV policies.</p>\n\n<p><strong>ESS.m</strong>&nbsp;is the code file to estimate the capacity of energy storage systems to achieve the same improving effects as the application of DTR.</p>\n\n<p>The detailed descriptions about the parameters of distribution networks are included in the Readme file of each folder.</p>",
+    "files_inspected": {
+      "Yinxiao-Li/DTR-v1.0.1.zip": {
+        "type": "zip",
+        "files": [
+          "Yinxiao-Li-DTR-07b44bc/",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/Readme.md",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/code/",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/code/Capacity2100.m",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/code/CaseChinese.mat",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/code/Chinese case-equipment parameters.xlsx",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/code/DLR.m",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/code/ESS.m",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/code/f_DTR.m",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/code/f_STR.m",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/code/policy.m",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/code/test_main.m",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/code/weather_2020.xlsx",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/code/weather_2025_1.xlsx",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/code/weather_2100_1.xlsx",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/weather_2025/",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/weather_2025/weather_2025_1.xlsx",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/weather_2025/weather_2025_10.xlsx",
+          "Yinxiao-Li-DTR-07b44bc/Chinese case/weather_2025/weather_2025_11.xlsx"
+        ]
+      }
+    }
+  },
+  "22904790": {
+    "title": "Transformer Telemetry Integrity Audit",
+    "doi": "10.5281/zenodo.22904790",
+    "pub_date": "2026-09-22",
+    "url": "https://zenodo.org/records/22904790",
+    "description": "Transformer Telemetry Integrity Audit tools and documentation. Raw Kaggle dataset files are NOT included (gitignored; hashes/manifests only).",
+    "files_inspected": {
+      "MohamedMehery/transformer-telemetry-integrity-audit-v0.1.0.zip": {
+        "type": "zip",
+        "files": [
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/.gitignore",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/.zenodo.json",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/CITATION.cff",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/CONTENT_LICENSE.md",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/LICENSE",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/NOTICE",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/README.md",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/data/",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/data/README.md",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/docs/",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/docs/archive/",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/docs/archive/README_initial_unverified.md",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/docs/archive/remote_readme_4ab4b02.md",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/docs/archive/remote_readme_corrections.md",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/docs/archive/superseded_phase3/",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/docs/archive/superseded_phase3/README.md",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/docs/archive/superseded_phase3/phase_03_handoff.md",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/docs/archive/superseded_phase3/phase_03_report.md",
+          "MohamedMehery-transformer-telemetry-integrity-audit-e545354/docs/assumption_register.md"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "single-phase-two-core-column-transformer-temperature-test-data": {
+    "title": "Single-phase two-core column transformer temperature test data",
+    "url": "https://ieee-dataport.org/documents/single-phase-two-core-column-transformer-temperature-test-data",
+    "doi": "10.21227/6hqc-1j43",
+    "author": "Allan Martin",
+    "is_open_access": false,
+    "description": "No Ratings Yet",
+    "files": [
+      {
+        "text": "Advertising/Media Kit",
+        "href": "https://ieee-dataport.org/sites/default/files/2025-09/IEEE_DataPort_Media_Kit_2025_Rev2.pdf"
+      }
+    ]
+  },
+  "information-structure-and-dimensions-onan-transformer": {
+    "title": "Information on structure and dimensions of an ONAN transformer",
+    "url": "https://ieee-dataport.org/documents/information-structure-and-dimensions-onan-transformer",
+    "doi": "10.21227/dd1c-2867",
+    "author": null,
+    "is_open_access": false,
+    "description": "No Ratings Yet",
+    "files": [
+      {
+        "text": "Advertising/Media Kit",
+        "href": "https://ieee-dataport.org/sites/default/files/2025-09/IEEE_DataPort_Media_Kit_2025_Rev2.pdf"
+      }
+    ]
+  },
+  "50-mva-single-phase-power-transformer-design-data-and-measurements": {
+    "title": "50 MVA Single-Phase Power Transformer Design Data and Measurements",
+    "url": "https://ieee-dataport.org/documents/50-mva-single-phase-power-transformer-design-data-and-measurements",
+    "doi": "10.21227/b9qq-nq89",
+    "author": "This material has been shared with the authorization of Prof. Alvaro Portillo (Task force leader of JWG A2/C4.52) and the WEG transformer factory.\n \nWe express our deepest gratitude to Prof. Alvaro Portillo and WEG for allowing the use of this information for academic and research purposes.Guillermo DiazMon, 07/18/2022 - 21:37PermalinkLog into post comments",
+    "is_open_access": false,
+    "description": "No Ratings Yet",
+    "files": [
+      {
+        "text": "Data.zip",
+        "href": "https://ieee-dataport.s3.amazonaws.com/scripts/134991/Data.zip?<PRESIGNED_QUERY_REDACTED>"
+      },
+      {
+        "text": "Advertising/Media Kit",
+        "href": "https://ieee-dataport.org/sites/default/files/2025-09/IEEE_DataPort_Media_Kit_2025_Rev2.pdf"
+      }
+    ]
+  },
+  "dissolved-gas-data-transformer-oil-fault-diagnosis-power-transformers-membership-degree": {
+    "title": "Dissolved gas data in transformer oil---Fault Diagnosis of Power Transformers with Membership Degree",
+    "url": "https://ieee-dataport.org/documents/dissolved-gas-data-transformer-oil-fault-diagnosis-power-transformers-membership-degree",
+    "doi": "10.21227/h8g0-8z59",
+    "author": "Melvin Kipchumba",
+    "is_open_access": false,
+    "description": "No Ratings Yet",
+    "files": [
+      {
+        "text": "DGA dataset.pdf",
+        "href": "https://ieee-dataport.s3.amazonaws.com/docs/7226/DGA dataset.pdf?<PRESIGNED_QUERY_REDACTED>"
+      },
+      {
+        "text": "Advertising/Media Kit",
+        "href": "https://ieee-dataport.org/sites/default/files/2025-09/IEEE_DataPort_Media_Kit_2025_Rev2.pdf"
+      }
+    ]
+  }
+}

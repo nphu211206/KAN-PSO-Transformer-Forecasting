@@ -1,0 +1,42 @@
+{
+  "IEEE Transactions on Power Delivery": {
+    "id": "S203966947",
+    "full_id": "https://openalex.org/S203966947",
+    "name": "IEEE Transactions on Power Delivery"
+  },
+  "IEEE Transactions on Industrial Informatics": {
+    "id": "S184777250",
+    "full_id": "https://openalex.org/S184777250",
+    "name": "IEEE Transactions on Industrial Informatics"
+  },
+  "IEEE Transactions on Smart Grid": {
+    "id": "S59604973",
+    "full_id": "https://openalex.org/S59604973",
+    "name": "IEEE Transactions on Smart Grid"
+  },
+  "IEEE Transactions on Sustainable Energy": {
+    "id": "S201762130",
+    "full_id": "https://openalex.org/S201762130",
+    "name": "IEEE Transactions on Sustainable Energy"
+  },
+  "Applied Energy": {
+    "id": "S109565702",
+    "full_id": "https://openalex.org/S109565702",
+    "name": "Applied Energy"
+  },
+  "Electric Power Systems Research": {
+    "id": "S151498627",
+    "full_id": "https://openalex.org/S151498627",
+    "name": "Electric Power Systems Research"
+  },
+  "International Journal of Electrical Power & Energy Systems": {
+    "id": "S168377509",
+    "full_id": "https://openalex.org/S168377509",
+    "name": "International Journal of Electrical Power & Energy Systems"
+  },
+  "Energies": {
+    "id": "S198098182",
+    "full_id": "https://openalex.org/S198098182",
+    "name": "Energies"
+  }
+}
