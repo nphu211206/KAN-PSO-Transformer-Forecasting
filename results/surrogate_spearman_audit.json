@@ -1,0 +1,100 @@
+{
+  "audit_timestamp": "2026-11-19T14:54:14.094659+00:00",
+  "dataset": "ETTh1",
+  "protocol": "canonical_12_4_4",
+  "seq_len": 96,
+  "pred_len": 96,
+  "m_candidates": 5,
+  "surrogate_epochs": 2,
+  "full_epochs": 4,
+  "spearman_rho": -0.09999999999999999,
+  "p_value": 0.8728885715695384,
+  "pearson_r": -0.25154113648711074,
+  "verdict": "FAIL",
+  "thresholds": {
+    "min_rho": 0.4,
+    "max_p_value": 0.05
+  },
+  "candidates": [
+    {
+      "candidate_id": 1,
+      "theta": {
+        "k1": 25,
+        "k2": 49,
+        "K": 5,
+        "p_drop": 0.05,
+        "lambda_phys": 0.001,
+        "eta": 0.001,
+        "wd": 0.0001
+      },
+      "surrogate_mse": 0.12818567439180117,
+      "full_val_mse": 0.10313489538406198,
+      "rank_surrogate": 2,
+      "rank_full": 1
+    },
+    {
+      "candidate_id": 2,
+      "theta": {
+        "k1": 13,
+        "k2": 25,
+        "K": 3,
+        "p_drop": 0.0,
+        "lambda_phys": 1e-05,
+        "eta": 0.0001,
+        "wd": 1e-05
+      },
+      "surrogate_mse": 0.16627447368446333,
+      "full_val_mse": 0.11119309761508506,
+      "rank_surrogate": 5,
+      "rank_full": 3
+    },
+    {
+      "candidate_id": 3,
+      "theta": {
+        "k1": 37,
+        "k2": 73,
+        "K": 6,
+        "p_drop": 0.2,
+        "lambda_phys": 0.1,
+        "eta": 0.01,
+        "wd": 0.01
+      },
+      "surrogate_mse": 0.13078436031757198,
+      "full_val_mse": 0.12705795943273318,
+      "rank_surrogate": 3,
+      "rank_full": 5
+    },
+    {
+      "candidate_id": 4,
+      "theta": {
+        "k1": 25,
+        "k2": 73,
+        "K": 5,
+        "p_drop": 0.11973169683940732,
+        "lambda_phys": 4.2079886696066304e-05,
+        "eta": 0.0002051110418843398,
+        "wd": 1.493656855461764e-05
+      },
+      "surrogate_mse": 0.15200364079756348,
+      "full_val_mse": 0.10379528317317357,
+      "rank_surrogate": 4,
+      "rank_full": 2
+    },
+    {
+      "candidate_id": 5,
+      "theta": {
+        "k1": 37,
+        "k2": 49,
+        "K": 5,
+        "p_drop": 0.004116898859160489,
+        "lambda_phys": 0.07579479953347994,
+        "eta": 0.004622589001020828,
+        "wd": 4.3352817949515615e-05
+      },
+      "surrogate_mse": 0.1271685764999328,
+      "full_val_mse": 0.11337325645734421,
+      "rank_surrogate": 1,
+      "rank_full": 4
+    }
+  ]
+}
