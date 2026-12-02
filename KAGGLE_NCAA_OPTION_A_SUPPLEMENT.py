@@ -606,15 +606,18 @@ class MultiWaveletFilterBank(nn.Module):
 
     def forward(self, z: torch.Tensor, wavelet_type: Optional[str] = None) -> torch.Tensor:
         wtype = (wavelet_type or self.wavelet_type).lower()
-        z_c = z.clamp(-5.0, 5.0)
+        # C^inf smooth bounded coordinate mapping: z_smooth = c * tanh(z / c) (c = 5.0)
+        # Replaces piecewise hard clipping to ensure globally non-zero gradients
+        c = 5.0
+        z_smooth = c * torch.tanh(z / c)
         omegas = self.get_frequencies().unsqueeze(0).unsqueeze(0)
         if wtype == "morlet":
-            return torch.exp(-0.5 * z_c**2) * torch.cos(omegas * z_c)
+            return torch.exp(-0.5 * z_smooth**2) * torch.cos(omegas * z_smooth)
         elif wtype == "mexhat":
-            z_scaled = z_c * (omegas / (self.omega0.abs().unsqueeze(0).unsqueeze(0) + 1e-5))
+            z_scaled = z_smooth * (omegas / (self.omega0.abs().unsqueeze(0).unsqueeze(0) + 1e-5))
             return (1.0 - z_scaled**2) * torch.exp(-0.5 * z_scaled**2)
         elif wtype == "dog":
-            z_scaled = z_c * (omegas / (self.omega0.abs().unsqueeze(0).unsqueeze(0) + 1e-5))
+            z_scaled = z_smooth * (omegas / (self.omega0.abs().unsqueeze(0).unsqueeze(0) + 1e-5))
             return -z_scaled * torch.exp(-0.5 * z_scaled**2)
         raise ValueError(f"Unknown wavelet_type: {wtype}")
 
