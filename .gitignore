@@ -7,6 +7,7 @@ scratch*/
 *.bbl
 *.blg
 *.log
+!tests/test_results.log
 *.out
 *.toc
 *.fls

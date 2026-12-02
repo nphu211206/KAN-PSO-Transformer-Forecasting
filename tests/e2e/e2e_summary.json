@@ -1,0 +1,3954 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-02T09:54:34.009385+00:00",
+  "environment": {
+    "python_version": "3.13.7",
+    "pytest_version": "9.1.1",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch_version": "2.13.0+cpu",
+    "cuda_available": false
+  },
+  "execution_summary": {
+    "overall_status": "PASSED",
+    "exit_code": 0,
+    "total_tests": 365,
+    "collected": 365,
+    "passed": 365,
+    "failed": 0,
+    "skipped": 0,
+    "total_duration_seconds": 7.401,
+    "meets_minimum_thresholds": true
+  },
+  "configuration": {
+    "tier_requested": "all",
+    "feature_filter": null,
+    "fast_mode": true,
+    "target_directories": [
+      "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage",
+      "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner",
+      "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature",
+      "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world"
+    ]
+  },
+  "tier_breakdown": {
+    "tier1_feature_coverage": {
+      "tier_id": 1,
+      "name": "Tier 1: Feature Coverage (F01-F36)",
+      "total": 230,
+      "collected": 230,
+      "passed": 230,
+      "failed": 0,
+      "skipped": 0,
+      "duration_seconds": 3.714,
+      "threshold_required": 95,
+      "threshold_met": true
+    },
+    "tier2_boundary_corner": {
+      "tier_id": 2,
+      "name": "Tier 2: Boundary & Corner Cases",
+      "total": 97,
+      "collected": 97,
+      "passed": 97,
+      "failed": 0,
+      "skipped": 0,
+      "duration_seconds": 0.375,
+      "threshold_required": 95,
+      "threshold_met": true
+    },
+    "tier3_cross_feature": {
+      "tier_id": 3,
+      "name": "Tier 3: Pairwise Combinations",
+      "total": 22,
+      "collected": 22,
+      "passed": 22,
+      "failed": 0,
+      "skipped": 0,
+      "duration_seconds": 0.2,
+      "threshold_required": 20,
+      "threshold_met": true
+    },
+    "tier4_real_world": {
+      "tier_id": 4,
+      "name": "Tier 4: Realistic Telemetry Forecasting Scenarios",
+      "total": 16,
+      "collected": 16,
+      "passed": 16,
+      "failed": 0,
+      "skipped": 0,
+      "duration_seconds": 0.845,
+      "threshold_required": 5,
+      "threshold_met": true
+    }
+  },
+  "features_summary": {
+    "F01": {
+      "name": "Reversible Instance Normalization (RevIN)",
+      "total_count": 11,
+      "passed_count": 11,
+      "status": "PASSED"
+    },
+    "F02": {
+      "name": "Target-Channel RevIN Denormalization",
+      "total_count": 16,
+      "passed_count": 16,
+      "status": "PASSED"
+    },
+    "F03": {
+      "name": "Multi-Kernel Series Decomposition (MKSD)",
+      "total_count": 11,
+      "passed_count": 11,
+      "status": "PASSED"
+    },
+    "F04": {
+      "name": "Direct Linear Trend Projection",
+      "total_count": 16,
+      "passed_count": 16,
+      "status": "PASSED"
+    },
+    "F05": {
+      "name": "Direct Linear Seasonal Projection",
+      "total_count": 16,
+      "passed_count": 16,
+      "status": "PASSED"
+    },
+    "F06": {
+      "name": "Temporal Patch Embedding",
+      "total_count": 11,
+      "passed_count": 11,
+      "status": "PASSED"
+    },
+    "F07": {
+      "name": "Stacked Pre-LayerNorm TC-WavKAN Blocks",
+      "total_count": 11,
+      "passed_count": 11,
+      "status": "PASSED"
+    },
+    "F08": {
+      "name": "Local 1D Depthwise Convolution",
+      "total_count": 11,
+      "passed_count": 11,
+      "status": "PASSED"
+    },
+    "F09": {
+      "name": "Continuous Dyadic Wavelet Filter Bank",
+      "total_count": 11,
+      "passed_count": 11,
+      "status": "PASSED"
+    },
+    "F10": {
+      "name": "C^inf Smooth Bounded Coordinate Mapping",
+      "total_count": 11,
+      "passed_count": 11,
+      "status": "PASSED"
+    },
+    "F11": {
+      "name": "Dynamic Patch Positional Mixing",
+      "total_count": 16,
+      "passed_count": 16,
+      "status": "PASSED"
+    },
+    "F12": {
+      "name": "DropKAN Stochastic Edge Regularization",
+      "total_count": 11,
+      "passed_count": 11,
+      "status": "PASSED"
+    },
+    "F13": {
+      "name": "Scalable O(D*N) Inter-Patch Token Mixing",
+      "total_count": 13,
+      "passed_count": 13,
+      "status": "PASSED"
+    },
+    "F14": {
+      "name": "Deep Cross-Channel Patch Mixer",
+      "total_count": 6,
+      "passed_count": 6,
+      "status": "PASSED"
+    },
+    "F15": {
+      "name": "Adaptive Dual FFT Head (Time + Spectral)",
+      "total_count": 11,
+      "passed_count": 11,
+      "status": "PASSED"
+    },
+    "F16": {
+      "name": "Instance-Adaptive Neural Router",
+      "total_count": 6,
+      "passed_count": 6,
+      "status": "PASSED"
+    },
+    "F17": {
+      "name": "Asymptotic Linear Recovery (Proposition 1)",
+      "total_count": 6,
+      "passed_count": 6,
+      "status": "PASSED"
+    },
+    "F18": {
+      "name": "Canonical CLPSO Swarm Optimizer",
+      "total_count": 6,
+      "passed_count": 6,
+      "status": "PASSED"
+    },
+    "F19": {
+      "name": "Swarm Diversity Metric S(t)",
+      "total_count": 11,
+      "passed_count": 11,
+      "status": "PASSED"
+    },
+    "F20": {
+      "name": "Bilevel HPO with Contiguous Surrogate Split",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F21": {
+      "name": "Bijective 7D Search Space Embedding",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F22": {
+      "name": "IEEE C57.91 / IEC 60076-7 Thermal ODE",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F23": {
+      "name": "Winding Hot-Spot Temperature (HST) Calculation",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F24": {
+      "name": "Arrhenius Relative Insulation Aging Rate",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F25": {
+      "name": "Dynamic Thermal Rating (DTR) Alert Assessment",
+      "total_count": 6,
+      "passed_count": 6,
+      "status": "PASSED"
+    },
+    "F26": {
+      "name": "Chronological Split & Leakage Prevention",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F27": {
+      "name": "S / MS / M Multi-Task Standardization",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F28": {
+      "name": "Canonical 5-Seed Randomization Suite",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F29": {
+      "name": "Non-Parametric Hypothesis Testing Suite",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F30": {
+      "name": "Comprehensive Baseline Model Registry",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F31": {
+      "name": "Hardware Resource & Complexity Profiler",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F32": {
+      "name": "LaTeX NCAA Article Generator",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F33": {
+      "name": "Cover Letter & Ethics Declarations",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F34": {
+      "name": "Multi-Tier Adversarial E2E Test Suite",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F35": {
+      "name": "Strategic Risk Management & Decision Framework",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    },
+    "F36": {
+      "name": "Novelty Red-Team & Prior-Art Audit",
+      "total_count": 5,
+      "passed_count": 5,
+      "status": "PASSED"
+    }
+  },
+  "failures": [],
+  "test_details": [
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_inventory_modular.py::test_f01_01_modular_package_layout_and_init",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_inventory_modular.py",
+      "name": "test_f01_01_modular_package_layout_and_init",
+      "tier": 1,
+      "feature": "F01",
+      "outcome": "passed",
+      "duration": 0.06278489999976955,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_inventory_modular.py::test_f01_02_backward_compatibility_aliases",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_inventory_modular.py",
+      "name": "test_f01_02_backward_compatibility_aliases",
+      "tier": 1,
+      "feature": "F01",
+      "outcome": "passed",
+      "duration": 0.0018372000004092115,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_inventory_modular.py::test_f01_03_zero_dead_legacy_or_corrupt_dumps_in_root",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_inventory_modular.py",
+      "name": "test_f01_03_zero_dead_legacy_or_corrupt_dumps_in_root",
+      "tier": 1,
+      "feature": "F01",
+      "outcome": "passed",
+      "duration": 0.002039000000422675,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_inventory_modular.py::test_f01_04_public_api_import_integrity",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_inventory_modular.py",
+      "name": "test_f01_04_public_api_import_integrity",
+      "tier": 1,
+      "feature": "F01",
+      "outcome": "passed",
+      "duration": 0.001726000000417116,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_inventory_modular.py::test_f01_05_adaptive_model_factory_conftest_contract",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_inventory_modular.py",
+      "name": "test_f01_05_adaptive_model_factory_conftest_contract",
+      "tier": 1,
+      "feature": "F01",
+      "outcome": "passed",
+      "duration": 0.01302639999994426,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_inventory_modular.py::test_f01_06_model_instantiation_with_defaults",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_inventory_modular.py",
+      "name": "test_f01_06_model_instantiation_with_defaults",
+      "tier": 1,
+      "feature": "F01",
+      "outcome": "passed",
+      "duration": 0.005670599999575643,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f02_01_target_slice_multivariate_to_univariate_shape",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f02_01_target_slice_multivariate_to_univariate_shape",
+      "tier": 1,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.002957000000151311,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f02_02_target_slice_exact_reconstruction_invariant",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f02_02_target_slice_exact_reconstruction_invariant",
+      "tier": 1,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.003927800000383286,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f02_03_per_channel_learned_affine_inversion_for_target",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f02_03_per_channel_learned_affine_inversion_for_target",
+      "tier": 1,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.002511500000309752,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f02_04_arbitrary_target_slice_indexing_support",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f02_04_arbitrary_target_slice_indexing_support",
+      "tier": 1,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.0026264999996783445,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f02_05_flatline_zero_variance_safe_gamma_and_eps",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f02_05_flatline_zero_variance_safe_gamma_and_eps",
+      "tier": 1,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.0029226999999991676,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f04_01_trend_projection_matrix_dimensions",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f04_01_trend_projection_matrix_dimensions",
+      "tier": 1,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.0042994000000362576,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f04_02_linear_trend_ramp_extrapolation_exactness",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f04_02_linear_trend_ramp_extrapolation_exactness",
+      "tier": 1,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.002542499999890424,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f04_03_multivariate_to_univariate_channel_projection",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f04_03_multivariate_to_univariate_channel_projection",
+      "tier": 1,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.0023477000004277215,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f04_04_gradient_flow_and_parameter_accounting",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f04_04_gradient_flow_and_parameter_accounting",
+      "tier": 1,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.0022460999994109443,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f04_05_trend_projection_invariance_to_seasonal_perturbation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f04_05_trend_projection_invariance_to_seasonal_perturbation",
+      "tier": 1,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.002902300000187097,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f05_01_zero_mean_seasonal_component_property",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f05_01_zero_mean_seasonal_component_property",
+      "tier": 1,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.0020513999998001964,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f05_02_seasonal_linear_branch_forward_pass_shape",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f05_02_seasonal_linear_branch_forward_pass_shape",
+      "tier": 1,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.003771600000163744,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f05_03_seasonal_linear_gradient_preservation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f05_03_seasonal_linear_gradient_preservation",
+      "tier": 1,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.0026261000007252733,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f05_04_harmonic_phase_tracking_linear_capacity",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f05_04_harmonic_phase_tracking_linear_capacity",
+      "tier": 1,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 1.334790800000519,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py::test_f05_05_orthogonality_of_trend_and_seasonal_linear_heads",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f01_to_f05_deficit_features.py",
+      "name": "test_f05_05_orthogonality_of_trend_and_seasonal_linear_heads",
+      "tier": 1,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.0056306000001313805,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f02_legacy_bugs.py::test_f02_01_bspline_grid_update_algebraic_reconciliation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f02_legacy_bugs.py",
+      "name": "test_f02_01_bspline_grid_update_algebraic_reconciliation",
+      "tier": 1,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.0025545000003148743,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f02_legacy_bugs.py::test_f02_02_vram_profiler_never_zero_mb",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f02_legacy_bugs.py",
+      "name": "test_f02_02_vram_profiler_never_zero_mb",
+      "tier": 1,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.002375800000208983,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f02_legacy_bugs.py::test_f02_03_canonical_seed_standardization",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f02_legacy_bugs.py",
+      "name": "test_f02_03_canonical_seed_standardization",
+      "tier": 1,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.0022343000000546454,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f02_legacy_bugs.py::test_f02_04_exact_student_t_confidence_intervals_no_normal_approx",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f02_legacy_bugs.py",
+      "name": "test_f02_04_exact_student_t_confidence_intervals_no_normal_approx",
+      "tier": 1,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.0022372000007635506,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f02_legacy_bugs.py::test_f02_05_deterministic_seeding_reproducibility",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f02_legacy_bugs.py",
+      "name": "test_f02_05_deterministic_seeding_reproducibility",
+      "tier": 1,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.006805100000292441,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f02_legacy_bugs.py::test_f02_06_purge_legacy_jargon_strings",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f02_legacy_bugs.py",
+      "name": "test_f02_06_purge_legacy_jargon_strings",
+      "tier": 1,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.002779599999939819,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f03_clpso_mechanics.py::test_f03_01_exemplar_probability_monotonicity_and_bounds",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f03_clpso_mechanics.py",
+      "name": "test_f03_01_exemplar_probability_monotonicity_and_bounds",
+      "tier": 1,
+      "feature": "F03",
+      "outcome": "passed",
+      "duration": 0.002325900000414549,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f03_clpso_mechanics.py::test_f03_02_clerc_constriction_factor_exact_value",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f03_clpso_mechanics.py",
+      "name": "test_f03_02_clerc_constriction_factor_exact_value",
+      "tier": 1,
+      "feature": "F03",
+      "outcome": "passed",
+      "duration": 0.002118200000040815,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f03_clpso_mechanics.py::test_f03_03_tournament_selection_single_exemplar_integrity",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f03_clpso_mechanics.py",
+      "name": "test_f03_03_tournament_selection_single_exemplar_integrity",
+      "tier": 1,
+      "feature": "F03",
+      "outcome": "passed",
+      "duration": 0.0022091000000727945,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f03_clpso_mechanics.py::test_f03_04_stagnation_counter_and_refresh_gap",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f03_clpso_mechanics.py",
+      "name": "test_f03_04_stagnation_counter_and_refresh_gap",
+      "tier": 1,
+      "feature": "F03",
+      "outcome": "passed",
+      "duration": 0.0020634000002246466,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f03_clpso_mechanics.py::test_f03_05_population_diversity_metric_calculation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f03_clpso_mechanics.py",
+      "name": "test_f03_05_population_diversity_metric_calculation",
+      "tier": 1,
+      "feature": "F03",
+      "outcome": "passed",
+      "duration": 0.002666099999260041,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f03_clpso_mechanics.py::test_f03_06_clpso_sphere_benchmark_optimization_convergence",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f03_clpso_mechanics.py",
+      "name": "test_f03_06_clpso_sphere_benchmark_optimization_convergence",
+      "tier": 1,
+      "feature": "F03",
+      "outcome": "passed",
+      "duration": 0.004108599999653961,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f04_bilevel_optim.py::test_f04_01_structural_search_space_definition_and_bounds",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f04_bilevel_optim.py",
+      "name": "test_f04_01_structural_search_space_definition_and_bounds",
+      "tier": 1,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.0018200999998043699,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f04_bilevel_optim.py::test_f04_02_kernel_ordering_constraint_enforcement",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f04_bilevel_optim.py",
+      "name": "test_f04_02_kernel_ordering_constraint_enforcement",
+      "tier": 1,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.0017418999996152706,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f04_bilevel_optim.py::test_f04_03_inner_loop_adamw_warmup_budget_compatibility",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f04_bilevel_optim.py",
+      "name": "test_f04_03_inner_loop_adamw_warmup_budget_compatibility",
+      "tier": 1,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.0017621000001781795,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f04_bilevel_optim.py::test_f04_04_surrogate_fitness_eval_on_unseen_val_only",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f04_bilevel_optim.py",
+      "name": "test_f04_04_surrogate_fitness_eval_on_unseen_val_only",
+      "tier": 1,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.01331979999986288,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f04_bilevel_optim.py::test_f04_05_outer_loop_fault_tolerance_on_invalid_candidate",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f04_bilevel_optim.py",
+      "name": "test_f04_05_outer_loop_fault_tolerance_on_invalid_candidate",
+      "tier": 1,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.0023666999995839433,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f04_bilevel_optim.py::test_f04_06_end_to_end_micro_bilevel_optimization_step",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f04_bilevel_optim.py",
+      "name": "test_f04_06_end_to_end_micro_bilevel_optimization_step",
+      "tier": 1,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.04423099999985425,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f05_proxy_spearman.py::test_f05_01_trailing_partition_temporal_buffer_gap",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f05_proxy_spearman.py",
+      "name": "test_f05_01_trailing_partition_temporal_buffer_gap",
+      "tier": 1,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.0020901000002595538,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f05_proxy_spearman.py::test_f05_02_zero_raw_timestamp_leakage_between_sliding_windows",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f05_proxy_spearman.py",
+      "name": "test_f05_02_zero_raw_timestamp_leakage_between_sliding_windows",
+      "tier": 1,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.0031346999999186664,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f05_proxy_spearman.py::test_f05_03_non_zero_window_guarantee_extreme_horizon",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f05_proxy_spearman.py",
+      "name": "test_f05_03_non_zero_window_guarantee_extreme_horizon",
+      "tier": 1,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.002666000000317581,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f05_proxy_spearman.py::test_f05_04_short_series_boundary_error_handling",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f05_proxy_spearman.py",
+      "name": "test_f05_04_short_series_boundary_error_handling",
+      "tier": 1,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.002125100000284874,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f05_proxy_spearman.py::test_f05_05_spearman_rank_correlation_calculation_exactness",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f05_proxy_spearman.py",
+      "name": "test_f05_05_spearman_rank_correlation_calculation_exactness",
+      "tier": 1,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.002947700000277109,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f05_proxy_spearman.py::test_f05_06_surrogate_proxy_fidelity_positive_correlation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f05_proxy_spearman.py",
+      "name": "test_f05_06_surrogate_proxy_fidelity_positive_correlation",
+      "tier": 1,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.0027284000002509856,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f06_multivariate_backbone.py::test_f06_01_multivariate_to_univariate_m_to_s_shape",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f06_multivariate_backbone.py",
+      "name": "test_f06_01_multivariate_to_univariate_m_to_s_shape",
+      "tier": 1,
+      "feature": "F06",
+      "outcome": "passed",
+      "duration": 0.006849899999906484,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f06_multivariate_backbone.py::test_f06_02_multivariate_to_multivariate_m_to_m_shape",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f06_multivariate_backbone.py",
+      "name": "test_f06_02_multivariate_to_multivariate_m_to_m_shape",
+      "tier": 1,
+      "feature": "F06",
+      "outcome": "passed",
+      "duration": 0.006611399999655987,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f06_multivariate_backbone.py::test_f06_03_autograd_cross_channel_load_coupling",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f06_multivariate_backbone.py",
+      "name": "test_f06_03_autograd_cross_channel_load_coupling",
+      "tier": 1,
+      "feature": "F06",
+      "outcome": "passed",
+      "duration": 0.011383499999737978,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f06_multivariate_backbone.py::test_f06_04_revin_per_channel_affine_normalization_and_denorm",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f06_multivariate_backbone.py",
+      "name": "test_f06_04_revin_per_channel_affine_normalization_and_denorm",
+      "tier": 1,
+      "feature": "F06",
+      "outcome": "passed",
+      "duration": 0.002688800000214542,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f06_multivariate_backbone.py::test_f06_05_proposition1_asymptotic_linear_recovery_gate_zero",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f06_multivariate_backbone.py",
+      "name": "test_f06_05_proposition1_asymptotic_linear_recovery_gate_zero",
+      "tier": 1,
+      "feature": "F06",
+      "outcome": "passed",
+      "duration": 0.010458700000526733,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f06_multivariate_backbone.py::test_f06_06_single_batch_inference_and_gradient_flow",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f06_multivariate_backbone.py",
+      "name": "test_f06_06_single_batch_inference_and_gradient_flow",
+      "tier": 1,
+      "feature": "F06",
+      "outcome": "passed",
+      "duration": 0.013671600000179751,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f07_smooth_wavelet.py::test_f07_01_smooth_tanh_bounding_range_invariance",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f07_smooth_wavelet.py",
+      "name": "test_f07_01_smooth_tanh_bounding_range_invariance",
+      "tier": 1,
+      "feature": "F07",
+      "outcome": "passed",
+      "duration": 0.0028763999998773215,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f07_smooth_wavelet.py::test_f07_02_strictly_positive_derivative_no_dead_zones",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f07_smooth_wavelet.py",
+      "name": "test_f07_02_strictly_positive_derivative_no_dead_zones",
+      "tier": 1,
+      "feature": "F07",
+      "outcome": "passed",
+      "duration": 0.002710800000386371,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f07_smooth_wavelet.py::test_f07_03_first_order_identity_preservation_near_origin",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f07_smooth_wavelet.py",
+      "name": "test_f07_03_first_order_identity_preservation_near_origin",
+      "tier": 1,
+      "feature": "F07",
+      "outcome": "passed",
+      "duration": 0.0023670999999012565,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f07_smooth_wavelet.py::test_f07_04_morlet_wavelet_activation_smoothness_and_boundedness",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f07_smooth_wavelet.py",
+      "name": "test_f07_04_morlet_wavelet_activation_smoothness_and_boundedness",
+      "tier": 1,
+      "feature": "F07",
+      "outcome": "passed",
+      "duration": 0.002589800000350806,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f07_smooth_wavelet.py::test_f07_05_gradient_backprop_under_extreme_inputs",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f07_smooth_wavelet.py",
+      "name": "test_f07_05_gradient_backprop_under_extreme_inputs",
+      "tier": 1,
+      "feature": "F07",
+      "outcome": "passed",
+      "duration": 0.0026586000003590016,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f07_smooth_wavelet.py::test_f07_06_wavelet_filter_bank_integration_with_smooth_bounding",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f07_smooth_wavelet.py",
+      "name": "test_f07_06_wavelet_filter_bank_integration_with_smooth_bounding",
+      "tier": 1,
+      "feature": "F07",
+      "outcome": "passed",
+      "duration": 0.0029824999996890256,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f08_ieee_physics.py::test_f08_arrhenius_activation_energy_calibration",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f08_ieee_physics.py",
+      "name": "test_f08_arrhenius_activation_energy_calibration",
+      "tier": 1,
+      "feature": "F08",
+      "outcome": "passed",
+      "duration": 0.0026720000000750588,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f08_ieee_physics.py::test_f08_thermal_inertia_regularization_loss_computation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f08_ieee_physics.py",
+      "name": "test_f08_thermal_inertia_regularization_loss_computation",
+      "tier": 1,
+      "feature": "F08",
+      "outcome": "passed",
+      "duration": 0.00293180000016946,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f08_ieee_physics.py::test_f08_differentiability_and_gradient_flow_through_physics_loss",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f08_ieee_physics.py",
+      "name": "test_f08_differentiability_and_gradient_flow_through_physics_loss",
+      "tier": 1,
+      "feature": "F08",
+      "outcome": "passed",
+      "duration": 0.010511500000120577,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f08_ieee_physics.py::test_f08_top_oil_to_hot_spot_thermal_coupling",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f08_ieee_physics.py",
+      "name": "test_f08_top_oil_to_hot_spot_thermal_coupling",
+      "tier": 1,
+      "feature": "F08",
+      "outcome": "passed",
+      "duration": 0.00788139999986015,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f08_ieee_physics.py::test_f08_dtr_dynamic_thermal_rating_alert_metrics",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f08_ieee_physics.py",
+      "name": "test_f08_dtr_dynamic_thermal_rating_alert_metrics",
+      "tier": 1,
+      "feature": "F08",
+      "outcome": "passed",
+      "duration": 0.00458119999984774,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f08_ieee_physics.py::test_f08_unphysical_temperature_boundary_guard",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f08_ieee_physics.py",
+      "name": "test_f08_unphysical_temperature_boundary_guard",
+      "tier": 1,
+      "feature": "F08",
+      "outcome": "passed",
+      "duration": 0.0025915000001077715,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f09_nomenclature.py::test_f09_master_nomenclature_table_presence_and_structure",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f09_nomenclature.py",
+      "name": "test_f09_master_nomenclature_table_presence_and_structure",
+      "tier": 1,
+      "feature": "F09",
+      "outcome": "passed",
+      "duration": 0.0029003999998167274,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f09_nomenclature.py::test_f09_elimination_of_symbol_overloading_s",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f09_nomenclature.py",
+      "name": "test_f09_elimination_of_symbol_overloading_s",
+      "tier": 1,
+      "feature": "F09",
+      "outcome": "passed",
+      "duration": 0.002469500000188418,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f09_nomenclature.py::test_f09_elimination_of_symbol_overloading_gamma_and_sigma",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f09_nomenclature.py",
+      "name": "test_f09_elimination_of_symbol_overloading_gamma_and_sigma",
+      "tier": 1,
+      "feature": "F09",
+      "outcome": "passed",
+      "duration": 0.002616299999772309,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f09_nomenclature.py::test_f09_equation_symbol_declaration_completeness",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f09_nomenclature.py",
+      "name": "test_f09_equation_symbol_declaration_completeness",
+      "tier": 1,
+      "feature": "F09",
+      "outcome": "passed",
+      "duration": 0.002231100000699371,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f09_nomenclature.py::test_f09_latex_syntax_and_math_environment_integrity",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f09_nomenclature.py",
+      "name": "test_f09_latex_syntax_and_math_environment_integrity",
+      "tier": 1,
+      "feature": "F09",
+      "outcome": "passed",
+      "duration": 0.0028381000001900247,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f09_nomenclature.py::test_f09_symbol_unit_consistency",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f09_nomenclature.py",
+      "name": "test_f09_symbol_unit_consistency",
+      "tier": 1,
+      "feature": "F09",
+      "outcome": "passed",
+      "duration": 0.0025185000004057656,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f10_theorem1_complexity.py::test_f10_theorem1_latex_statement_and_recurrent_purge",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f10_theorem1_complexity.py",
+      "name": "test_f10_theorem1_latex_statement_and_recurrent_purge",
+      "tier": 1,
+      "feature": "F10",
+      "outcome": "passed",
+      "duration": 0.0030661000000691274,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f10_theorem1_complexity.py::test_f10_analytical_flops_interpatch_mixing",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f10_theorem1_complexity.py",
+      "name": "test_f10_analytical_flops_interpatch_mixing",
+      "tier": 1,
+      "feature": "F10",
+      "outcome": "passed",
+      "duration": 0.0032895999997890613,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f10_theorem1_complexity.py::test_f10_theoretical_flops_comparison_vs_dense_attention",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f10_theorem1_complexity.py",
+      "name": "test_f10_theoretical_flops_comparison_vs_dense_attention",
+      "tier": 1,
+      "feature": "F10",
+      "outcome": "passed",
+      "duration": 0.0025314000004073023,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f10_theorem1_complexity.py::test_f10_empirical_linear_runtime_scaling_patch_dimension",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f10_theorem1_complexity.py",
+      "name": "test_f10_empirical_linear_runtime_scaling_patch_dimension",
+      "tier": 1,
+      "feature": "F10",
+      "outcome": "passed",
+      "duration": 0.03247030000011364,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f10_theorem1_complexity.py::test_f10_dual_fft_and_direct_head_complexity_bounds",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f10_theorem1_complexity.py",
+      "name": "test_f10_dual_fft_and_direct_head_complexity_bounds",
+      "tier": 1,
+      "feature": "F10",
+      "outcome": "passed",
+      "duration": 0.0020389999995131802,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f10_theorem1_complexity.py::test_f10_zero_parameter_recurrent_check",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f10_theorem1_complexity.py",
+      "name": "test_f10_zero_parameter_recurrent_check",
+      "tier": 1,
+      "feature": "F10",
+      "outcome": "passed",
+      "duration": 0.003822300000138057,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f11_01_positional_mixing_output_shape",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f11_01_positional_mixing_output_shape",
+      "tier": 1,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.004542100000435312,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f11_02_dynamic_patch_position_distinct_modulations",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f11_02_dynamic_patch_position_distinct_modulations",
+      "tier": 1,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.0033603000001676264,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f11_03_smooth_warmup_near_zero_initialization",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f11_03_smooth_warmup_near_zero_initialization",
+      "tier": 1,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.0028859999997621344,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f11_04_gradient_backprop_to_pos_embedding_and_mlp",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f11_04_gradient_backprop_to_pos_embedding_and_mlp",
+      "tier": 1,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.0031683000001976325,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f11_05_max_patches_boundary_safety",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f11_05_max_patches_boundary_safety",
+      "tier": 1,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.004491200000302342,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f15_01_dual_fft_head_output_shape_and_range",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f15_01_dual_fft_head_output_shape_and_range",
+      "tier": 1,
+      "feature": "F15",
+      "outcome": "passed",
+      "duration": 0.0033200999996552127,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f15_02_rfft_magnitude_soft_threshold_shrinkage",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f15_02_rfft_magnitude_soft_threshold_shrinkage",
+      "tier": 1,
+      "feature": "F15",
+      "outcome": "passed",
+      "duration": 0.0028769000000465894,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f15_03_irfft_exact_reconstruction_property",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f15_03_irfft_exact_reconstruction_property",
+      "tier": 1,
+      "feature": "F15",
+      "outcome": "passed",
+      "duration": 0.003991200000655226,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f15_04_time_and_spectral_branch_gated_convex_fusion",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f15_04_time_and_spectral_branch_gated_convex_fusion",
+      "tier": 1,
+      "feature": "F15",
+      "outcome": "passed",
+      "duration": 0.003833500000382628,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f15_05_spectral_weight_learnability_under_autograd",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f15_05_spectral_weight_learnability_under_autograd",
+      "tier": 1,
+      "feature": "F15",
+      "outcome": "passed",
+      "duration": 0.003973500000029162,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f19_01_swarm_diversity_normalized_bounds",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f19_01_swarm_diversity_normalized_bounds",
+      "tier": 1,
+      "feature": "F19",
+      "outcome": "passed",
+      "duration": 0.0026671999994505313,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f19_02_diversity_identically_zero_at_full_stagnation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f19_02_diversity_identically_zero_at_full_stagnation",
+      "tier": 1,
+      "feature": "F19",
+      "outcome": "passed",
+      "duration": 0.0023809000003893743,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f19_03_maximum_dispersion_opposite_hypercube_corners",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f19_03_maximum_dispersion_opposite_hypercube_corners",
+      "tier": 1,
+      "feature": "F19",
+      "outcome": "passed",
+      "duration": 0.00238989999934347,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f19_04_monotonic_decrease_during_swarm_convergence",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f19_04_monotonic_decrease_during_swarm_convergence",
+      "tier": 1,
+      "feature": "F19",
+      "outcome": "passed",
+      "duration": 0.002725400000144873,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f19_05_scale_invariance_under_hypercube_shifts",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f19_05_scale_invariance_under_hypercube_shifts",
+      "tier": 1,
+      "feature": "F19",
+      "outcome": "passed",
+      "duration": 0.002351800000269577,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f25_01_binary_alert_thresholds_ot_90_and_hst_110",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f25_01_binary_alert_thresholds_ot_90_and_hst_110",
+      "tier": 1,
+      "feature": "F25",
+      "outcome": "passed",
+      "duration": 0.0024930999998105108,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f25_02_perfect_alert_prediction_f1_score_one",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f25_02_perfect_alert_prediction_f1_score_one",
+      "tier": 1,
+      "feature": "F25",
+      "outcome": "passed",
+      "duration": 0.00254769999992277,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f25_03_false_alarm_and_missed_event_penalties",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f25_03_false_alarm_and_missed_event_penalties",
+      "tier": 1,
+      "feature": "F25",
+      "outcome": "passed",
+      "duration": 0.0025106999992203782,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f25_04_zero_alert_quiescent_regime_stability",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f25_04_zero_alert_quiescent_regime_stability",
+      "tier": 1,
+      "feature": "F25",
+      "outcome": "passed",
+      "duration": 0.0029022999997323495,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py::test_f25_05_lead_time_early_warning_evaluation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_f15_f19_f25_deficits.py",
+      "name": "test_f25_05_lead_time_early_warning_evaluation",
+      "tier": 1,
+      "feature": "F25",
+      "outcome": "passed",
+      "duration": 0.002815599999848928,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_proposition1_theory.py::test_f11_proposition1_latex_tautology_replacement",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_proposition1_theory.py",
+      "name": "test_f11_proposition1_latex_tautology_replacement",
+      "tier": 1,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.0030028999999558437,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_proposition1_theory.py::test_f11_empirical_lipschitz_continuity_bound",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_proposition1_theory.py",
+      "name": "test_f11_empirical_lipschitz_continuity_bound",
+      "tier": 1,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.21935080000093876,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_proposition1_theory.py::test_f11_bounded_gradient_variance_under_extreme_transients",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_proposition1_theory.py",
+      "name": "test_f11_bounded_gradient_variance_under_extreme_transients",
+      "tier": 1,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.15803580000010697,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_proposition1_theory.py::test_f11_router_convex_combination_spectral_bounds",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_proposition1_theory.py",
+      "name": "test_f11_router_convex_combination_spectral_bounds",
+      "tier": 1,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.008751599999868631,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_proposition1_theory.py::test_f11_asymptotic_dlinear_collapse_and_gradient_preservation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_proposition1_theory.py",
+      "name": "test_f11_asymptotic_dlinear_collapse_and_gradient_preservation",
+      "tier": 1,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.011163199999828066,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f11_proposition1_theory.py::test_f11_router_orthogonal_fft_variance_reduction",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f11_proposition1_theory.py",
+      "name": "test_f11_router_orthogonal_fft_variance_reduction",
+      "tier": 1,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.004821099999844591,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f12_bspline_algo1.py::test_f12_bspline_knot_boundary_collapse_simulation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f12_bspline_algo1.py",
+      "name": "test_f12_bspline_knot_boundary_collapse_simulation",
+      "tier": 1,
+      "feature": "F12",
+      "outcome": "passed",
+      "duration": 0.0027232000002186396,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f12_bspline_algo1.py::test_f12_bilevel_algo1_latex_structure_and_pseudocode_match",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f12_bspline_algo1.py",
+      "name": "test_f12_bilevel_algo1_latex_structure_and_pseudocode_match",
+      "tier": 1,
+      "feature": "F12",
+      "outcome": "passed",
+      "duration": 0.0031490999999732594,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f12_bspline_algo1.py::test_f12_tikhonov_regridding_adamw_buffer_invalidation_proof",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f12_bspline_algo1.py",
+      "name": "test_f12_tikhonov_regridding_adamw_buffer_invalidation_proof",
+      "tier": 1,
+      "feature": "F12",
+      "outcome": "passed",
+      "duration": 0.005091699999411503,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f12_bspline_algo1.py::test_f12_algo1_clpso_velocity_mechanics_sync",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f12_bspline_algo1.py",
+      "name": "test_f12_algo1_clpso_velocity_mechanics_sync",
+      "tier": 1,
+      "feature": "F12",
+      "outcome": "passed",
+      "duration": 0.0027307000000291737,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f12_bspline_algo1.py::test_f12_algorithm1_python_symbolic_step_isomorphism",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f12_bspline_algo1.py",
+      "name": "test_f12_algorithm1_python_symbolic_step_isomorphism",
+      "tier": 1,
+      "feature": "F12",
+      "outcome": "passed",
+      "duration": 0.0034873000004154164,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f12_bspline_algo1.py::test_f12_stagnation_counter_refresh_gap_boundary",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f12_bspline_algo1.py",
+      "name": "test_f12_stagnation_counter_refresh_gap_boundary",
+      "tier": 1,
+      "feature": "F12",
+      "outcome": "passed",
+      "duration": 0.003926599999886093,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f13_baselines_external.py::test_f13_pure_pytorch_baselines_forward_shapes_and_modes",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f13_baselines_external.py",
+      "name": "test_f13_pure_pytorch_baselines_forward_shapes_and_modes",
+      "tier": 1,
+      "feature": "F13",
+      "outcome": "passed",
+      "duration": 0.007522200000039447,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f13_baselines_external.py::test_f13_thermal_ode_physics_baseline_implementation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f13_baselines_external.py",
+      "name": "test_f13_thermal_ode_physics_baseline_implementation",
+      "tier": 1,
+      "feature": "F13",
+      "outcome": "passed",
+      "duration": 0.005199400000037713,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f13_baselines_external.py::test_f13_external_transformer_dataset_loader_and_schema",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f13_baselines_external.py",
+      "name": "test_f13_external_transformer_dataset_loader_and_schema",
+      "tier": 1,
+      "feature": "F13",
+      "outcome": "passed",
+      "duration": 0.006361300000662595,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f13_baselines_external.py::test_f13_sliding_window_split_leak_freeness_external_data",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f13_baselines_external.py",
+      "name": "test_f13_sliding_window_split_leak_freeness_external_data",
+      "tier": 1,
+      "feature": "F13",
+      "outcome": "passed",
+      "duration": 0.00920910000013464,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f13_baselines_external.py::test_f13_fair_budget_parity_protocol_validation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f13_baselines_external.py",
+      "name": "test_f13_fair_budget_parity_protocol_validation",
+      "tier": 1,
+      "feature": "F13",
+      "outcome": "passed",
+      "duration": 0.04221079999979338,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f13_baselines_external.py::test_f13_patchtst_revin_denorm_safeguard",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f13_baselines_external.py",
+      "name": "test_f13_patchtst_revin_denorm_safeguard",
+      "tier": 1,
+      "feature": "F13",
+      "outcome": "passed",
+      "duration": 0.005451400000310969,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f14_stats_suite.py::test_f14_diebold_mariano_test_hln_correction",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f14_stats_suite.py",
+      "name": "test_f14_diebold_mariano_test_hln_correction",
+      "tier": 1,
+      "feature": "F14",
+      "outcome": "passed",
+      "duration": 0.0037339000000429223,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f14_stats_suite.py::test_f14_omnibus_friedman_and_posthoc_nemenyi_tests",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f14_stats_suite.py",
+      "name": "test_f14_omnibus_friedman_and_posthoc_nemenyi_tests",
+      "tier": 1,
+      "feature": "F14",
+      "outcome": "passed",
+      "duration": 0.003061399999751302,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f14_stats_suite.py::test_f14_exact_discrete_wilcoxon_signed_rank_test",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f14_stats_suite.py",
+      "name": "test_f14_exact_discrete_wilcoxon_signed_rank_test",
+      "tier": 1,
+      "feature": "F14",
+      "outcome": "passed",
+      "duration": 0.006859600000097998,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f14_stats_suite.py::test_f14_holm_bonferroni_step_down_adjustment",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f14_stats_suite.py",
+      "name": "test_f14_holm_bonferroni_step_down_adjustment",
+      "tier": 1,
+      "feature": "F14",
+      "outcome": "passed",
+      "duration": 0.0024367000005440786,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f14_stats_suite.py::test_f14_student_t_confidence_interval_exact_coverage",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f14_stats_suite.py",
+      "name": "test_f14_student_t_confidence_interval_exact_coverage",
+      "tier": 1,
+      "feature": "F14",
+      "outcome": "passed",
+      "duration": 0.035120899999583344,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f14_stats_suite.py::test_f14_zero_variance_and_identical_sample_handling",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f14_stats_suite.py",
+      "name": "test_f14_zero_variance_and_identical_sample_handling",
+      "tier": 1,
+      "feature": "F14",
+      "outcome": "passed",
+      "duration": 0.00383609999971668,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f15_latex_template.py::test_f15_springer_class_and_style_files",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f15_latex_template.py",
+      "name": "test_f15_springer_class_and_style_files",
+      "tier": 1,
+      "feature": "F15",
+      "outcome": "passed",
+      "duration": 0.0034338000004936475,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f15_latex_template.py::test_f15_editorial_jargon_purged",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f15_latex_template.py",
+      "name": "test_f15_editorial_jargon_purged",
+      "tier": 1,
+      "feature": "F15",
+      "outcome": "passed",
+      "duration": 0.0073270000002594315,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f15_latex_template.py::test_f15_author_affiliation_hubt_verified",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f15_latex_template.py",
+      "name": "test_f15_author_affiliation_hubt_verified",
+      "tier": 1,
+      "feature": "F15",
+      "outcome": "passed",
+      "duration": 0.003366299999925104,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f15_latex_template.py::test_f15_first_person_singular_cover_letter",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f15_latex_template.py",
+      "name": "test_f15_first_person_singular_cover_letter",
+      "tier": 1,
+      "feature": "F15",
+      "outcome": "passed",
+      "duration": 0.002978900000016438,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f15_latex_template.py::test_f15_ai_use_and_mandatory_declarations",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f15_latex_template.py",
+      "name": "test_f15_ai_use_and_mandatory_declarations",
+      "tier": 1,
+      "feature": "F15",
+      "outcome": "passed",
+      "duration": 0.008577300000069954,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f15_latex_template.py::test_f15_bibtex_syntax_and_doi_audit",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f15_latex_template.py",
+      "name": "test_f15_bibtex_syntax_and_doi_audit",
+      "tier": 1,
+      "feature": "F15",
+      "outcome": "passed",
+      "duration": 0.0034633000000212633,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f16_figures_dpi.py::test_f16_figure_resolution_dpi_audit",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f16_figures_dpi.py",
+      "name": "test_f16_figure_resolution_dpi_audit",
+      "tier": 1,
+      "feature": "F16",
+      "outcome": "passed",
+      "duration": 0.011545000000296568,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f16_figures_dpi.py::test_f16_figure_typography_font_size",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f16_figures_dpi.py",
+      "name": "test_f16_figure_typography_font_size",
+      "tier": 1,
+      "feature": "F16",
+      "outcome": "passed",
+      "duration": 0.003252599999996164,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f16_figures_dpi.py::test_f16_fig1_montsinger_vs_arrhenius_formula",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f16_figures_dpi.py",
+      "name": "test_f16_fig1_montsinger_vs_arrhenius_formula",
+      "tier": 1,
+      "feature": "F16",
+      "outcome": "passed",
+      "duration": 0.0031937999997353472,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f16_figures_dpi.py::test_f16_fig2_morlet_wavelet_properties",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f16_figures_dpi.py",
+      "name": "test_f16_fig2_morlet_wavelet_properties",
+      "tier": 1,
+      "feature": "F16",
+      "outcome": "passed",
+      "duration": 0.0029304000004231057,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f16_figures_dpi.py::test_f16_fig5_dual_panel_fitness_and_sensitivity",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f16_figures_dpi.py",
+      "name": "test_f16_fig5_dual_panel_fitness_and_sensitivity",
+      "tier": 1,
+      "feature": "F16",
+      "outcome": "passed",
+      "duration": 0.02084519999971235,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f16_figures_dpi.py::test_f16_fig6_baseline_model_completeness",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f16_figures_dpi.py",
+      "name": "test_f16_fig6_baseline_model_completeness",
+      "tier": 1,
+      "feature": "F16",
+      "outcome": "passed",
+      "duration": 0.029523600000175065,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f17_hardware_profiling.py::test_f17_analytical_parameter_and_static_fp32_memory",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f17_hardware_profiling.py",
+      "name": "test_f17_analytical_parameter_and_static_fp32_memory",
+      "tier": 1,
+      "feature": "F17",
+      "outcome": "passed",
+      "duration": 0.005834600000071077,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f17_hardware_profiling.py::test_f17_peak_inference_vram_non_zero_invariant",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f17_hardware_profiling.py",
+      "name": "test_f17_peak_inference_vram_non_zero_invariant",
+      "tier": 1,
+      "feature": "F17",
+      "outcome": "passed",
+      "duration": 0.004780199999913748,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f17_hardware_profiling.py::test_f17_single_thread_cpu_latency_and_thread_restoration",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f17_hardware_profiling.py",
+      "name": "test_f17_single_thread_cpu_latency_and_thread_restoration",
+      "tier": 1,
+      "feature": "F17",
+      "outcome": "passed",
+      "duration": 0.016843300000346062,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f17_hardware_profiling.py::test_f17_synchronized_cuda_latency_or_graceful_cpu_fallback",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f17_hardware_profiling.py",
+      "name": "test_f17_synchronized_cuda_latency_or_graceful_cpu_fallback",
+      "tier": 1,
+      "feature": "F17",
+      "outcome": "passed",
+      "duration": 0.0037841000003027148,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f17_hardware_profiling.py::test_f17_master_profiler_orchestration",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f17_hardware_profiling.py",
+      "name": "test_f17_master_profiler_orchestration",
+      "tier": 1,
+      "feature": "F17",
+      "outcome": "passed",
+      "duration": 0.029807000000346306,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f17_hardware_profiling.py::test_f17_edge_profile_csv_schema_and_integrity",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f17_hardware_profiling.py",
+      "name": "test_f17_edge_profile_csv_schema_and_integrity",
+      "tier": 1,
+      "feature": "F17",
+      "outcome": "passed",
+      "duration": 0.01932489999990139,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f18_kaggle_export.py::test_f18_kaggle_runner_cli_interface_contract",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f18_kaggle_export.py",
+      "name": "test_f18_kaggle_runner_cli_interface_contract",
+      "tier": 1,
+      "feature": "F18",
+      "outcome": "passed",
+      "duration": 0.004560699999728968,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f18_kaggle_export.py::test_f18_automated_sharding_distribution",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f18_kaggle_export.py",
+      "name": "test_f18_automated_sharding_distribution",
+      "tier": 1,
+      "feature": "F18",
+      "outcome": "passed",
+      "duration": 0.0031079999998837593,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f18_kaggle_export.py::test_f18_deterministic_resume_checkpointing",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f18_kaggle_export.py",
+      "name": "test_f18_deterministic_resume_checkpointing",
+      "tier": 1,
+      "feature": "F18",
+      "outcome": "passed",
+      "duration": 0.007202600000255188,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f18_kaggle_export.py::test_f18_generate_all_artifacts_placeholder_mode",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f18_kaggle_export.py",
+      "name": "test_f18_generate_all_artifacts_placeholder_mode",
+      "tier": 1,
+      "feature": "F18",
+      "outcome": "passed",
+      "duration": 0.0054339000002983084,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f18_kaggle_export.py::test_f18_generate_all_artifacts_with_mock_results",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f18_kaggle_export.py",
+      "name": "test_f18_generate_all_artifacts_with_mock_results",
+      "tier": 1,
+      "feature": "F18",
+      "outcome": "passed",
+      "duration": 0.05599919999986014,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f18_kaggle_export.py::test_f18_export_bundle_self_containment",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f18_kaggle_export.py",
+      "name": "test_f18_export_bundle_self_containment",
+      "tier": 1,
+      "feature": "F18",
+      "outcome": "passed",
+      "duration": 0.002725800000007439,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f19_gate1_audit.py::test_f19_gate1_legacy_bug_resolution_checklist",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f19_gate1_audit.py",
+      "name": "test_f19_gate1_legacy_bug_resolution_checklist",
+      "tier": 1,
+      "feature": "F19",
+      "outcome": "passed",
+      "duration": 0.002308699999957753,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f19_gate1_audit.py::test_f19_gate1_backbone_and_physics_contract",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f19_gate1_audit.py",
+      "name": "test_f19_gate1_backbone_and_physics_contract",
+      "tier": 1,
+      "feature": "F19",
+      "outcome": "passed",
+      "duration": 0.010278500000367785,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f19_gate1_audit.py::test_f19_gate1_surrogate_leak_freeness_and_spearman",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f19_gate1_audit.py",
+      "name": "test_f19_gate1_surrogate_leak_freeness_and_spearman",
+      "tier": 1,
+      "feature": "F19",
+      "outcome": "passed",
+      "duration": 0.002676300000075571,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f19_gate1_audit.py::test_f19_gate1_latex_and_placeholder_compilation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f19_gate1_audit.py",
+      "name": "test_f19_gate1_latex_and_placeholder_compilation",
+      "tier": 1,
+      "feature": "F19",
+      "outcome": "passed",
+      "duration": 0.0021713000005547656,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f19_gate1_audit.py::test_f19_gate1_adversarial_audit_runner_exit_code",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f19_gate1_audit.py",
+      "name": "test_f19_gate1_adversarial_audit_runner_exit_code",
+      "tier": 1,
+      "feature": "F19",
+      "outcome": "passed",
+      "duration": 0.0019634999998743297,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f19_gate1_audit.py::test_f19_gate1_adversarial_audit_failure_on_injected_blocker",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f19_gate1_audit.py",
+      "name": "test_f19_gate1_adversarial_audit_failure_on_injected_blocker",
+      "tier": 1,
+      "feature": "F19",
+      "outcome": "passed",
+      "duration": 0.0017738999995344784,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f20_figure5_sensitivity_dataset_and_script",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f20_figure5_sensitivity_dataset_and_script",
+      "tier": 1,
+      "feature": "F20",
+      "outcome": "passed",
+      "duration": 0.00411000000030981,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f20_02_surrogate_split_window_coverage",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f20_02_surrogate_split_window_coverage",
+      "tier": 1,
+      "feature": "F20",
+      "outcome": "passed",
+      "duration": 0.0026755999997476465,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f20_03_surrogate_separation_margin_positive",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f20_03_surrogate_separation_margin_positive",
+      "tier": 1,
+      "feature": "F20",
+      "outcome": "passed",
+      "duration": 0.0026871999998547835,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f20_04_bilevel_convergence_monotonicity",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f20_04_bilevel_convergence_monotonicity",
+      "tier": 1,
+      "feature": "F20",
+      "outcome": "passed",
+      "duration": 0.003679800000099931,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f20_05_surrogate_window_dataset_batch_shapes",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f20_05_surrogate_window_dataset_batch_shapes",
+      "tier": 1,
+      "feature": "F20",
+      "outcome": "passed",
+      "duration": 0.002311600000211911,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f21_figure6_benchmark_models_and_relative_reductions",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f21_figure6_benchmark_models_and_relative_reductions",
+      "tier": 1,
+      "feature": "F21",
+      "outcome": "passed",
+      "duration": 0.003204399999958696,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f21_02_search_space_dimension_bounds",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f21_02_search_space_dimension_bounds",
+      "tier": 1,
+      "feature": "F21",
+      "outcome": "passed",
+      "duration": 0.002563699999882374,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f21_03_continuous_search_space_clamping",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f21_03_continuous_search_space_clamping",
+      "tier": 1,
+      "feature": "F21",
+      "outcome": "passed",
+      "duration": 0.0024879999996301194,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f21_04_velocity_clamping_20_percent",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f21_04_velocity_clamping_20_percent",
+      "tier": 1,
+      "feature": "F21",
+      "outcome": "passed",
+      "duration": 0.0024296000005961105,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f21_05_stagnation_counter_refresh",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f21_05_stagnation_counter_refresh",
+      "tier": 1,
+      "feature": "F21",
+      "outcome": "passed",
+      "duration": 0.0028223999993315374,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f22_docx_pipeline_and_audit",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f22_docx_pipeline_and_audit",
+      "tier": 1,
+      "feature": "F22",
+      "outcome": "passed",
+      "duration": 0.0022629999998571293,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f22_02_thermal_ode_exponential_response",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f22_02_thermal_ode_exponential_response",
+      "tier": 1,
+      "feature": "F22",
+      "outcome": "passed",
+      "duration": 0.0024748999999246735,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f22_03_thermal_time_constant_oil_rise",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f22_03_thermal_time_constant_oil_rise",
+      "tier": 1,
+      "feature": "F22",
+      "outcome": "passed",
+      "duration": 0.0018620000005284965,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f22_04_thermal_inertia_smoothness_penalty",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f22_04_thermal_inertia_smoothness_penalty",
+      "tier": 1,
+      "feature": "F22",
+      "outcome": "passed",
+      "duration": 0.0022481999999399704,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f22_05_thermal_ode_gradient_flow",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f22_05_thermal_ode_gradient_flow",
+      "tier": 1,
+      "feature": "F22",
+      "outcome": "passed",
+      "duration": 0.0022742000005564478,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f23_cover_letter_metadata_and_integrity",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f23_cover_letter_metadata_and_integrity",
+      "tier": 1,
+      "feature": "F23",
+      "outcome": "passed",
+      "duration": 0.0021463999996740313,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f23_02_hot_spot_temperature_formula_ieee",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f23_02_hot_spot_temperature_formula_ieee",
+      "tier": 1,
+      "feature": "F23",
+      "outcome": "passed",
+      "duration": 0.002017500000420114,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f23_03_hot_spot_temperature_load_exponent_range",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f23_03_hot_spot_temperature_load_exponent_range",
+      "tier": 1,
+      "feature": "F23",
+      "outcome": "passed",
+      "duration": 0.002445200000238401,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f23_04_hot_spot_ambient_temperature_coupling",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f23_04_hot_spot_ambient_temperature_coupling",
+      "tier": 1,
+      "feature": "F23",
+      "outcome": "passed",
+      "duration": 0.002315400000043155,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f23_05_hot_spot_overload_threshold_breach",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f23_05_hot_spot_overload_threshold_breach",
+      "tier": 1,
+      "feature": "F23",
+      "outcome": "passed",
+      "duration": 0.002139400000032765,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f24_declarations_metadata_and_compliance",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f24_declarations_metadata_and_compliance",
+      "tier": 1,
+      "feature": "F24",
+      "outcome": "passed",
+      "duration": 0.0025127999997494044,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f24_02_arrhenius_aging_reference_temperature",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f24_02_arrhenius_aging_reference_temperature",
+      "tier": 1,
+      "feature": "F24",
+      "outcome": "passed",
+      "duration": 0.0022408000004361384,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f24_03_arrhenius_aging_activation_energy_bounds",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f24_03_arrhenius_aging_activation_energy_bounds",
+      "tier": 1,
+      "feature": "F24",
+      "outcome": "passed",
+      "duration": 0.0022240000002966553,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f24_04_arrhenius_cumulative_equivalent_hours",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f24_04_arrhenius_cumulative_equivalent_hours",
+      "tier": 1,
+      "feature": "F24",
+      "outcome": "passed",
+      "duration": 0.0020045999995090824,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f24_05_arrhenius_monotonic_derivative_guarantee",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f24_05_arrhenius_monotonic_derivative_guarantee",
+      "tier": 1,
+      "feature": "F24",
+      "outcome": "passed",
+      "duration": 0.0022880999999870255,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py::test_f25_e2e_test_infrastructure_and_runner",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f20_to_f25_features.py",
+      "name": "test_f25_e2e_test_infrastructure_and_runner",
+      "tier": 1,
+      "feature": "F25",
+      "outcome": "passed",
+      "duration": 0.0023553000000902102,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f26_01_etth_canonical_12_4_4_partitioning",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f26_01_etth_canonical_12_4_4_partitioning",
+      "tier": 1,
+      "feature": "F26",
+      "outcome": "passed",
+      "duration": 0.0022334000000228116,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f26_02_ettm_canonical_15min_4x_counts",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f26_02_ettm_canonical_15min_4x_counts",
+      "tier": 1,
+      "feature": "F26",
+      "outcome": "passed",
+      "duration": 0.0022036999994270445,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f26_03_scaler_fit_strictly_on_train_set",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f26_03_scaler_fit_strictly_on_train_set",
+      "tier": 1,
+      "feature": "F26",
+      "outcome": "passed",
+      "duration": 0.004941100000451115,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f26_04_sliding_window_lookahead_quarantine",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f26_04_sliding_window_lookahead_quarantine",
+      "tier": 1,
+      "feature": "F26",
+      "outcome": "passed",
+      "duration": 0.002413199999864446,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f26_05_proportional_70_10_20_split_for_custom_series",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f26_05_proportional_70_10_20_split_for_custom_series",
+      "tier": 1,
+      "feature": "F26",
+      "outcome": "passed",
+      "duration": 0.002268500000354834,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f27_01_univariate_s_task_signature",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f27_01_univariate_s_task_signature",
+      "tier": 1,
+      "feature": "F27",
+      "outcome": "passed",
+      "duration": 0.006778000000394968,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f27_02_multivariate_to_univariate_ms_task_signature",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f27_02_multivariate_to_univariate_ms_task_signature",
+      "tier": 1,
+      "feature": "F27",
+      "outcome": "passed",
+      "duration": 0.009048900000379945,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f27_03_multivariate_to_multivariate_m_task_signature",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f27_03_multivariate_to_multivariate_m_task_signature",
+      "tier": 1,
+      "feature": "F27",
+      "outcome": "passed",
+      "duration": 0.007436100000177248,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f27_04_task_standardization_revin_channel_matching",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f27_04_task_standardization_revin_channel_matching",
+      "tier": 1,
+      "feature": "F27",
+      "outcome": "passed",
+      "duration": 0.007087499999670399,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f27_05_cross_channel_energy_exchange_in_ms_and_m",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f27_05_cross_channel_energy_exchange_in_ms_and_m",
+      "tier": 1,
+      "feature": "F27",
+      "outcome": "passed",
+      "duration": 0.011204599999928178,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f28_01_standard_seeds_constant_values",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f28_01_standard_seeds_constant_values",
+      "tier": 1,
+      "feature": "F28",
+      "outcome": "passed",
+      "duration": 0.0023845999999139167,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f28_02_bitwise_reproducibility_across_runs",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f28_02_bitwise_reproducibility_across_runs",
+      "tier": 1,
+      "feature": "F28",
+      "outcome": "passed",
+      "duration": 0.005413600000338192,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f28_03_seed_distinctness_invariance",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f28_03_seed_distinctness_invariance",
+      "tier": 1,
+      "feature": "F28",
+      "outcome": "passed",
+      "duration": 0.005320199999914621,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f28_04_exact_student_t_critical_values",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f28_04_exact_student_t_critical_values",
+      "tier": 1,
+      "feature": "F28",
+      "outcome": "passed",
+      "duration": 0.0018876999997701205,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f28_05_bessel_ddof1_sample_variance",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f28_05_bessel_ddof1_sample_variance",
+      "tier": 1,
+      "feature": "F28",
+      "outcome": "passed",
+      "duration": 0.0019393999996282218,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f29_01_wilcoxon_signed_rank_exact_discrete",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f29_01_wilcoxon_signed_rank_exact_discrete",
+      "tier": 1,
+      "feature": "F29",
+      "outcome": "passed",
+      "duration": 0.0024769000001469976,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f29_02_diebold_mariano_newey_west_hac",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f29_02_diebold_mariano_newey_west_hac",
+      "tier": 1,
+      "feature": "F29",
+      "outcome": "passed",
+      "duration": 0.0022995000003902533,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f29_03_omnibus_friedman_test_and_iman_davenport",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f29_03_omnibus_friedman_test_and_iman_davenport",
+      "tier": 1,
+      "feature": "F29",
+      "outcome": "passed",
+      "duration": 0.0028774999996130646,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f29_04_nemenyi_post_hoc_critical_difference",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f29_04_nemenyi_post_hoc_critical_difference",
+      "tier": 1,
+      "feature": "F29",
+      "outcome": "passed",
+      "duration": 0.03264469999976427,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f29_05_holm_bonferroni_step_down_correction",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f29_05_holm_bonferroni_step_down_correction",
+      "tier": 1,
+      "feature": "F29",
+      "outcome": "passed",
+      "duration": 0.0033165999998345796,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f30_01_nlinear_forward_shape_and_drift_neutralization",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f30_01_nlinear_forward_shape_and_drift_neutralization",
+      "tier": 1,
+      "feature": "F30",
+      "outcome": "passed",
+      "duration": 0.0024635000004309404,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f30_02_dlinear_trend_seasonal_decomposition",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f30_02_dlinear_trend_seasonal_decomposition",
+      "tier": 1,
+      "feature": "F30",
+      "outcome": "passed",
+      "duration": 0.002275399999689398,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f30_03_patchtst_channel_independence_and_patching",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f30_03_patchtst_channel_independence_and_patching",
+      "tier": 1,
+      "feature": "F30",
+      "outcome": "passed",
+      "duration": 0.006680700000288198,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f30_04_itransformer_inverted_dimension_projection",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f30_04_itransformer_inverted_dimension_projection",
+      "tier": 1,
+      "feature": "F30",
+      "outcome": "passed",
+      "duration": 0.005906899999445159,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py::test_f30_05_timekan_spline_or_rbf_baseline_compatibility",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f26_to_f30_data_baselines.py",
+      "name": "test_f30_05_timekan_spline_or_rbf_baseline_compatibility",
+      "tier": 1,
+      "feature": "F30",
+      "outcome": "passed",
+      "duration": 0.007159699999647273,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f31_01_parameter_counting_breakdown",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f31_01_parameter_counting_breakdown",
+      "tier": 1,
+      "feature": "F31",
+      "outcome": "passed",
+      "duration": 0.0026734000002761604,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f31_02_cpu_latency_benchmarking",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f31_02_cpu_latency_benchmarking",
+      "tier": 1,
+      "feature": "F31",
+      "outcome": "passed",
+      "duration": 0.013953900000160502,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f31_03_static_memory_estimation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f31_03_static_memory_estimation",
+      "tier": 1,
+      "feature": "F31",
+      "outcome": "passed",
+      "duration": 0.0026293000000805478,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f31_04_floating_point_ops_linear_scaling_vs_lookback",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f31_04_floating_point_ops_linear_scaling_vs_lookback",
+      "tier": 1,
+      "feature": "F31",
+      "outcome": "passed",
+      "duration": 0.002215699999851495,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f31_05_mock_cuda_vram_profiling_zero_check",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f31_05_mock_cuda_vram_profiling_zero_check",
+      "tier": 1,
+      "feature": "F31",
+      "outcome": "passed",
+      "duration": 0.002535900000111724,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f32_01_manuscript_latex_file_exists_and_non_empty",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f32_01_manuscript_latex_file_exists_and_non_empty",
+      "tier": 1,
+      "feature": "F32",
+      "outcome": "passed",
+      "duration": 0.002947299999959796,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f32_02_springer_nature_document_class",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f32_02_springer_nature_document_class",
+      "tier": 1,
+      "feature": "F32",
+      "outcome": "passed",
+      "duration": 0.0031983000003492634,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f32_03_latex_tables_and_bib_integrity",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f32_03_latex_tables_and_bib_integrity",
+      "tier": 1,
+      "feature": "F32",
+      "outcome": "passed",
+      "duration": 0.002230000000054133,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f32_04_all_six_figures_referenced_in_text",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f32_04_all_six_figures_referenced_in_text",
+      "tier": 1,
+      "feature": "F32",
+      "outcome": "passed",
+      "duration": 0.0023120000000744767,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f32_05_theorem_and_proposition_cross_references",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f32_05_theorem_and_proposition_cross_references",
+      "tier": 1,
+      "feature": "F32",
+      "outcome": "passed",
+      "duration": 0.0021545000004152826,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f33_01_cover_letter_single_author_first_person_singular",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f33_01_cover_letter_single_author_first_person_singular",
+      "tier": 1,
+      "feature": "F33",
+      "outcome": "passed",
+      "duration": 0.0023513000001003093,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f33_02_cover_letter_addressee_and_target_journal",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f33_02_cover_letter_addressee_and_target_journal",
+      "tier": 1,
+      "feature": "F33",
+      "outcome": "passed",
+      "duration": 0.0024061999997684325,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f33_03_declarations_ethics_and_conflict_of_interest",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f33_03_declarations_ethics_and_conflict_of_interest",
+      "tier": 1,
+      "feature": "F33",
+      "outcome": "passed",
+      "duration": 0.0031328000000030443,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f33_04_ai_assistance_transparency_disclosure",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f33_04_ai_assistance_transparency_disclosure",
+      "tier": 1,
+      "feature": "F33",
+      "outcome": "passed",
+      "duration": 0.002567999999882886,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f33_05_open_science_zenodo_and_github_links",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f33_05_open_science_zenodo_and_github_links",
+      "tier": 1,
+      "feature": "F33",
+      "outcome": "passed",
+      "duration": 0.0025365000001329463,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f34_01_runner_parser_cli_flags",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f34_01_runner_parser_cli_flags",
+      "tier": 1,
+      "feature": "F34",
+      "outcome": "passed",
+      "duration": 0.0027694999998857384,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f34_02_exit_code_enum_semantics",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f34_02_exit_code_enum_semantics",
+      "tier": 1,
+      "feature": "F34",
+      "outcome": "passed",
+      "duration": 0.0022174999999151623,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f34_03_json_report_generation_and_schema",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f34_03_json_report_generation_and_schema",
+      "tier": 1,
+      "feature": "F34",
+      "outcome": "passed",
+      "duration": 0.39523819999976695,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f34_04_feature_name_canonical_inventory_mapping",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f34_04_feature_name_canonical_inventory_mapping",
+      "tier": 1,
+      "feature": "F34",
+      "outcome": "passed",
+      "duration": 0.00216420000015205,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f34_05_tier_breakdown_threshold_checking",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f34_05_tier_breakdown_threshold_checking",
+      "tier": 1,
+      "feature": "F34",
+      "outcome": "passed",
+      "duration": 0.38995659999955024,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f35_01_gate0_evaluation_and_track_decision",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f35_01_gate0_evaluation_and_track_decision",
+      "tier": 1,
+      "feature": "F35",
+      "outcome": "passed",
+      "duration": 0.0031362999998236774,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f35_02_empirical_honesty_baseline_superiority_acknowledgment",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f35_02_empirical_honesty_baseline_superiority_acknowledgment",
+      "tier": 1,
+      "feature": "F35",
+      "outcome": "passed",
+      "duration": 0.0023505000003751775,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f35_03_test_set_zero_leakage_risk_mitigation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f35_03_test_set_zero_leakage_risk_mitigation",
+      "tier": 1,
+      "feature": "F35",
+      "outcome": "passed",
+      "duration": 0.001948799999354378,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f35_04_recurrent_purging_risk_closure",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f35_04_recurrent_purging_risk_closure",
+      "tier": 1,
+      "feature": "F35",
+      "outcome": "passed",
+      "duration": 0.003213300000425079,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f35_05_fair_compute_budget_parity_enforcement",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f35_05_fair_compute_budget_parity_enforcement",
+      "tier": 1,
+      "feature": "F35",
+      "outcome": "passed",
+      "duration": 0.0025270999999520427,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f36_01_prior_art_differentiation_matrix",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f36_01_prior_art_differentiation_matrix",
+      "tier": 1,
+      "feature": "F36",
+      "outcome": "passed",
+      "duration": 0.0026240999995934544,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f36_02_continuous_wavelet_vs_discrete_bspline_distinction",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f36_02_continuous_wavelet_vs_discrete_bspline_distinction",
+      "tier": 1,
+      "feature": "F36",
+      "outcome": "passed",
+      "duration": 0.002242000000023836,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f36_03_linear_token_complexity_vs_quadratic_patchtst",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f36_03_linear_token_complexity_vs_quadratic_patchtst",
+      "tier": 1,
+      "feature": "F36",
+      "outcome": "passed",
+      "duration": 0.0020365999998830375,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f36_04_arrhenius_aging_vs_montsinger_doubling",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f36_04_arrhenius_aging_vs_montsinger_doubling",
+      "tier": 1,
+      "feature": "F36",
+      "outcome": "passed",
+      "duration": 0.0019605000002229644,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py::test_f36_05_clerc_constriction_spectral_radius_proof",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier1_feature_coverage/test_f31_to_f36_stats_latex_e2e.py",
+      "name": "test_f36_05_clerc_constriction_spectral_radius_proof",
+      "tier": 1,
+      "feature": "F36",
+      "outcome": "passed",
+      "duration": 0.001734299999952782,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature1RevINBoundaries::test_b01_01_lookback_1_single_timestamp",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b01_01_lookback_1_single_timestamp",
+      "tier": 2,
+      "feature": "F01",
+      "outcome": "passed",
+      "duration": 0.0025614999999561405,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature1RevINBoundaries::test_b01_02_lookback_5000_extreme_length",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b01_02_lookback_5000_extreme_length",
+      "tier": 2,
+      "feature": "F01",
+      "outcome": "passed",
+      "duration": 0.003048800000215124,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature1RevINBoundaries::test_b01_03_zero_variance_constant_signal",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b01_03_zero_variance_constant_signal",
+      "tier": 2,
+      "feature": "F01",
+      "outcome": "passed",
+      "duration": 0.002103100000113045,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature1RevINBoundaries::test_b01_04_adversarial_negative_gamma",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b01_04_adversarial_negative_gamma",
+      "tier": 2,
+      "feature": "F01",
+      "outcome": "passed",
+      "duration": 0.0020118000006732473,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature1RevINBoundaries::test_b01_05_extreme_magnitude_dynamic_range",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b01_05_extreme_magnitude_dynamic_range",
+      "tier": 2,
+      "feature": "F01",
+      "outcome": "passed",
+      "duration": 0.0020546000000649656,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature2WaveletFilterBankBoundaries::test_b02_01_single_octave_k1",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b02_01_single_octave_k1",
+      "tier": 2,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.0019433999996181228,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature2WaveletFilterBankBoundaries::test_b02_02_large_octave_count_k15",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b02_02_large_octave_count_k15",
+      "tier": 2,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.0022690000000693544,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature2WaveletFilterBankBoundaries::test_b02_03_extreme_coordinate_clamping",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b02_03_extreme_coordinate_clamping",
+      "tier": 2,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.002469700000347075,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature2WaveletFilterBankBoundaries::test_b02_04_near_zero_base_frequency",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b02_04_near_zero_base_frequency",
+      "tier": 2,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.0028510000001915614,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature2WaveletFilterBankBoundaries::test_b02_05_large_octave_expansion_exponent",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b02_05_large_octave_expansion_exponent",
+      "tier": 2,
+      "feature": "F02",
+      "outcome": "passed",
+      "duration": 0.0026386000004094967,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature3ScalableInterPatchBoundaries::test_b03_01_single_patch_n1",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b03_01_single_patch_n1",
+      "tier": 2,
+      "feature": "F03",
+      "outcome": "passed",
+      "duration": 0.0036427999998522864,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature3ScalableInterPatchBoundaries::test_b03_02_large_patch_count_n250",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b03_02_large_patch_count_n250",
+      "tier": 2,
+      "feature": "F03",
+      "outcome": "passed",
+      "duration": 0.003972299999986717,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature3ScalableInterPatchBoundaries::test_b03_03_kernel_size_1_pointwise",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b03_03_kernel_size_1_pointwise",
+      "tier": 2,
+      "feature": "F03",
+      "outcome": "passed",
+      "duration": 0.003659399999833113,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature3ScalableInterPatchBoundaries::test_b03_04_kernel_size_larger_than_patches",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b03_04_kernel_size_larger_than_patches",
+      "tier": 2,
+      "feature": "F03",
+      "outcome": "passed",
+      "duration": 0.003376900000148453,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature3ScalableInterPatchBoundaries::test_b03_05_extreme_dropout_boundary_rates",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b03_05_extreme_dropout_boundary_rates",
+      "tier": 2,
+      "feature": "F03",
+      "outcome": "passed",
+      "duration": 0.003923699999177188,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature4PreLNAndDropKANBoundaries::test_b04_01_dropkan_rate_zero",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b04_01_dropkan_rate_zero",
+      "tier": 2,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.002251800000522053,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature4PreLNAndDropKANBoundaries::test_b04_02_dropkan_rate_near_one",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b04_02_dropkan_rate_near_one",
+      "tier": 2,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.00405929999988075,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature4PreLNAndDropKANBoundaries::test_b04_03_tcwavkan_block_single_channel_d1",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b04_03_tcwavkan_block_single_channel_d1",
+      "tier": 2,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.00802479999993011,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature4PreLNAndDropKANBoundaries::test_b04_04_tcwavkan_block_large_channel_d128",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b04_04_tcwavkan_block_large_channel_d128",
+      "tier": 2,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.005671100000199658,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature4PreLNAndDropKANBoundaries::test_b04_05_deep_stacked_8_layers_stability",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b04_05_deep_stacked_8_layers_stability",
+      "tier": 2,
+      "feature": "F04",
+      "outcome": "passed",
+      "duration": 0.026979900000242196,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature5Proposition1Boundaries::test_b05_01_router_extreme_input_bounds",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b05_01_router_extreme_input_bounds",
+      "tier": 2,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.0032266000002891815,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature5Proposition1Boundaries::test_b05_02_router_gradient_responsiveness",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b05_02_router_gradient_responsiveness",
+      "tier": 2,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.005414900000232592,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature5Proposition1Boundaries::test_b05_03_decomp_kernel_equals_sequence_length",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b05_03_decomp_kernel_equals_sequence_length",
+      "tier": 2,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.0022730000000592554,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature5Proposition1Boundaries::test_b05_04_decomp_kernel_size_1",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b05_04_decomp_kernel_size_1",
+      "tier": 2,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.0022109999999884167,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature5Proposition1Boundaries::test_b05_05_forced_gate_exact_boundary_values",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b05_05_forced_gate_exact_boundary_values",
+      "tier": 2,
+      "feature": "F05",
+      "outcome": "passed",
+      "duration": 0.010295500000665925,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature6SurrogateSplitBoundaries::test_b06_01_surrogate_split_minimal_dataset",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b06_01_surrogate_split_minimal_dataset",
+      "tier": 2,
+      "feature": "F06",
+      "outcome": "passed",
+      "duration": 0.0026702000000113912,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature6SurrogateSplitBoundaries::test_b06_02_surrogate_split_odd_sample_counts",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b06_02_surrogate_split_odd_sample_counts",
+      "tier": 2,
+      "feature": "F06",
+      "outcome": "passed",
+      "duration": 0.002305900000010297,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature6SurrogateSplitBoundaries::test_b06_03_surrogate_split_large_fraction",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b06_03_surrogate_split_large_fraction",
+      "tier": 2,
+      "feature": "F06",
+      "outcome": "passed",
+      "duration": 0.00247029999991355,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature6SurrogateSplitBoundaries::test_b06_04_surrogate_split_small_fraction",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b06_04_surrogate_split_small_fraction",
+      "tier": 2,
+      "feature": "F06",
+      "outcome": "passed",
+      "duration": 0.0018372999993516714,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature6SurrogateSplitBoundaries::test_b06_05_surrogate_split_zero_seed",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b06_05_surrogate_split_zero_seed",
+      "tier": 2,
+      "feature": "F06",
+      "outcome": "passed",
+      "duration": 0.001939900000252237,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature7CLPSOBoundaries::test_b07_01_clpso_single_particle_swarm",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b07_01_clpso_single_particle_swarm",
+      "tier": 2,
+      "feature": "F07",
+      "outcome": "passed",
+      "duration": 0.0018241000002490182,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature7CLPSOBoundaries::test_b07_02_clpso_two_particle_swarm",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b07_02_clpso_two_particle_swarm",
+      "tier": 2,
+      "feature": "F07",
+      "outcome": "passed",
+      "duration": 0.0022141999997984385,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature7CLPSOBoundaries::test_b07_03_clpso_zero_initial_velocity",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b07_03_clpso_zero_initial_velocity",
+      "tier": 2,
+      "feature": "F07",
+      "outcome": "passed",
+      "duration": 0.0018989999998666462,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature7CLPSOBoundaries::test_b07_04_clpso_boundary_initialization",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b07_04_clpso_boundary_initialization",
+      "tier": 2,
+      "feature": "F07",
+      "outcome": "passed",
+      "duration": 0.00191019999965647,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature7CLPSOBoundaries::test_b07_05_clpso_single_iteration_termination",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b07_05_clpso_single_iteration_termination",
+      "tier": 2,
+      "feature": "F07",
+      "outcome": "passed",
+      "duration": 0.0020202000000608678,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature8CosineAnnealingBoundaries::test_b08_01_cosine_zero_warmup_epochs",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b08_01_cosine_zero_warmup_epochs",
+      "tier": 2,
+      "feature": "F08",
+      "outcome": "passed",
+      "duration": 0.0022487000005639857,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature8CosineAnnealingBoundaries::test_b08_02_cosine_warmup_equals_total_epochs",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b08_02_cosine_warmup_equals_total_epochs",
+      "tier": 2,
+      "feature": "F08",
+      "outcome": "passed",
+      "duration": 0.002258399999846006,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature8CosineAnnealingBoundaries::test_b08_03_cosine_single_epoch_total",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b08_03_cosine_single_epoch_total",
+      "tier": 2,
+      "feature": "F08",
+      "outcome": "passed",
+      "duration": 0.002233600000181468,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature8CosineAnnealingBoundaries::test_b08_04_cosine_identical_min_max_lr",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b08_04_cosine_identical_min_max_lr",
+      "tier": 2,
+      "feature": "F08",
+      "outcome": "passed",
+      "duration": 0.0023247000008268515,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature8CosineAnnealingBoundaries::test_b08_05_cosine_zero_learning_rate",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b08_05_cosine_zero_learning_rate",
+      "tier": 2,
+      "feature": "F08",
+      "outcome": "passed",
+      "duration": 0.0018511000002945366,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature9KaggleScriptBoundaries::test_b09_01_cli_unknown_flags_handling",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b09_01_cli_unknown_flags_handling",
+      "tier": 2,
+      "feature": "F09",
+      "outcome": "passed",
+      "duration": 0.002038399999946705,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature9KaggleScriptBoundaries::test_b09_02_cli_extreme_lookback_horizon_args",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b09_02_cli_extreme_lookback_horizon_args",
+      "tier": 2,
+      "feature": "F09",
+      "outcome": "passed",
+      "duration": 0.0021233000002212066,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature9KaggleScriptBoundaries::test_b09_03_cli_single_seed_string",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b09_03_cli_single_seed_string",
+      "tier": 2,
+      "feature": "F09",
+      "outcome": "passed",
+      "duration": 0.0018654999998943822,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature9KaggleScriptBoundaries::test_b09_04_empty_dataset_path_fallback",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b09_04_empty_dataset_path_fallback",
+      "tier": 2,
+      "feature": "F09",
+      "outcome": "passed",
+      "duration": 0.0018970000000990694,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature9KaggleScriptBoundaries::test_b09_05_checkpoint_empty_model_state",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b09_05_checkpoint_empty_model_state",
+      "tier": 2,
+      "feature": "F09",
+      "outcome": "passed",
+      "duration": 0.007720300000073621,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature10MixedPrecisionAndSWABoundaries::test_b10_01_grad_scaler_zero_grad_step",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b10_01_grad_scaler_zero_grad_step",
+      "tier": 2,
+      "feature": "F10",
+      "outcome": "passed",
+      "duration": 0.0028602999996110157,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature10MixedPrecisionAndSWABoundaries::test_b10_02_grad_scaler_inf_loss_skipped",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b10_02_grad_scaler_inf_loss_skipped",
+      "tier": 2,
+      "feature": "F10",
+      "outcome": "passed",
+      "duration": 0.002532300000439136,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature10MixedPrecisionAndSWABoundaries::test_b10_03_swa_zero_updates",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b10_03_swa_zero_updates",
+      "tier": 2,
+      "feature": "F10",
+      "outcome": "passed",
+      "duration": 0.002491599999302707,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature10MixedPrecisionAndSWABoundaries::test_b10_04_swa_single_update",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b10_04_swa_single_update",
+      "tier": 2,
+      "feature": "F10",
+      "outcome": "passed",
+      "duration": 0.002722199999880104,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature10MixedPrecisionAndSWABoundaries::test_b10_05_grad_clip_norm_huge_threshold",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b10_05_grad_clip_norm_huge_threshold",
+      "tier": 2,
+      "feature": "F10",
+      "outcome": "passed",
+      "duration": 0.002859699999589793,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature11DynamicBatchSizingBoundaries::test_b11_01_dynamic_batch_boundary_h192",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b11_01_dynamic_batch_boundary_h192",
+      "tier": 2,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.002240799999981391,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature11DynamicBatchSizingBoundaries::test_b11_02_dynamic_batch_boundary_h193",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b11_02_dynamic_batch_boundary_h193",
+      "tier": 2,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.0021685000001525623,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature11DynamicBatchSizingBoundaries::test_b11_03_dynamic_batch_boundary_h336",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b11_03_dynamic_batch_boundary_h336",
+      "tier": 2,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.002107600000272214,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature11DynamicBatchSizingBoundaries::test_b11_04_dynamic_batch_boundary_h1",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b11_04_dynamic_batch_boundary_h1",
+      "tier": 2,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.002128300000094896,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature11DynamicBatchSizingBoundaries::test_b11_05_dynamic_batch_boundary_h10000",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b11_05_dynamic_batch_boundary_h10000",
+      "tier": 2,
+      "feature": "F11",
+      "outcome": "passed",
+      "duration": 0.0022403999996640778,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature12MultiSeedMetricsBoundaries::test_b12_01_single_sample_ddof1_nan_std",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b12_01_single_sample_ddof1_nan_std",
+      "tier": 2,
+      "feature": "F12",
+      "outcome": "passed",
+      "duration": 0.002290299999913259,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature12MultiSeedMetricsBoundaries::test_b12_02_identical_samples_zero_std",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b12_02_identical_samples_zero_std",
+      "tier": 2,
+      "feature": "F12",
+      "outcome": "passed",
+      "duration": 0.002308900000571157,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature12MultiSeedMetricsBoundaries::test_b12_03_zero_error_perfect_predictions",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b12_03_zero_error_perfect_predictions",
+      "tier": 2,
+      "feature": "F12",
+      "outcome": "passed",
+      "duration": 0.002309700000751036,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature12MultiSeedMetricsBoundaries::test_b12_04_huge_loss_no_overflow",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b12_04_huge_loss_no_overflow",
+      "tier": 2,
+      "feature": "F12",
+      "outcome": "passed",
+      "duration": 0.001940100000865641,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature12MultiSeedMetricsBoundaries::test_b12_05_empty_metrics_handling",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b12_05_empty_metrics_handling",
+      "tier": 2,
+      "feature": "F12",
+      "outcome": "passed",
+      "duration": 0.0018015999999079213,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature13PurePyTorchBaselineBoundaries::test_b13_01_dlinear_lookback_1_horizon_1",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b13_01_dlinear_lookback_1_horizon_1",
+      "tier": 2,
+      "feature": "F13",
+      "outcome": "passed",
+      "duration": 0.0022213999995983613,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature13PurePyTorchBaselineBoundaries::test_b13_02_nlinear_constant_sequence_zero_residual",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b13_02_nlinear_constant_sequence_zero_residual",
+      "tier": 2,
+      "feature": "F13",
+      "outcome": "passed",
+      "duration": 0.002080500000374741,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature13PurePyTorchBaselineBoundaries::test_b13_03_baselines_single_channel_c1",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b13_03_baselines_single_channel_c1",
+      "tier": 2,
+      "feature": "F13",
+      "outcome": "passed",
+      "duration": 0.0026824000001397508,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature13PurePyTorchBaselineBoundaries::test_b13_04_baselines_large_channel_c30",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b13_04_baselines_large_channel_c30",
+      "tier": 2,
+      "feature": "F13",
+      "outcome": "passed",
+      "duration": 0.0024660999997649924,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature13PurePyTorchBaselineBoundaries::test_b13_05_dlinear_kernel_larger_than_lookback",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b13_05_dlinear_kernel_larger_than_lookback",
+      "tier": 2,
+      "feature": "F13",
+      "outcome": "passed",
+      "duration": 0.0023366000004898524,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature13PurePyTorchBaselineBoundaries::test_b13_06_repeat_last_single_step_horizon",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b13_06_repeat_last_single_step_horizon",
+      "tier": 2,
+      "feature": "F13",
+      "outcome": "passed",
+      "duration": 0.0020724999999401916,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py::TestFeature13PurePyTorchBaselineBoundaries::test_b13_07_nlinear_zero_input_sequence",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_bva_stress.py",
+      "name": "test_b13_07_nlinear_zero_input_sequence",
+      "tier": 2,
+      "feature": "F13",
+      "outcome": "passed",
+      "duration": 0.0026236999997308885,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestNumericPrecisionBoundaries::test_bva_sample_sd_ddof1_vs_ddof0",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_sample_sd_ddof1_vs_ddof0",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.002381000000241329,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestNumericPrecisionBoundaries::test_bva_sample_sd_degenerate_n1_and_identical",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_sample_sd_degenerate_n1_and_identical",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.003041100000245933,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestNumericPrecisionBoundaries::test_bva_ablation_percentage_reconciliation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_ablation_percentage_reconciliation",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0020230000000083237,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestNumericPrecisionBoundaries::test_bva_mean_sd_formatting_syntax",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_mean_sd_formatting_syntax",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.001900899999327521,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestStatisticalHypothesisBoundaries::test_bva_holm_decision_boundary_alpha_005",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_holm_decision_boundary_alpha_005",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.001857300000210671,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestStatisticalHypothesisBoundaries::test_bva_patchtst_lite_holm_p_adj_01160",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_patchtst_lite_holm_p_adj_01160",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0020478000001276087,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestStatisticalHypothesisBoundaries::test_bva_dlinear_holm_p_adj_00084",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_dlinear_holm_p_adj_00084",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0018500000001040462,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestStatisticalHypothesisBoundaries::test_bva_holm_stepdown_monotonicity",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_holm_stepdown_monotonicity",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0018673999998100044,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestStatisticalHypothesisBoundaries::test_bva_wilcoxon_paired_identical_samples",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_wilcoxon_paired_identical_samples",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.005033800000092015,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestTemporalProxyBoundaryMechanics::test_bva_proxy_sequence_length_8640_integer_split",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_proxy_sequence_length_8640_integer_split",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.002398399999947287,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestTemporalProxyBoundaryMechanics::test_bva_sliding_window_counts_no_truncation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_sliding_window_counts_no_truncation",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.002219000000422966,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestTemporalProxyBoundaryMechanics::test_bva_sliding_window_insufficient_length_zero_windows",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_sliding_window_insufficient_length_zero_windows",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.002196400000684662,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestTemporalProxyBoundaryMechanics::test_bva_temporal_proxy_zero_leakage_index_bounds",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_temporal_proxy_zero_leakage_index_bounds",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0021896000002925575,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestAbstractWordCountBoundaries::test_bva_abstract_word_count_lower_and_upper_bounds",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_abstract_word_count_lower_and_upper_bounds",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0028456999998525134,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestAbstractWordCountBoundaries::test_bva_actual_paper_docx_abstract_within_bounds",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_actual_paper_docx_abstract_within_bounds",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0944923000001836,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestMathematicalArchitecturalBoundaries::test_bva_proposition1_asymptotic_reduction_g_zero",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_proposition1_asymptotic_reduction_g_zero",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.002292100000431674,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestMathematicalArchitecturalBoundaries::test_bva_router_initial_activation_bias_minus_half",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_router_initial_activation_bias_minus_half",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0024951999998847896,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestMathematicalArchitecturalBoundaries::test_bva_wavelet_coordinate_clipping_bounds",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_wavelet_coordinate_clipping_bounds",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0023270999995474995,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestMathematicalArchitecturalBoundaries::test_bva_wavelet_gaussian_envelope_decay_at_boundary",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_wavelet_gaussian_envelope_decay_at_boundary",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0021254999996926927,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestMathematicalArchitecturalBoundaries::test_bva_clerc_constriction_coefficient_phi_410",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_clerc_constriction_coefficient_phi_410",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.002142199999980221,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestExtremePhysicalAndOptimizationBoundaries::test_bva_arrhenius_severe_overload_180c",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_arrhenius_severe_overload_180c",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0021976000002723595,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestExtremePhysicalAndOptimizationBoundaries::test_bva_arrhenius_cold_start_0c",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_arrhenius_cold_start_0c",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.002181899999413872,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestExtremePhysicalAndOptimizationBoundaries::test_bva_holm_single_hypothesis_m1",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_holm_single_hypothesis_m1",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0023239999995894323,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestExtremePhysicalAndOptimizationBoundaries::test_bva_holm_all_significant_case",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_holm_all_significant_case",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.002203899999585701,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestExtremePhysicalAndOptimizationBoundaries::test_bva_mape_epsilon_near_zero",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_mape_epsilon_near_zero",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.002253999999993539,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestExtremePhysicalAndOptimizationBoundaries::test_bva_rmse_zero_residual",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_rmse_zero_residual",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.002225799998996081,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestExtremePhysicalAndOptimizationBoundaries::test_bva_clpso_velocity_clamping_bounds",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_clpso_velocity_clamping_bounds",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0024803999995128834,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestExtremePhysicalAndOptimizationBoundaries::test_bva_wavelet_scale_multiplier_log_s",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_wavelet_scale_multiplier_log_s",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.002300199999808683,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestExtremePhysicalAndOptimizationBoundaries::test_bva_diebold_mariano_zero_horizon_h1",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_diebold_mariano_zero_horizon_h1",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0027786999999079853,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py::TestExtremePhysicalAndOptimizationBoundaries::test_bva_revin_affine_weight_near_zero",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier2_boundary_corner/test_tier2_publication_boundaries.py",
+      "name": "test_bva_revin_affine_weight_near_zero",
+      "tier": 2,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0023497000001952983,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x01_revin_norm_with_wavelet_bank_processing",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x01_revin_norm_with_wavelet_bank_processing",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0033365000003868772,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x02_revin_norm_with_scalable_interpatch",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x02_revin_norm_with_scalable_interpatch",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.003984200000104465,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x03_revin_denorm_with_proposition1_dlinear",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x03_revin_denorm_with_proposition1_dlinear",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.008147999999891908,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x04_wavelet_bank_with_scalable_interpatch_in_block",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x04_wavelet_bank_with_scalable_interpatch_in_block",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.007828699999663513,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x05_wavelet_bank_with_dropkan_stochastic_regularization",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x05_wavelet_bank_with_dropkan_stochastic_regularization",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.002689100000225153,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x06_scalable_interpatch_with_pre_layernorm_residuals",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x06_scalable_interpatch_with_pre_layernorm_residuals",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0057823000001917535,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x07_pre_layernorm_block_with_instance_adaptive_router",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x07_pre_layernorm_block_with_instance_adaptive_router",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0056268999996973434,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x08_revin_multichannel_with_stacked_tcwavkan_blocks",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x08_revin_multichannel_with_stacked_tcwavkan_blocks",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.009868900000128633,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x09_surrogate_split_with_clpso_particle_evaluation",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x09_surrogate_split_with_clpso_particle_evaluation",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0021541000000979693,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x10_clpso_best_hyperparameters_with_cosine_warmup",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x10_clpso_best_hyperparameters_with_cosine_warmup",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.002365299999837589,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x11_cosine_annealing_with_swa_weight_averaging",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x11_cosine_annealing_with_swa_weight_averaging",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.004238799999711773,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x12_kaggle_standalone_with_dynamic_batch_sizing",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x12_kaggle_standalone_with_dynamic_batch_sizing",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0023274999998648127,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x13_mixed_precision_amp_with_multiseed_logging",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x13_mixed_precision_amp_with_multiseed_logging",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.007152100000439532,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x14_proposition1_structural_recovery_with_pure_dlinear",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x14_proposition1_structural_recovery_with_pure_dlinear",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.006817399999818008,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x15_revin_affine_inversion_with_nlinear_baseline",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x15_revin_affine_inversion_with_nlinear_baseline",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0027054999995925755,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x16_wavelet_base_frequency_with_clpso_search_space",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x16_wavelet_base_frequency_with_clpso_search_space",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0032872000001589186,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py::TestTier3CrossFeatureInteractions::test_x17_scalable_interpatch_with_mixed_precision_autocast",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_architectural_interactions.py",
+      "name": "test_x17_scalable_interpatch_with_mixed_precision_autocast",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.003958899999361165,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_publication_synchronization.py::TestTablesAndFigure6Sync::test_sync_fig6_percentage_reductions_over_dlinear",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_publication_synchronization.py",
+      "name": "test_sync_fig6_percentage_reductions_over_dlinear",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.015525699999670906,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_publication_synchronization.py::TestFigure5SensitivitySync::test_sync_fig5b_sensitivity_log_numeric_values",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_publication_synchronization.py",
+      "name": "test_sync_fig5b_sensitivity_log_numeric_values",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0038328000000547036,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_publication_synchronization.py::TestFigure4Seed2024Sync::test_sync_fig4_residual_metrics_seed2024",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_publication_synchronization.py",
+      "name": "test_sync_fig4_residual_metrics_seed2024",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0027680999996846367,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_publication_synchronization.py::TestLatexInputsAndTablesSync::test_sync_latex_input_tables_resolve",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_publication_synchronization.py",
+      "name": "test_sync_latex_input_tables_resolve",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0028323000001364562,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier3_cross_feature/test_tier3_publication_synchronization.py::TestDocxAndLatexTableMapping::test_sync_docx_table_count_and_algorithm_box",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier3_cross_feature/test_tier3_publication_synchronization.py",
+      "name": "test_sync_docx_table_count_and_algorithm_box",
+      "tier": 3,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.09324799999967581,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_publication_acceptance_scenarios.py::TestPublicationAcceptanceScenarios::test_s09_latex_template_and_bibliography_syntax",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_publication_acceptance_scenarios.py",
+      "name": "test_s09_latex_template_and_bibliography_syntax",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0030506000002787914,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_publication_acceptance_scenarios.py::TestPublicationAcceptanceScenarios::test_s10_word_docx_production_verification",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_publication_acceptance_scenarios.py",
+      "name": "test_s10_word_docx_production_verification",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.16971299999931944,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_publication_acceptance_scenarios.py::TestPublicationAcceptanceScenarios::test_s11_submission_package_deliverables_audit",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_publication_acceptance_scenarios.py",
+      "name": "test_s11_submission_package_deliverables_audit",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.11162090000016178,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_publication_acceptance_scenarios.py::TestPublicationAcceptanceScenarios::test_s12_root_docx_cleanup_audit",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_publication_acceptance_scenarios.py",
+      "name": "test_s12_root_docx_cleanup_audit",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.002329500000087137,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_publication_acceptance_scenarios.py::TestPublicationAcceptanceScenarios::test_s13_springer_editorial_and_open_science_compliance",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_publication_acceptance_scenarios.py",
+      "name": "test_s13_springer_editorial_and_open_science_compliance",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.0024264000007860886,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py::TestTier4RealWorldScenarios::test_s01_etth1_short_horizon_l96_h96_pipeline",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py",
+      "name": "test_s01_etth1_short_horizon_l96_h96_pipeline",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.07575189999943177,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py::TestTier4RealWorldScenarios::test_s02_etth1_long_horizon_l336_h720_scalability",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py",
+      "name": "test_s02_etth1_long_horizon_l336_h720_scalability",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.03476980000050389,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py::TestTier4RealWorldScenarios::test_s03_etth2_moderate_horizon_l96_h192_benchmark",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py",
+      "name": "test_s03_etth2_moderate_horizon_l96_h192_benchmark",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.02894709999964107,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py::TestTier4RealWorldScenarios::test_s04_etth2_extended_lookback_l336_h336_benchmark",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py",
+      "name": "test_s04_etth2_extended_lookback_l336_h336_benchmark",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.03014980000034484,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py::TestTier4RealWorldScenarios::test_s05_clpso_zero_leakage_85_15_convergence",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py",
+      "name": "test_s05_clpso_zero_leakage_85_15_convergence",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.031429100000423205,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py::TestTier4RealWorldScenarios::test_s06_direct_dlinear_baseline_comparison",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py",
+      "name": "test_s06_direct_dlinear_baseline_comparison",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.03231110000024273,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py::TestTier4RealWorldScenarios::test_s07_multiseed_statistical_stability_run",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py",
+      "name": "test_s07_multiseed_statistical_stability_run",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.06351739999990968,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py::TestTier4RealWorldScenarios::test_s08_proposition1_asymptotic_recovery_on_real_data",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py",
+      "name": "test_s08_proposition1_asymptotic_recovery_on_real_data",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.036211200000252575,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py::TestTier4RealWorldScenarios::test_s14_ettm1_sub_hourly_15min_pipeline",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py",
+      "name": "test_s14_ettm1_sub_hourly_15min_pipeline",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.09711729999935415,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py::TestTier4RealWorldScenarios::test_s15_ettm2_sub_hourly_15min_pipeline",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py",
+      "name": "test_s15_ettm2_sub_hourly_15min_pipeline",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.09451400000034482,
+      "error": null
+    },
+    {
+      "nodeid": "tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py::TestTier4RealWorldScenarios::test_s16_end_to_end_industrial_dtr_pipeline",
+      "file": "C:/Users/Admin/.gemini/antigravity-ide/scratch/KAN_PSO_Project/github_release/tests/e2e/tier4_real_world/test_tier4_telemetry_forecasting_scenarios.py",
+      "name": "test_s16_end_to_end_industrial_dtr_pipeline",
+      "tier": 4,
+      "feature": null,
+      "outcome": "passed",
+      "duration": 0.030723200000011275,
+      "error": null
+    }
+  ]
+}

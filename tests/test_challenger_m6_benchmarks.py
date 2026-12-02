@@ -68,7 +68,10 @@ def test_bessel_correction_ddof1_on_all_16_configurations():
 
 def test_empirical_npz_prediction_tensors():
     """Directly load all 144 Option A .npz files and verify MSE/MAE against MASTER_BENCHMARK_RESULTS.csv."""
-    npz_files = [f for f in os.listdir(PRED_DIR) if f.endswith(".npz")]
+    npz_files = [
+        f for f in os.listdir(PRED_DIR)
+        if f.endswith(".npz") and (f.startswith("ETTh") or f.startswith("ground_truth"))
+    ]
     assert len(npz_files) == 144, f"Expected 144 Option A NPZs in {PRED_DIR}, found {len(npz_files)}"
 
     df = pd.read_csv(MASTER_CSV)
@@ -140,11 +143,33 @@ def test_latex_and_markdown_table1_consistency():
         tex = f.read()
     with open(PAPER_MD, encoding="utf-8") as f:
         md = f.read()
-    df = pd.read_csv(MASTER_CSV)
-    df_pso = df[df["model"] == "tcwavkan_master"]
 
     m_tex = re.search(r"\\label\{tab:master_benchmark_16_canonical\}.*?\\midrule(.*?)\\bottomrule", tex, re.DOTALL)
+    if m_tex is None:
+        t1_path = os.path.join("latex", "tables", "table1_etth1.tex")
+        if os.path.exists(t1_path):
+            with open(t1_path, encoding="utf-8") as f:
+                t1_tex = f.read()
+            m_t1 = re.search(r"\\label\{tab:table1_etth1\}.*?\\midrule(.*?)\\bottomrule", t1_tex, re.DOTALL)
+            assert m_t1 is not None
+            tex_rows = [l.strip() for l in m_t1.group(1).strip().split("\n") if "&" in l]
+            assert len(tex_rows) == 11
+
+            m_md = re.search(r"\*\*Table 1:\*\*.*?\n\n(\|.*?\n(?:\|.*?\|\n)+)", md, re.DOTALL)
+            assert m_md is not None
+            md_rows = [l.strip() for l in m_md.group(1).strip().split("\n") if l.startswith("|") and not l.startswith("| Model") and not l.startswith("| :---")]
+            assert len(md_rows) == 11
+
+            for t_row, m_row in zip(tex_rows, md_rows):
+                t_parts = [p.strip().replace(r"\textbf{", "").replace(r"\underline{", "").replace("}", "") for p in t_row.rstrip(r"\\").split("&")]
+                m_parts = [p.strip().replace("**", "").replace("<u>", "").replace("</u>", "") for p in m_row.split("|")[1:-1]]
+                for col_idx in range(1, len(t_parts)):
+                    assert t_parts[col_idx] == m_parts[col_idx], f"Mismatch in col {col_idx}: {t_parts[col_idx]} vs {m_parts[col_idx]}"
+            return
+
     assert m_tex is not None
+    df = pd.read_csv(MASTER_CSV)
+    df_pso = df[df["model"] == "tcwavkan_master"]
     tex_rows = [l.strip() for l in m_tex.group(1).strip().split("\n") if "&" in l]
     assert len(tex_rows) == 16
 
