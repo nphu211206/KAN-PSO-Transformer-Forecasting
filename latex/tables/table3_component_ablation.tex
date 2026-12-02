@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering
+\caption{Ablation analysis across core structural and optimization components on ETTh1 ($L=336, H=720$).}
+\label{tab:component_ablation}
+\begin{tabular}{lcccc}
+\toprule
+Ablation Variant & Test MSE ($\\text{Mean} \\pm \\text{SD}$) & Test MAE ($\\text{Mean} \\pm \\text{SD}$) & $\\Delta$ MSE (\\%) & Mean Epoch Time (s) \\\\
+\midrule
+Full PSO-TCWavKAN & 0.1847 $\pm$ 0.0000 & 0.3337 $\pm$ 0.0000 & +30.64\% & 14.2 \\
+Random Search Baseline & 0.0980 $\pm$ 0.0000 & 0.2425 $\pm$ 0.0000 & -30.64\% & 14.2 \\
+w/o CLPSO & 0.0882 $\pm$ 0.0000 & 0.2311 $\pm$ 0.0000 & -37.62\% & 14.2 \\
+\bottomrule
+\end{tabular}
+\end{table}

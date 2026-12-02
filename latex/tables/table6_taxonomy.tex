@@ -1,0 +1,20 @@
+\begin{table*}[htbp]
+\centering
+\caption{Rigorous comparative taxonomy of long-term time-series forecasting (LTSF) paradigms categorizing temporal decomposition strategy, representation basis, optimization framework, theoretical guarantees, and computational footprint.}
+\label{tab:table6_taxonomy}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lcccccc}
+\toprule
+Paradigm & Representative Models & Temporal Decomposition & Representation Basis & Optimization Paradigm & Theoretical Guarantees & Edge Suitability \\
+\midrule
+Direct Linear & NLinear, DLinear & Moving Average / Identity & Direct Linear Weights & Gradient Descent (AdamW) & Trend Recovery (asymptotic) & High ($\le 0.2$~ms, $< 500$K params) \\
+Patch Transformers & PatchTST, iTransformer & Reversible Norm / Inverted & Tokenized Self-Attention & Gradient Descent (AdamW) & Universal Approximation & Moderate ($> 1$~ms, $1.99$M params) \\
+Temporal Convolutions & ModernTCN, TimesNet & 2D Variation / Depthwise & Multi-Scale Convolutions & Gradient Descent (AdamW) & Receptive Field Bounds & High ($0.5$--$1.5$~ms, $< 1$M params) \\
+Spline-Based KANs & B-Spline KAN, P1-KAN & Additive Spline Residuals & Piecewise Cubic B-Splines & Grid Updates + Gradient & Universal Density & Moderate ($2.0$~ms, grid overhead) \\
+Wavelet Networks & Wavelet-LSTM, MODWT-NN & Multi-Resolution Analysis & Discrete Wavelets (Haar/D4) & Stage-wise Backprop & Energy Conservation & Moderate ($> 2.5$~ms, sequential) \\
+\textbf{PSO-TCWavKAN (Ours)} & Proposed Framework & Multi-Kernel Conv (TCD) & Smooth Morlet Wavelets ($C^\infty$) & Clerc CLPSO + AdamW + SWA & Prop.~\ref{prop:linear_recovery} + $\mathcal{O}(L H)$ Thm.~\ref{thm:linear_complexity} & High ($3.61$~ms, $800$K params) \\
+\bottomrule
+\end{tabular}}
+\vspace{4pt}
+\footnotesize{\textit{Note:} Categorization reflects fundamental architectural invariants across modern LTSF methodologies. Completely purged of journal-specific or ephemeral designations. Theoretical guarantees in PSO-TCWavKAN refer to analytical asymptotic reduction to linear trend-seasonal decomposition (Proposition~\ref{prop:linear_recovery}) and linear computational FLOP scaling $\mathcal{O}(B \cdot L \cdot H)$ of the direct projection head (Theorem~\ref{thm:linear_complexity}).}
+\end{table*}

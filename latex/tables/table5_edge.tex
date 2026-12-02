@@ -1,0 +1,31 @@
+\begin{table*}[htbp]
+\centering
+\caption{Exhaustive edge hardware resource profiling benchmarked on NVIDIA Tesla T4 (PyTorch 2.11.0+cu130, FP32 weights) across short $(96, 96)$ and extended $(336, 720)$ forecasting horizons. Peak inference VRAM and latency are measured at batch size $B=1$ across 500 timed evaluation passes.}
+\label{tab:table5_edge}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lcccccc}
+\toprule
+Model & Configuration $(L, H)$ & Total Parameters & Theoretical MACs & Train VRAM (MB) & Infer VRAM $B=1$ (MB) & Latency $B=1$ (ms) \\
+\midrule
+\textbf{PSO-TCWavKAN (Ours)} & $(96, 96)$ & 49,841 (49.8K) & 49.2K & 34.763 & 0.26 & 3.61 $\pm$ 0.15 \\
+\textbf{PSO-TCWavKAN (Ours)} & $(336, 720)$ & 800,705 (800.7K) & 798.5K & 16.041 & 3.29 & 3.88 $\pm$ 0.30 \\
+\midrule
+TCWavKAN (w/o PSO) & $(96, 96)$ & 49,841 (49.8K) & 49.2K & 17.513 & 0.26 & 3.94 $\pm$ 0.76 \\
+TCWavKAN (w/o PSO) & $(336, 720)$ & 800,705 (800.7K) & 798.5K & 16.041 & 3.29 & 3.82 $\pm$ 0.24 \\
+\midrule
+NLinear & $(96, 96)$ & 9,312 (9.3K) & 9.2K & 0.319 & 0.05 & 0.12 $\pm$ 0.02 \\
+NLinear & $(336, 720)$ & 242,640 (242.6K) & 241.9K & 4.846 & 0.93 & 0.12 $\pm$ 0.01 \\
+\midrule
+DLinear & $(96, 96)$ & 18,624 (18.6K) & 18.4K & 0.497 & 0.08 & 0.20 $\pm$ 0.03 \\
+DLinear & $(336, 720)$ & 485,280 (485.3K) & 483.8K & 9.475 & 1.86 & 0.18 $\pm$ 0.02 \\
+\midrule
+PatchTST Lite & $(96, 96)$ & 169,442 (169.4K) & 168.2K & 15.778 & 0.54 & 1.13 $\pm$ 0.06 \\
+PatchTST Lite & $(336, 720)$ & 1,993,682 (1.99M) & 1.98M & 38.269 & 7.52 & 1.17 $\pm$ 0.06 \\
+\midrule
+B-Spline KAN & $(96, 96)$ & 55,298 (55.3K) & 54.8K & 5.482 & 0.23 & 2.05 $\pm$ 0.20 \\
+B-Spline KAN & $(336, 720)$ & 304,130 (304.1K) & 302.4K & 6.395 & 1.25 & 2.00 $\pm$ 0.10 \\
+\bottomrule
+\end{tabular}}
+\vspace{4pt}
+\footnotesize{\textit{Note:} Hardware measurements obtained on NVIDIA Tesla T4 with PyTorch 2.11.0+cu130. Training batch size $B_{\mathrm{tr}} = 128$ for $(96, 96)$ and $B_{\mathrm{tr}} = 32$ for $(336, 720)$. Single-step inference latency is averaged over 500 post-warmup evaluations ($B=1$). Total inference VRAM allocation includes model weights, persistent buffers, and peak dynamic activations (incremental dynamic activation deltas are 47.1~KB for $(96,96)$ and 122.4~KB for $(336,720)$). Single-sample forward MACs at $(336, 720)$ evaluate to $798.5\text{K}$ MACs ($1.597\text{ MFLOPs} \approx 1.60\text{ MFLOPs}$), comprising $483{,}840$ MACs ($0.968\text{ MFLOPs}$, $60.6\%$) from the dual linear projection heads ($2 \times 336 \times 720$) and $314.7\text{K}$ MACs ($0.629\text{ MFLOPs}$, $39.4\%$) from the multiscale wavelet KAN layer. Single-step inference latency of PSO-TCWavKAN (3.61--3.88~ms vs. 0.12~ms for NLinear) introduces minimal overhead relative to 1-minute to 15-minute utility SCADA polling intervals, well within industrial edge deployment budgets.}
+\end{table*}

@@ -1,0 +1,27 @@
+\begin{table*}[htbp]
+\centering
+\caption{Comprehensive multi-horizon benchmark comparison on \texttt{ETTh2} ($L=336$, univariate \texttt{OT}) across 5 evaluation seeds ($[2024, 2025, 2026, 2027, 2028]$, Bessel-corrected sample standard deviation $ddof=1$). Best result in each column is in \textbf{bold}; second-best is \underline{underlined}.}
+\label{tab:table2_etth2}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lcccccccccc}
+\toprule
+& \multicolumn{2}{c}{$H = 96$} & \multicolumn{2}{c}{$H = 192$} & \multicolumn{2}{c}{$H = 336$} & \multicolumn{2}{c}{$H = 720$} & \multicolumn{2}{c}{Average} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9} \cmidrule(lr){10-11}
+Model & MSE ($\pm$ SD) & MAE ($\pm$ SD) & MSE ($\pm$ SD) & MAE ($\pm$ SD) & MSE ($\pm$ SD) & MAE ($\pm$ SD) & MSE ($\pm$ SD) & MAE ($\pm$ SD) & Mean MSE & Mean MAE \\
+\midrule
+\textbf{PSO-TCWavKAN (Ours)} & 0.2685 $\pm$ 0.0275 & 0.4241 $\pm$ 0.0226 & 0.2942 $\pm$ 0.0399 & 0.4458 $\pm$ 0.0321 & 0.2579 $\pm$ 0.0339 & 0.4167 $\pm$ 0.0318 & 0.3065 $\pm$ 0.0803 & 0.4492 $\pm$ 0.0641 & 0.2818 & 0.4339 \\
+TCWavKAN (w/o PSO) & -- & -- & -- & -- & -- & -- & -- & -- & -- & -- \\
+TCWavKAN (Rand. Init) & -- & -- & -- & -- & -- & -- & -- & -- & -- & -- \\
+DLinear & \underline{0.1319 $\pm$ 0.0011} & \underline{0.2804 $\pm$ 0.0016} & 0.1757 $\pm$ 0.0010 & 0.3296 $\pm$ 0.0010 & 0.2118 $\pm$ 0.0017 & 0.3698 $\pm$ 0.0013 & 0.2978 $\pm$ 0.0029 & 0.4446 $\pm$ 0.0023 & 0.2043 & 0.3561 \\
+NLinear & \textbf{0.1299 $\pm$ 0.0018} & \textbf{0.2783 $\pm$ 0.0022} & \underline{0.1692 $\pm$ 0.0012} & \textbf{0.3242 $\pm$ 0.0016} & \underline{0.1963 $\pm$ 0.0003} & 0.3575 $\pm$ 0.0004 & \underline{0.2258 $\pm$ 0.0004} & \underline{0.3822 $\pm$ 0.0005} & \textbf{0.1803} & \textbf{0.3356} \\
+PatchTST & 0.1695 $\pm$ 0.0254 & 0.3223 $\pm$ 0.0205 & 0.1734 $\pm$ 0.0269 & 0.3346 $\pm$ 0.0231 & 0.2141 $\pm$ 0.0064 & 0.3807 $\pm$ 0.0091 & 0.2990 $\pm$ 0.0290 & 0.4400 $\pm$ 0.0233 & 0.2140 & 0.3694 \\
+iTransformer & 0.1564 $\pm$ 0.0116 & 0.3108 $\pm$ 0.0104 & 0.1742 $\pm$ 0.0039 & 0.3316 $\pm$ 0.0026 & 0.1964 $\pm$ 0.0097 & \textbf{0.3548 $\pm$ 0.0082} & \textbf{0.2074 $\pm$ 0.0056} & \textbf{0.3677 $\pm$ 0.0046} & \underline{0.1836} & \underline{0.3412} \\
+ModernTCN & 0.1397 $\pm$ 0.0087 & 0.2978 $\pm$ 0.0087 & 0.1697 $\pm$ 0.0046 & \underline{0.3285 $\pm$ 0.0045} & \textbf{0.1914 $\pm$ 0.0066} & \underline{0.3567 $\pm$ 0.0064} & 0.2422 $\pm$ 0.0033 & 0.3913 $\pm$ 0.0025 & 0.1858 & 0.3436 \\
+FEDformer & 0.1499 $\pm$ 0.0101 & 0.3078 $\pm$ 0.0118 & 0.1918 $\pm$ 0.0102 & 0.3468 $\pm$ 0.0098 & 0.2186 $\pm$ 0.0150 & 0.3750 $\pm$ 0.0116 & 0.2804 $\pm$ 0.0111 & 0.4217 $\pm$ 0.0098 & 0.2102 & 0.3628 \\
+TimeKAN & 0.1324 $\pm$ 0.0027 & 0.2926 $\pm$ 0.0033 & \textbf{0.1671 $\pm$ 0.0034} & 0.3324 $\pm$ 0.0035 & 0.2029 $\pm$ 0.0147 & 0.3645 $\pm$ 0.0117 & 0.2696 $\pm$ 0.0307 & 0.4140 $\pm$ 0.0198 & 0.1930 & 0.3509 \\
+ThermalODE & 0.1323 $\pm$ 0.0003 & 0.2813 $\pm$ 0.0003 & 0.1758 $\pm$ 0.0002 & 0.3295 $\pm$ 0.0002 & 0.2125 $\pm$ 0.0020 & 0.3704 $\pm$ 0.0017 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}}
+\vspace{4pt}
+\footnotesize{\textit{Note:} Evaluation lookback window is fixed to $L=336$. Dashes (\texttt{--}) denote configurations omitted in Kaggle benchmark allocation. On non-stationary \texttt{ETTh2}, shift-normalized linear projections (NLinear) dominate overall (Mean MSE $0.1803$), while PSO-TCWavKAN ranks 8/8 among complete 4-horizon models in Mean MSE ($0.2818$), losing to DLinear across all horizons (-104\% at $H=96$, -67\% at $H=192$, -22\% at $H=336$, -3\% at $H=720$) due to wavelet fitting over volatile non-stationary excursions.}
+\end{table*}

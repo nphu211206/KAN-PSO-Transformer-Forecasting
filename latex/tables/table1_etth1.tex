@@ -1,0 +1,27 @@
+\begin{table*}[htbp]
+\centering
+\caption{Comprehensive multi-horizon benchmark comparison on \texttt{ETTh1} ($L=336$, univariate \texttt{OT}) across 5 evaluation seeds ($[2024, 2025, 2026, 2027, 2028]$, Bessel-corrected sample standard deviation $ddof=1$). Best result in each column is in \textbf{bold}; second-best is \underline{underlined}.}
+\label{tab:table1_etth1}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lcccccccccc}
+\toprule
+& \multicolumn{2}{c}{$H = 96$} & \multicolumn{2}{c}{$H = 192$} & \multicolumn{2}{c}{$H = 336$} & \multicolumn{2}{c}{$H = 720$} & \multicolumn{2}{c}{Average} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9} \cmidrule(lr){10-11}
+Model & MSE ($\pm$ SD) & MAE ($\pm$ SD) & MSE ($\pm$ SD) & MAE ($\pm$ SD) & MSE ($\pm$ SD) & MAE ($\pm$ SD) & MSE ($\pm$ SD) & MAE ($\pm$ SD) & Mean MSE & Mean MAE \\
+\midrule
+\textbf{PSO-TCWavKAN (Ours)} & 0.0759 $\pm$ 0.0034 & 0.2158 $\pm$ 0.0077 & 0.0820 $\pm$ 0.0015 & 0.2263 $\pm$ 0.0016 & \underline{0.0842 $\pm$ 0.0051} & \underline{0.2312 $\pm$ 0.0052} & 0.1081 $\pm$ 0.0138 & 0.2605 $\pm$ 0.0163 & 0.0876 & 0.2335 \\
+TCWavKAN (w/o PSO) & 0.0619 $\pm$ 0.0026 & 0.1935 $\pm$ 0.0031 & 0.0767 $\pm$ 0.0013 & 0.2159 $\pm$ 0.0017 & 0.0900 $\pm$ 0.0084 & 0.2376 $\pm$ 0.0090 & 0.1242 $\pm$ 0.0275 & 0.2772 $\pm$ 0.0306 & 0.0882 & 0.2311 \\
+TCWavKAN (Rand. Init) & 0.0657 $\pm$ 0.0066 & 0.2006 $\pm$ 0.0117 & 0.0768 $\pm$ 0.0018 & 0.2163 $\pm$ 0.0023 & 0.0862 $\pm$ 0.0045 & 0.2330 $\pm$ 0.0043 & 0.1635 $\pm$ 0.0621 & 0.3199 $\pm$ 0.0657 & 0.0980 & 0.2425 \\
+DLinear & 0.0574 $\pm$ 0.0028 & \underline{0.1822 $\pm$ 0.0041} & 0.0773 $\pm$ 0.0033 & 0.2117 $\pm$ 0.0045 & 0.1016 $\pm$ 0.0035 & 0.2484 $\pm$ 0.0041 & 0.1758 $\pm$ 0.0079 & 0.3443 $\pm$ 0.0089 & 0.1030 & 0.2467 \\
+NLinear & \textbf{0.0537 $\pm$ 0.0005} & \textbf{0.1780 $\pm$ 0.0008} & \textbf{0.0694 $\pm$ 0.0002} & \textbf{0.2044 $\pm$ 0.0003} & \textbf{0.0813 $\pm$ 0.0006} & \textbf{0.2263 $\pm$ 0.0008} & \textbf{0.0800 $\pm$ 0.0006} & \textbf{0.2257 $\pm$ 0.0007} & \textbf{0.0711} & \textbf{0.2086} \\
+PatchTST & 0.0587 $\pm$ 0.0020 & 0.1865 $\pm$ 0.0029 & 0.0853 $\pm$ 0.0094 & 0.2264 $\pm$ 0.0139 & 0.1025 $\pm$ 0.0100 & 0.2537 $\pm$ 0.0121 & 0.1231 $\pm$ 0.0119 & 0.2776 $\pm$ 0.0135 & 0.0924 & 0.2361 \\
+iTransformer & 0.0662 $\pm$ 0.0034 & 0.1990 $\pm$ 0.0050 & 0.0818 $\pm$ 0.0018 & 0.2217 $\pm$ 0.0023 & 0.1006 $\pm$ 0.0059 & 0.2505 $\pm$ 0.0074 & 0.1393 $\pm$ 0.0061 & 0.2892 $\pm$ 0.0063 & 0.0970 & 0.2401 \\
+ModernTCN & 0.0654 $\pm$ 0.0015 & 0.2007 $\pm$ 0.0032 & 0.0757 $\pm$ 0.0011 & 0.2155 $\pm$ 0.0010 & 0.0859 $\pm$ 0.0022 & 0.2336 $\pm$ 0.0034 & 0.1112 $\pm$ 0.0032 & 0.2634 $\pm$ 0.0050 & 0.0845 & 0.2283 \\
+FEDformer & 0.0758 $\pm$ 0.0140 & 0.2154 $\pm$ 0.0185 & 0.0847 $\pm$ 0.0054 & 0.2264 $\pm$ 0.0081 & 0.0900 $\pm$ 0.0011 & 0.2378 $\pm$ 0.0039 & 0.1119 $\pm$ 0.0034 & 0.2649 $\pm$ 0.0039 & 0.0906 & 0.2361 \\
+TimeKAN & 0.0611 $\pm$ 0.0021 & 0.1915 $\pm$ 0.0052 & 0.0784 $\pm$ 0.0013 & 0.2174 $\pm$ 0.0028 & 0.0861 $\pm$ 0.0070 & 0.2335 $\pm$ 0.0087 & \underline{0.0879 $\pm$ 0.0006} & \underline{0.2353 $\pm$ 0.0008} & \underline{0.0784} & \underline{0.2194} \\
+ThermalODE & \underline{0.0562 $\pm$ 0.0013} & 0.1823 $\pm$ 0.0031 & \underline{0.0720 $\pm$ 0.0015} & \underline{0.2074 $\pm$ 0.0025} & 0.0961 $\pm$ 0.0040 & 0.2432 $\pm$ 0.0034 & 0.1630 $\pm$ 0.0151 & 0.3289 $\pm$ 0.0185 & 0.0969 & 0.2404 \\
+\bottomrule
+\end{tabular}}
+\vspace{4pt}
+\footnotesize{\textit{Note:} Evaluation lookback window is fixed to $L=336$. All 11 models are evaluated on identical test splits across all 5 random seeds (totaling 220 individual benchmark executions). Shift-normalized linear projections (NLinear) achieve the lowest error across all 4 individual horizons and overall mean. Continuous wavelet decomposition (PSO-TCWavKAN) captures narrow long-horizon harmonic tracking on ETTh1 at $H=720$ ($0.1081$), reducing error relative to un-optimized TCWavKAN ($0.1242$, $+12.96\%$), PatchTST ($0.1231$, $+12.19\%$), iTransformer ($0.1393$, $+22.40\%$), and DLinear ($0.1758$, $+38.51\%$), while NLinear attains $0.0800$.}
+\end{table*}

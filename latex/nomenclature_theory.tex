@@ -1,0 +1,339 @@
+%% =========================================================================
+%% latex/nomenclature_theory.tex
+%% Complete Springer Nature-Compliant LaTeX Formulations for PSO-TCWavKAN
+%% Milestone M4: Mathematical Theory, Formal Proofs & Canonical Algorithmic Sync
+%% =========================================================================
+
+%% =========================================================================
+%% 1. MASTER NOMENCLATURE TABLE (\label{tab:nomenclature})
+%% =========================================================================
+\begin{table*}[htbp]
+\centering
+\caption{Comprehensive Master Nomenclature and Mathematical Symbol Disambiguation for the Proposed PSO-TCWavKAN Framework Across All Computational Stages.}
+\label{tab:nomenclature}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllcll}
+\toprule
+\textbf{Category / Subsystem} & \textbf{Symbol} & \textbf{Domain / Shape} & \textbf{Physical Unit} & \textbf{Description \& Disambiguated Definition} & \textbf{Defining Eq. / Sec.} \\
+\midrule
+\multicolumn{6}{l}{\textbf{1. Global Spatiotemporal Dimensions and Tensor Indexing}} \\
+\midrule
+Mini-Batch Dimension & $B$ & $\mathbb{N}^+$ & $[-]$ & Number of independent time-series instances per gradient optimization step ($B \in \{32, 128\}$) & Sec.~\ref{subsec:pipe_overview} \\
+Historical Lookback Horizon & $L$ & $\mathbb{N}^+$ & $\mathrm{h}$ & Number of historical observation timestamps ($L \in \{96, 336\}$; never equated to $N$) & Eq.~\eqref{eq:revin_mean} \\
+Forecasting Horizon & $H$ & $\mathbb{N}^+$ & $\mathrm{h}$ & Number of future prediction timestamps ($H \in \{96, 192, 336, 720\}$) & Eq.~\eqref{eq:final_denorm} \\
+Recorded Feature Channels & $C$ & $\mathbb{N}^+$ & $[-]$ & Total variates ($C=1$ for univariate \texttt{OT}; $C=7$ for full electrical load covariates) & Sec.~\ref{subsec:pipe_overview} \\
+Hidden Embedding Dimension & $D$ & $\mathbb{N}^+$ & $[-]$ & Latent channel feature dimension across all Pre-LN WavKAN blocks ($D=32$) & Sec.~\ref{subsec:patching} \\
+Temporal Patch Length & $P$ & $\mathbb{N}^+$ & $\mathrm{h}$ & Length of overlapping local time windows ($P=16$ for $L=96$; $P=24$ for $L=336$) & Eq.~\eqref{eq:patch_params} \\
+Patch Extraction Stride & $S_{\mathrm{stride}}$ & $\mathbb{N}^+$ & $\mathrm{h}$ & Disambiguated patch shift step ($S_{\mathrm{stride}}=8$ for $L=96$; $S_{\mathrm{stride}}=12$ for $L=336$) & Eq.~\eqref{eq:patch_params} \\
+Temporal Token Count & $N$ & $\mathbb{N}^+$ & $[-]$ & Disambiguated patch count $N = \lfloor(L - P)/S_{\mathrm{stride}}\rfloor + 1$ ($N=11$ for $L=96$; $N=27$ for $L=336$) & Eq.~\eqref{eq:patch_params} \\
+Historical Input Tensor & $\mathbf{X}$ & $\mathbb{R}^{B \times L \times C}$ & $^\circ\mathrm{C}$ / $\mathrm{p.u.}$ & Raw unnormalized input SCADA telemetry window & Sec.~\ref{subsec:pipe_overview} \\
+Ground Truth Future Tensor & $\mathbf{Y}$ & $\mathbb{R}^{B \times H \times C}$ & $^\circ\mathrm{C}$ / $\mathrm{p.u.}$ & Observed true target telemetry across future forecast horizon $H$ & Eq.~\eqref{eq:final_denorm} \\
+Final Restored Forecast & $\tilde{\mathbf{Y}}$ & $\mathbb{R}^{B \times H \times C}$ & $^\circ\mathrm{C}$ / $\mathrm{p.u.}$ & Final model predictions restored to true physical engineering scale via inverse RevIN & Eq.~\eqref{eq:final_denorm} \\
+\midrule
+\multicolumn{6}{l}{\textbf{2. Reversible Instance Normalization (RevIN)}} \\
+\midrule
+Detached Temporal Mean & $\boldsymbol{\mu}_{\mathbf{X}}$ & $\mathbb{R}^{B \times 1 \times C}$ & $^\circ\mathrm{C}$ / $\mathrm{p.u.}$ & Empirical lookback mean along dimension $L$, detached from autograd computational graph & Eq.~\eqref{eq:revin_mean} \\
+Detached Temporal StDev & $\boldsymbol{\sigma}_{\mathbf{X}}$ & $\mathbb{R}^{B \times 1 \times C}$ & $^\circ\mathrm{C}$ / $\mathrm{p.u.}$ & Empirical lookback standard deviation along $L$, detached from autograd graph & Eq.~\eqref{eq:revin_std} \\
+Variance Floor Epsilon & $\epsilon$ & $\mathbb{R}^+$ & $[-]$ & Numerical stabilization constant preventing zero division in standard deviation ($\epsilon = 10^{-5}$) & Eq.~\eqref{eq:revin_std} \\
+Standardized Input Tensor & $\hat{\mathbf{X}}$ & $\mathbb{R}^{B \times L \times C}$ & $[-]$ & Zero-mean, unit-variance normalized tensor entering the decomposition stage & Eq.~\eqref{eq:revin_norm} \\
+RevIN Affine Scale Vector & $\boldsymbol{\gamma}$ & $\mathbb{R}^{1 \times 1 \times C}$ & $[-]$ & Learnable channel-wise affine scaling parameter vector (initialized to $\mathbf{1}$) & Eq.~\eqref{eq:revin_norm} \\
+RevIN Affine Shift Vector & $\boldsymbol{\beta}$ & $\mathbb{R}^{1 \times 1 \times C}$ & $[-]$ & Learnable channel-wise affine shift parameter vector (initialized to $\mathbf{0}$) & Eq.~\eqref{eq:revin_norm} \\
+Protected Inversion Scale & $\operatorname{safe\_}\boldsymbol{\gamma}$ & $\mathbb{R}^{1 \times 1 \times C}$ & $[-]$ & Denominator-safe scaling parameter $\operatorname{sign}(\boldsymbol{\gamma}) \odot \max(|\boldsymbol{\gamma}|, \epsilon_\gamma)$ & Eq.~\eqref{eq:safe_gamma} \\
+Safety Denominator Epsilon & $\epsilon_\gamma$ & $\mathbb{R}^+$ & $[-]$ & Lower bound clamp preventing singularity during inverse affine denormalization ($\epsilon_\gamma = 10^{-4}$) & Eq.~\eqref{eq:safe_gamma} \\
+\midrule
+\multicolumn{6}{l}{\textbf{3. Multi-Kernel Trend-Seasonal Decomposition and Direct Linear Pathways}} \\
+\midrule
+Kernel Filter Ensemble & $\mathcal{K}_{\mathrm{trend}}$ & $\{k_1, k_2\}$ & $\mathrm{h}$ & Set of odd symmetric 1D moving average pooling kernel sizes ($\mathcal{K}_{\mathrm{trend}} = \{25, 49\}$) & Eq.~\eqref{eq:multi_kernel_pool} \\
+Trend Kernel Window Size & $k_m$ & $\mathbb{N}^+$ & $\mathrm{h}$ & Filter width for $m$-th average pooling branch ($k_1 = 25$ for diurnal, $k_2 = 49$ for bi-daily) & Eq.~\eqref{eq:multi_kernel_pool} \\
+Replication Padding Size & $p_m$ & $\mathbb{N}$ & $\mathrm{h}$ & Symmetric half-window replication padding length $p_m = \lfloor k_m / 2 \rfloor$ & Eq.~\eqref{eq:multi_kernel_pool} \\
+Kernel-Specific Trend & $\mathbf{T}^{(m)}$ & $\mathbb{R}^{B \times L \times C}$ & $[-]$ & Intermediate moving average baseline extracted by $m$-th temporal convolution kernel & Eq.~\eqref{eq:multi_kernel_pool} \\
+Multi-Kernel Macro Trend & $\mathbf{X}_{\mathrm{trend}}$ & $\mathbb{R}^{B \times L \times C}$ & $[-]$ & Unified thermodynamic baseline trend $\frac{1}{2}(\mathbf{T}^{(1)} + \mathbf{T}^{(2)})$ & Eq.~\eqref{eq:trend_seas_split} \\
+Seasonal Residual Tensor & $\mathbf{X}_{\mathrm{seasonal}}$ & $\mathbb{R}^{B \times L \times C}$ & $[-]$ & Detrended oscillatory residual sequence $\hat{\mathbf{X}} - \mathbf{X}_{\mathrm{trend}}$ & Eq.~\eqref{eq:trend_seas_split} \\
+Linear Trend Projection & $\mathbf{W}_{\mathrm{tr}}, \mathbf{b}_{\mathrm{tr}}$ & $\mathbb{R}^{H \times L}, \mathbb{R}^H$ & $[-]$ & Trainable weight matrix and bias vector of direct linear trend projection head & Eq.~\eqref{eq:linear_heads} \\
+Linear Seasonal Projection & $\mathbf{W}_{\mathrm{se}}, \mathbf{b}_{\mathrm{se}}$ & $\mathbb{R}^{H \times L}, \mathbb{R}^H$ & $[-]$ & Trainable weight matrix and bias vector of direct linear seasonal anchor head & Eq.~\eqref{eq:linear_heads} \\
+Linear Trend Forecast & $\hat{\mathbf{Y}}_{\mathrm{trend\_lin}}$ & $\mathbb{R}^{B \times H \times C}$ & $[-]$ & Stable long-term baseline forecast trajectory $\mathbf{W}_{\mathrm{tr}}\mathbf{X}_{\mathrm{trend}} + \mathbf{b}_{\mathrm{tr}}$ & Eq.~\eqref{eq:linear_heads} \\
+Linear Seasonal Forecast & $\hat{\mathbf{Y}}_{\mathrm{seas\_lin}}$ & $\mathbb{R}^{B \times H \times C}$ & $[-]$ & Direct linear seasonal prediction $\mathbf{W}_{\mathrm{se}}\mathbf{X}_{\mathrm{seasonal}} + \mathbf{b}_{\mathrm{se}}$ (canonical DLinear anchor) & Eq.~\eqref{eq:linear_heads} \\
+\midrule
+\multicolumn{6}{l}{\textbf{4. Continuous Morlet WavKAN and Depthwise Separable Inter-Patch Mixing}} \\
+\midrule
+Patch Embedding Weights & $\mathbf{W}_{\mathrm{patch}}, \mathbf{b}_{\mathrm{patch}}$ & $\mathbb{R}^{D \times P}, \mathbb{R}^D$ & $[-]$ & Trainable linear projection mapping unfolded temporal patches to latent dimension $D$ & Sec.~\ref{subsec:patching} \\
+Internal Layer State & $\mathbf{Z}^{(l)}$ & $\mathbb{R}^{B \times N \times D}$ & $[-]$ & Latent patch token representation tensor at layer $l \in \{0, 1, 2\}$ & Sec.~\ref{subsec:wavkan_core} \\
+Pre-LN \& Local DW Tokens & $\mathbf{x}_n, \mathbf{x}_r$ & $\mathbb{R}^{B \times N \times D}$ & $[-]$ & Pre-LayerNorm output $\mathbf{x}_n$ and local depthwise conv mixed tokens $\mathbf{x}_r = \mathbf{x}_n + \operatorname{DWConv}_{k=5}(\mathbf{x}_n)$ & Eq.~\eqref{eq:preln_dwconv} \\
+Wavelet Octave Order & $K$ & $\mathbb{N}^+$ & $[-]$ & Number of dyadic wavelet expansion octave scales per edge ($K=5$) & Eq.~\eqref{eq:wavelet_coord} \\
+Wavelet Center Parameter & $\mu_{d,k}$ & $\mathbb{R}$ & $[-]$ & Learnable continuous wavelet translation (center) for channel $d$, octave $k$ & Eq.~\eqref{eq:wavelet_coord} \\
+Wavelet Scale Parameter & $\sigma_{d,k}, \sigma_{\mathrm{wav}}$ & $\mathbb{R}^+$ & $[-]$ & Learnable strictly positive wavelet dilation scale $\operatorname{softplus}(\tilde{\sigma}_{d,k}) + 10^{-4}$ & Eq.~\eqref{eq:wavelet_coord} \\
+Wavelet Normalized Input & $z_{b,n,d,k}$ & $\mathbb{R}$ & $[-]$ & Standardized input coordinate $(x_{r,b,n,d} - \mu_{d,k}) / \sigma_{d,k}$ & Eq.~\eqref{eq:wavelet_coord} \\
+Smooth Hyperbolic Bound & $c_{\mathrm{bound}}$ & $\mathbb{R}^+$ & $[-]$ & Infinitely differentiable coordinate bounding constant $c_{\mathrm{bound}}=5.0$ in $c \tanh(z/c)$ & Eq.~\eqref{eq:wavelet_coord} \\
+Wavelet Base Frequency & $\omega_{0,d}, \omega_0$ & $\mathbb{R}^+$ & $[-]$ & Learnable continuous base wavenumber per channel $d$ (initialized to $\omega_{0,\mathrm{init}} = 5.0$) & Eq.~\eqref{eq:morlet_atom} \\
+Octave Dilation Exponent & $\gamma_d$ & $\mathbb{R}$ & $[-]$ & Learnable dyadic octave spacing exponent per channel $d$ (initialized to $0.25$) & Eq.~\eqref{eq:morlet_atom} \\
+Octave Harmonic Frequency & $\omega_{d,k}$ & $\mathbb{R}^+$ & $[-]$ & Harmonic frequency $(|\omega_{0,d}|+10^{-5}) \cdot 2^{\gamma_d(k-(K-1)/2)}$ & Eq.~\eqref{eq:morlet_atom} \\
+Continuous Morlet Wavelet & $\psi, \psi_{d,k}(z)$ & $\mathbb{R} \to \mathbb{R}$ & $[-]$ & Infinitely differentiable real Gabor mother wavelet atom $\exp(-z^2/2)\cos(\omega_{d,k} z)$ & Eq.~\eqref{eq:morlet_atom} \\
+Wavelet Expansion Coeffs & $c_{s,d,k}, \Delta c_{n,d,k}$ & $\mathbb{R}, \mathbb{R}$ & $[-]$ & Static base weight $c_{s,d,k}$ and patch-dynamic modulation delta $\Delta c_{n,d,k}$ from positional MLP & Eq.~\eqref{eq:dropkan_wav} \\
+Patch Positional Embeddings & $\mathbf{E}_{\mathrm{pos}}$ & $\mathbb{R}^{N \times 16}$ & $[-]$ & Learnable patch sequence positional embedding table & Eq.~\eqref{eq:dropkan_wav} \\
+DropKAN Edge Dropout Rate & $p_{\mathrm{drop}}$ & $[0, 0.20]$ & $[-]$ & Stochastic regularization probability of masking wavelet edges during training ($p_{\mathrm{drop}}=0.05$) & Eq.~\eqref{eq:dropkan_wav} \\
+WavKAN Projected Output & $\mathbf{y}_{\mathrm{wav}}$ & $\mathbb{R}^{B \times N \times D}$ & $[-]$ & Gated, DropKAN-regularized WavKAN block output $\operatorname{sigmoid}(\mathbf{g}_{\mathrm{wav}}) \odot \mathbf{W}_{\mathrm{proj}}\operatorname{DropKAN}(\mathbf{w})$ & Eq.~\eqref{eq:dropkan_wav} \\
+Inter-Patch Conv Feature & $\mathbf{M}$ & $\mathbb{R}^{B \times N \times D}$ & $[-]$ & Scalable $\mathcal{O}(B D N)$ depthwise separable multi-scale cross-patch interaction tensor & Eq.~\eqref{eq:patch_residual} \\
+Inter-Patch Channel Fusion & $\mathbf{W}_{\mathrm{mix}}$ & $\mathbb{R}^{D \times 2D}$ & $[-]$ & Pointwise linear projection fusing $k \in \{3, 5\}$ depthwise convolution branches & Eq.~\eqref{eq:patch_residual} \\
+Inter-Patch Residual Gate & $g_{\mathrm{patch}}$ & $\mathbb{R}$ & $[-]$ & Learnable scalar logit gate weighting inter-patch cross-token context (init $-2.0$) & Eq.~\eqref{eq:patch_residual} \\
+\midrule
+\multicolumn{6}{l}{\textbf{5. Adaptive Dual FFT Spectral Head and Instance-Adaptive Neural Router}} \\
+\midrule
+Time-Domain Head Forecast & $\hat{\mathbf{Y}}_{\mathrm{time}}$ & $\mathbb{R}^{B \times H \times C}$ & $[-]$ & Forecast generated from global average-pooled patch tokens via two-layer MLP & Eq.~\eqref{eq:time_branch} \\
+Real Fourier Transform & $\mathcal{F}$ & $\mathbb{C}^{B \times (\lfloor L/2 \rfloor + 1)}$ & $[-]$ & Orthogonal Real Fast Fourier Transform spectrum $\operatorname{rfft}(\mathbf{X}_{\mathrm{seasonal}}, \text{norm}=\text{``ortho''})$ & Eq.~\eqref{eq:rfft_tau} \\
+Spectral Denoising Cutoff & $\tau$ & $\mathbb{R}^+$ & $[-]$ & Dynamic Float32 shrinkage threshold $\operatorname{detach}(\operatorname{mean}(|\mathcal{F}|)) \cdot \operatorname{sigmoid}(\log\alpha) \cdot 0.5$ & Eq.~\eqref{eq:rfft_tau} \\
+Shrinkage Log-Alpha & $\log\alpha$ & $\mathbb{R}$ & $[-]$ & Learnable log-scale parameter controlling frequency magnitude threshold sensitivity & Eq.~\eqref{eq:rfft_tau} \\
+Soft-Threshold Operator & $\mathcal{S}_\tau(u)$ & $\mathbb{R} \to \mathbb{R}$ & $[-]$ & Disambiguated soft-shrinkage operator $\operatorname{sign}(u)\operatorname{ReLU}(|u|-\tau)$ applied to complex components & Eq.~\eqref{eq:softshrink_complex} \\
+Denoised Spectral Spectrum & $\mathcal{F}_{\mathrm{clean}}$ & $\mathbb{C}^{B \times (\lfloor L/2 \rfloor + 1)}$ & $[-]$ & Reconstructed Float32 spectrum combining thresholded real and imaginary Fourier coefficients & Eq.~\eqref{eq:softshrink_complex} \\
+Frequency-Domain Forecast & $\hat{\mathbf{Y}}_{\mathrm{freq}}$ & $\mathbb{R}^{B \times H \times C}$ & $[-]$ & Linear projection from concatenated real and imaginary components of $\mathcal{F}_{\mathrm{clean}}$ & Eq.~\eqref{eq:kan_seasonal} \\
+Head Blending Logits & $w_t, w_f$ & $\mathbb{R}, \mathbb{R}$ & $[-]$ & Learnable blending parameters dynamically weighting time and spectral seasonal predictions & Eq.~\eqref{eq:kan_seasonal} \\
+Composite WavKAN Seasonal & $\hat{\mathbf{Y}}_{\mathrm{seas\_kan}}$ & $\mathbb{R}^{B \times H \times C}$ & $[-]$ & Fused nonlinear time-spectral prediction $(|w_t|\hat{\mathbf{Y}}_{\mathrm{time}} + |w_f|\hat{\mathbf{Y}}_{\mathrm{freq}}) / (|w_t|+|w_f|+10^{-6})$ & Eq.~\eqref{eq:kan_seasonal} \\
+Neural Router Gate Vector & $g(\hat{\mathbf{X}})$ & $(0, 1)^H$ & $[-]$ & Instance-dependent convex gating coefficient vector blending linear and nonlinear seasonal heads & Eq.~\eqref{eq:router_gate} \\
+Router Layer Parameters & $\mathbf{W}_{g,1}, \mathbf{W}_{g,2}$ & $\mathbb{R}^{D_g \times L}, \mathbb{R}^{H \times D_g}$ & $[-]$ & First and second linear projection weight matrices of instance router ($D_g = 32$) & Eq.~\eqref{eq:router_gate} \\
+Router Layer Biases & $\mathbf{b}_{g,1}, \mathbf{b}_{g,2}$ & $\mathbb{R}^{D_g}, \mathbb{R}^H$ & $[-]$ & Bias vectors of router MLP (output bias initialized to conservative value $-0.5$) & Eq.~\eqref{eq:router_gate} \\
+Normalized Composite Output & $\hat{\mathbf{Y}}_{\mathrm{norm}}$ & $\mathbb{R}^{B \times H \times C}$ & $[-]$ & Total model prediction $\hat{\mathbf{Y}}_{\mathrm{trend\_lin}} + (1-g)\odot\hat{\mathbf{Y}}_{\mathrm{seas\_lin}} + g\odot\hat{\mathbf{Y}}_{\mathrm{seas\_kan}}$ & Eq.~\eqref{eq:total_norm} \\
+\midrule
+\multicolumn{6}{l}{\textbf{6. Bilevel Optimization, Clerc CLPSO Metaheuristics, and Transformer Thermal Physics}} \\
+\midrule
+Structural Hyperparameters & $\boldsymbol{\theta}$ & $\Theta \subset \mathbb{R}^7$ & $[-]$ & Outer-loop decision tuple $\boldsymbol{\theta} = (k_1, k_2, K, p_{\mathrm{drop}}, \lambda_{\mathrm{phys}}, \eta, wd)$ & Sec.~\ref{subsec:clpso} \\
+Inner Network Weights & $\mathbf{W}^*(\boldsymbol{\theta})$ & $\mathbb{R}^{|\mathbf{W}|}$ & $[-]$ & Inner-loop neural network parameters converged under AdamW and SWA fine-tuning & Sec.~\ref{subsec:clpso} \\
+Swarm Population Size & $N_{\mathrm{swarm}}$ & $\mathbb{N}^+$ & $[-]$ & Disambiguated particle population count ($N_{\mathrm{swarm}}=20$; disambiguated from patch stride $S_{\mathrm{stride}}$) & Algorithm~\ref{algo:clpso} \\
+Maximum Swarm Generations & $G_{\max}$ & $\mathbb{N}^+$ & $[-]$ & Outer optimization iteration budget ($G_{\max} = 5$ for fast tuning; $G_{\max} = 10$ for convergence trace) & Algorithm~\ref{algo:clpso} \\
+Stagnation Refresh Interval & $m$ & $\mathbb{N}^+$ & $[-]$ & Consecutive stagnant generations before re-sampling particle exemplar indices ($m=3$) & Algorithm~\ref{algo:clpso} \\
+Clerc Total Acceleration & $\phi_{\mathrm{clerc}}$ & $\mathbb{R}^+$ & $[-]$ & Total acceleration coefficient parameter $\phi_{\mathrm{clerc}} = c_1 + c_2 = 4.10$ & Algorithm~\ref{algo:clpso} \\
+Clerc Constriction Factor & $\chi$ & $\mathbb{R}^+$ & $[-]$ & Velocity constriction factor $\chi = 2 / |2 - \phi - \sqrt{\phi^2 - 4\phi}| \approx 0.72984$ & Algorithm~\ref{algo:clpso} \\
+CLPSO Pull Coefficient & $c_{\mathrm{CLPSO}}$ & $\mathbb{R}^+$ & $[-]$ & Canonical single exemplar velocity acceleration coefficient ($c_{\mathrm{CLPSO}} = 1.49618$) & Algorithm~\ref{algo:clpso} \\
+Particle Position \& Velocity & $\mathbf{x}_i, \mathbf{v}_i$ & $\mathbb{R}^{D_{\mathrm{search}}}, \mathbb{R}^{D_{\mathrm{search}}}$ & $[-]$ & Continuous position and velocity vectors of particle $i \in \{1, \dots, N_{\mathrm{swarm}}\}$ & Algorithm~\ref{algo:clpso} \\
+Maximum Clamped Velocity & $\mathbf{v}_{\max}$ & $\mathbb{R}^{D_{\mathrm{search}}}$ & $[-]$ & Coordinate-wise velocity clamp boundary $\mathbf{v}_{\max} = 0.20(\mathbf{x}_{\max} - \mathbf{x}_{\min})$ & Algorithm~\ref{algo:clpso} \\
+Personal Best Position & $\mathbf{p}_{\mathrm{best}, i}$ & $\mathbb{R}^{D_{\mathrm{search}}}$ & $[-]$ & Historical optimal hyperparameter configuration discovered by individual particle $i$ & Algorithm~\ref{algo:clpso} \\
+Global Best Swarm Position & $\mathbf{g}_{\mathrm{best}}$ & $\mathbb{R}^{D_{\mathrm{search}}}$ & $[-]$ & Overall optimal hyperparameter tuple discovered across all swarm iterations & Algorithm~\ref{algo:clpso} \\
+Particle Dimension Exemplar & $f_i(d)$ & $\{1, \dots, N_{\mathrm{swarm}}\}$ & $[-]$ & Binary tournament selected exemplar particle index governing dimension $d$ of particle $i$ & Algorithm~\ref{algo:clpso} \\
+Particle Stagnation Counter & $\mathrm{stag}_i$ & $\mathbb{N}$ & $[-]$ & Number of consecutive generations without personal best improvement for particle $i$ & Algorithm~\ref{algo:clpso} \\
+Exemplar Learning Probability & $P_{c,i}$ & $[0.05, 0.50]$ & $[-]$ & Monotonic comprehensive learning probability $0.05 + 0.45 \cdot \frac{\exp(10(i-1)/(N_{\mathrm{swarm}}-1))-1}{\exp(10)-1}$ & Algorithm~\ref{algo:clpso} \\
+Population Diversity Metric & $\mathcal{D}_{\mathrm{pop}}(t)$ & $[0, 1]$ & $[-]$ & Disambiguated normalized Euclidean swarm dispersion $\frac{1}{N_{\mathrm{swarm}} |\mathcal{L}|} \sum \|\mathbf{x}_i - \bar{\mathbf{x}}\|_2$ & Algorithm~\ref{algo:clpso} \\
+Surrogate Fitness Objective & $\mathcal{F}(\boldsymbol{\theta})$ & $\mathbb{R}^+$ & $^\circ\mathrm{C}^2$ / $[-]$ & Validation MSE evaluated on strictly disjoint 3-epoch trailing proxy partition $\mathcal{D}_{\mathrm{sur\_val}}$ & Algorithm~\ref{algo:clpso} \\
+Physics Regularization Weight & $\lambda_{\mathrm{phys}}$ & $[10^{-5}, 10^{-1}]$ & $[-]$ & Loss weighting hyperparameter balancing MSE loss and thermodynamic ODE residual loss & Sec.~\ref{subsec:exp_setup} \\
+Bulk Top-Oil Temperature & $\Theta_O, \Theta_{\mathrm{OT}}$ & $\mathbb{R}$ & $^\circ\mathrm{C}$ & Operational top-oil temperature (\texttt{OT}) directly measured in transformer cooling tank & Eq.~\eqref{eq:arrhenius_aging} \\
+Winding Hot-Spot Temperature & $\Theta_H, \Theta_{\mathrm{HST}}$ & $\mathbb{R}$ & $^\circ\mathrm{C}$ & Analytical unmeasured peak conductor hot-spot temperature $\Theta_{\mathrm{OT}} + \Delta\Theta_{\mathrm{HR}} \cdot K_{\mathrm{load}}^y$ & Eq.~\eqref{eq:arrhenius_aging} \\
+Ambient Air Temperature & $\Theta_{\mathrm{amb}}$ & $\mathbb{R}$ & $^\circ\mathrm{C}$ & Substation atmospheric cooling air temperature surrounding radiators & Sec.~\ref{subsec:physical_stakes} \\
+Rated Top-Oil Rise & $\Delta\Theta_{\mathrm{OR}}$ & $\mathbb{R}^+$ & $^\circ\mathrm{C}$ / $\mathrm{K}$ & Standardized steady-state top-oil temperature rise over ambient under rated loading ($55.0^\circ\mathrm{C}$) & Sec.~\ref{subsec:physical_stakes} \\
+Rated Hot-Spot Rise & $\Delta\Theta_{\mathrm{HR}}$ & $\mathbb{R}^+$ & $^\circ\mathrm{C}$ / $\mathrm{K}$ & Standardized steady-state hot-spot temperature gradient over top-oil under rated loading ($28.0^\circ\mathrm{C}$) & Sec.~\ref{subsec:physical_stakes} \\
+Oil Thermal Time Constant & $\tau_o$ & $\mathbb{R}^+$ & $\mathrm{h}$ & Physical convective time constant governing oil circulation inertia ($\sim 2.0\text{ h}$) & Sec.~\ref{subsec:physical_stakes} \\
+Loss Ratio Parameter & $R_{\mathrm{loss}}$ & $\mathbb{R}^+$ & $[-]$ & IEEE standard ratio of rated load losses to no-load magnetic core losses ($R_{\mathrm{loss}} \approx 3.5$) & Sec.~\ref{subsec:physical_stakes} \\
+Thermal Exponent Constants & $x, y$ & $\mathbb{R}^+, \mathbb{R}^+$ & $[-]$ & Nonlinear exponents for oil convection ($x=0.8$) and winding eddy losses ($y=1.6$ for ONAN) & Sec.~\ref{subsec:physical_stakes} \\
+Per-Unit Apparent Load Ratio & $K_{\mathrm{load}}$ & $\mathbb{R}^+$ & $\mathrm{p.u.}$ & Disambiguated normalized electrical load ratio $S_{\mathrm{app}} / S_{\mathrm{rated}}$ ($K_{\mathrm{load}} \ge 0$) & Sec.~\ref{subsec:physical_stakes} \\
+Arrhenius Aging Constant & $B_{\mathrm{Arr}} = E_A / R$ & $\mathbb{R}^+$ & $\mathrm{K}$ & Insulation degradation constant: $15{,}000\text{ K}$ ($\approx 124.7\text{ kJ/mol}$, IEEE C57.91) vs. $13{,}350\text{ K}$ ($\approx 111.0\text{ kJ/mol}$, IEC 60076-7) & Eq.~\eqref{eq:arrhenius_aging} \\
+Reference Temperature & $T_{\mathrm{ref}}$ & $\mathbb{R}^+$ & $^\circ\mathrm{C}$ / $\mathrm{K}$ & Standard rated insulation reference operating temperature ($110^\circ\mathrm{C} = 383.15\text{ K}$) & Eq.~\eqref{eq:arrhenius_aging} \\
+Relative Aging Factor & $V$ & $\mathbb{R}^+$ & $[-]$ & Analytical Arrhenius insulation life degradation multiplier ($V = 1.0$ at $\Theta_{\mathrm{HST}} = 110^\circ\mathrm{C}$) & Eq.~\eqref{eq:arrhenius_aging} \\
+Bessel-Corrected Sample SD & $s_{\mathrm{sample}}$ & $\mathbb{R}^+$ & $^\circ\mathrm{C}$ / $[-]$ & Disambiguated sample standard deviation with $ddof=1$ across $R=3$ random evaluation seeds & Eq.~\eqref{eq:metrics} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+%% =========================================================================
+%% 2. THEOREM 1: COMPUTATIONAL COMPLEXITY & ASYMPTOTIC FLOP DERIVATIONS
+%% =========================================================================
+\begin{remark}[Computational Complexity and FLOP Accounting]
+\label{thm:linear_complexity}
+Let $B$ denote batch size, $L$ lookback sequence length, $H$ forecast horizon, $C$ input channels, $C_{\mathrm{out}}$ target channels, $D=32$ patch hidden dimension, $K=5$ continuous wavelet scales, $P$ patch length, $S_{\mathrm{stride}}$ stride, and $N = \lfloor(L - P)/S_{\mathrm{stride}}\rfloor + 1$ patch token count. Under standard floating-point arithmetic (1~MAC = 2~FLOPs):
+\begin{enumerate}
+    \item The feedforward multiscale backbone and depthwise inter-patch mixing layers of \mbox{PSO-TCWavKAN} scale strictly linearly as $\mathcal{O}(B D N)$ in tokens---eliminating the quadratic $\mathcal{O}(B C N^2 D)$ pairwise token-attention bottleneck in PatchTST (where $N = \lfloor(L - P)/S_{\mathrm{stride}}\rfloor + 1$ is the token sequence length, not raw sequence length $L$)---while the complete forward pass decomposes into horizon-independent backbone feature extraction and horizon-dependent projection heads:
+    \begin{equation}
+    \mathcal{F}_{\mathrm{total}} = \mathcal{F}_{\mathrm{backbone}}(L, N, D, K) + \mathcal{F}_{\mathrm{proj}}(L, H, D, C, C_{\mathrm{out}}),
+    \label{eq:flop_decomp}
+    \end{equation}
+    where $\mathcal{F}_{\mathrm{backbone}} = \mathcal{O}(B C [L \log L + N D^2 + N D K] + B N D C^2) = \mathcal{O}(B D N + B L \log L)$ evaluates in strictly linear time without pairwise token-attention costs, and the projection heads with direct linear anchors scale as $\mathcal{O}(B \cdot L \cdot H)$.
+    \item As forecast horizon $H \to \infty$, the direct linear projection heads mathematically dominate total computational operations:
+    \begin{equation}
+    \lim_{H \to \infty} \frac{\mathcal{F}_{\mathrm{proj}}(L, H)}{\mathcal{F}_{\mathrm{total}}(L, H)} = 1, \quad \lim_{H \to \infty} \frac{\mathcal{F}_{\mathrm{backbone}}(L)}{\mathcal{F}_{\mathrm{total}}(L, H)} = 0.
+    \label{eq:linear_head_dominance}
+    \end{equation}
+    At canonical horizon $H=720$, horizon-dependent projection pathways account for $63.8\%$ of total floating-point operations at lookback $L=336$ ($10.70$ MFLOPs out of $16.77$ MFLOPs per sample) and $67.2\%$ at lookback $L=96$ ($3.12$ MFLOPs out of $4.64$ MFLOPs per sample).
+\end{enumerate}
+\end{remark}
+
+\begin{proof}
+Summing floating-point operations across all architectural stages:
+\begin{enumerate}
+    \item \textbf{RevIN}: Detached mean requires $B C L$ adds and $B C$ divs; detached variance requires $3 B C L + 2 B C$ ops; standardization and affine scaling require $4 B C L$ ops, yielding $\mathcal{F}_{\mathrm{RevIN\text{-}norm}} = 8 B C L + 3 B C$. Inverse denormalization requires $4 B C_{\mathrm{out}} H$ ops.
+    \item \textbf{Multi-Kernel Decomposition}: For $\mathcal{K}_{\mathrm{trend}} = \{25, 49\}$, symmetric moving average pooling requires $\sum_{k} k \cdot B C L = 74 B C L$ ops, plus trend averaging and seasonal subtraction ($3 B C L$), totaling $\mathcal{F}_{\mathrm{decomp}} = 77 B C L$.
+    \item \textbf{Patch Embedding}: Linear mapping $\mathbf{W}_{\mathrm{embed}} \in \mathbb{R}^{D \times P}$ consumes $2 B C N P D$ FLOPs.
+    \item \textbf{Pre-LN TC-WavKAN Blocks}: In each of the $L_{\mathrm{layers}} = 2$ feedforward blocks, local depthwise Conv1d ($k_{\mathrm{dw}}=5$) consumes $10 B C N D$ FLOPs; coordinate normalization and smooth hyperbolic bounding $z_{\mathrm{smooth}} = c \tanh(z/c)$ ($c=5.0$) consume $5 B C N D K$; continuous Morlet evaluation $\exp(-0.5 z_{\mathrm{smooth}}^2) \cos(\omega z_{\mathrm{smooth}})$ consumes $6 B C N D K$; positional modulation and octave summation consume $2 B C N D K$; output linear projection consumes $2 B C N D^2$; and scalable inter-patch mixing with multi-scale depthwise convolutions ($\mathcal{K}_p = \{3, 5\}$) and $2D \to D$ pointwise projection consumes $4 B C N D^2 + 21 B C N D$ FLOPs.
+    Summing across blocks gives $L_{\mathrm{layers}} B C N D (6D + 13K + 40) = \mathcal{O}(B D N)$, strictly eliminating the quadratic $\mathcal{O}(B D N^2)$ attention bottleneck.
+    \item \textbf{Adaptive Dual FFT Head}: Orthogonal real FFT and inverse real FFT along $L$ consume $5 B C L \log_2 L$ FLOPs, complex frequency soft-thresholding shrinkage consumes $8.5 B C L$, and time/spectral projection heads consume $2 B C L H + 2 B C D H$.
+    \item \textbf{Direct Linear Pathways and Router}: Trend and seasonal direct linear heads consume $4 B C L H + 4 B H C C_{\mathrm{out}}$, and the $D_g=32$ router consumes $2 B D_g (C L + H C_{\mathrm{out}})$.
+\end{enumerate}
+Because $\frac{\partial \mathcal{F}_{\mathrm{backbone}}}{\partial H} = 0$ while $\mathcal{F}_{\mathrm{proj}} = \Theta(H)$, dividing by $\mathcal{F}_{\mathrm{total}}$ yields $\lim_{H \to \infty} \mathcal{F}_{\mathrm{proj}} / \mathcal{F}_{\mathrm{total}} = 1$ and $\lim_{H \to \infty} \mathcal{F}_{\mathrm{backbone}} / \mathcal{F}_{\mathrm{total}} = 0$.
+\end{proof}
+
+\begin{remark}[Architectural Reduction Property under $g \to 0$]
+\label{prop:linear_recovery}
+Let $f_{\boldsymbol{\theta}}: \mathbb{R}^{L \times C} \to \mathbb{R}^{H \times C_{\mathrm{out}}}$ denote the complete PSO-TCWavKAN model mapping normalized input $\hat{\mathbf{X}}$ to denormalized predictions $\tilde{\mathbf{Y}}$, where $\hat{\mathbf{Y}}_{\mathrm{trend\_lin}}$ and $\hat{\mathbf{Y}}_{\mathrm{seas\_lin}}$ are the direct linear projections (Eq.~\eqref{eq:linear_heads}), $\hat{\mathbf{Y}}_{\mathrm{seas\_kan}}$ is the nonlinear wavelet-spectral prediction, and $g(\hat{\mathbf{X}}) \in [0, 1]^{H \times C_{\mathrm{out}}}$ is the instance-adaptive router gate (Eq.~\eqref{eq:router_gate}). Then:
+\begin{enumerate}
+    \item \textbf{Subspace Relation and Asymptotic Linear Recovery}: In quiescent thermal regimes where dynamic router gating vanishes ($g(\hat{\mathbf{X}}) \to \mathbf{0}$), $f_{\boldsymbol{\theta}}$ recovers the multi-kernel RevIN-DLinear structural subspace identically and algebraically:
+    \begin{equation}
+    \lim_{g(\hat{\mathbf{X}}) \to \mathbf{0}} \hat{\mathbf{Y}}_{\mathrm{norm}} = \hat{\mathbf{Y}}_{\mathrm{trend\_lin}} + \hat{\mathbf{Y}}_{\mathrm{seas\_lin}} \equiv \operatorname{DLinear}_{\mathrm{MK\text{-}RevIN}}(\hat{\mathbf{X}}).
+    \label{eq:dlinear_recovery}
+    \end{equation}
+    With the router output bias explicitly initialized to $\mathbf{b}_{g,2} = -0.5 \cdot \mathbf{1}$, the initial gating vector evaluates to $g^{(0)} = \operatorname{sigmoid}(-0.5) \approx 0.3775$, ensuring that training initiates in an actively balanced dual-branch regime (~37.75\% WavKAN-spectral and ~62.25\% linear) rather than at a saturated boundary.
+    \item \textbf{Gradient Dynamics and Operator Bounds}: For the seasonal linear projection weights $\mathbf{W}_{\mathrm{se}}$, squared error loss $\mathcal{L} = \frac{1}{2}\|\hat{\mathbf{Y}}_{\mathrm{norm}} - \mathbf{Y}_{\mathrm{norm}}\|_2^2$ yields the gradient:
+    \begin{equation}
+    \frac{\partial \mathcal{L}}{\partial \mathbf{W}_{\mathrm{se}}} = (1 - g(\hat{\mathbf{X}})) (\hat{\mathbf{Y}}_{\mathrm{norm}} - \mathbf{Y}_{\mathrm{norm}}) \mathbf{X}_{\mathrm{seasonal}}^T,
+    \end{equation}
+    so that as $g \to 0$, $(1 - g) \to 1 \neq 0$, preserving gradient flow into the linear weights. However, the router gating gradient with respect to its pre-activation logit $\mathbf{z}_g$ satisfies:
+    \begin{equation}
+    \frac{\partial g}{\partial \mathbf{z}_g} = g(1 - g) \to 0 \quad \text{as } g \to 0,
+    \end{equation}
+    which reveals that router sensitivity attenuates at the gating extremes. Consequently, this asymptotic reduction reflects an architectural structural relation rather than a formal proof of non-vanishing gradient flow throughout the parameter space. Furthermore, while the Morlet wavelet activations $\psi(z)$ are strictly bounded within $[-1, 1]$, the direct linear projection heads $\mathbf{W}_{\mathrm{trend}}$ and $\mathbf{W}_{\mathrm{se}}$ are unbounded linear operators on $\mathbb{R}^{L \times C} \to \mathbb{R}^{H \times C_{\mathrm{out}}}$; hence, overall output boundedness relies on RevIN standardization and stable gradient descent dynamics.
+    \item \textbf{Forecast Error Variance Relation}: Blended forecast error $\mathbf{e}(\mathbf{x}) = \hat{\mathbf{Y}} - \mathbf{Y}$ satisfies the algebraic decomposition:
+    \begin{equation}
+    \mathbb{E}[\|\mathbf{e}\|_2^2] = \mathbb{E}\left[ (1 - g) \|\mathbf{e}_{\mathrm{lin}}\|_2^2 + g \|\mathbf{e}_{\mathrm{nonlin}}\|_2^2 \right] - \mathbb{E}\left[ g(1 - g) \|\hat{\mathbf{Y}}_{\mathrm{lin}} - \hat{\mathbf{Y}}_{\mathrm{nonlin}}\|_2^2 \right],
+    \label{eq:variance_decomp}
+    \end{equation}
+    where $-g(1-g)\|\hat{\mathbf{Y}}_{\mathrm{lin}} - \hat{\mathbf{Y}}_{\mathrm{nonlin}}\|_2^2 \le 0$ indicates variance reduction when linear and nonlinear predictions exhibit spectral error complementarity. Under near-orthogonal complementarity ($|\rho| \ll 1$), optimal static gating achieves:
+    \begin{equation}
+    \mathbb{E}[\|\mathbf{e}^*\|_2^2] = \frac{\sigma_{\mathrm{lin}}^2 \sigma_{\mathrm{nonlin}}^2 (1 - \rho^2)}{\sigma_{\mathrm{lin}}^2 + \sigma_{\mathrm{nonlin}}^2 - 2\rho \sigma_{\mathrm{lin}} \sigma_{\mathrm{nonlin}}} \le \min\left( \sigma_{\mathrm{lin}}^2, \, \sigma_{\mathrm{nonlin}}^2 \right).
+    \label{eq:bayes_minimax}
+    \end{equation}
+\end{enumerate}
+\end{remark}
+
+\begin{proof}
+(1) Passing $g(\hat{\mathbf{X}}) \to \mathbf{0}$ element-wise in Eq.~\eqref{eq:total_norm} eliminates the nonlinear branch $g \odot \hat{\mathbf{Y}}_{\mathrm{seas\_kan}} \to \mathbf{0}$, algebraically recovering $\hat{\mathbf{Y}}_{\mathrm{trend\_lin}} + \hat{\mathbf{Y}}_{\mathrm{seas\_lin}}$. At initialization with $\mathbf{b}_{g,2} = -0.5 \cdot \mathbf{1}$ and near-zero initial layer weights, $g^{(0)} = \operatorname{sigmoid}(-0.5) = 1/(1+e^{0.5}) \approx 0.37754$.
+
+(2) Chain rule differentiation of squared loss $\mathcal{L}$ directly yields $\frac{\partial \mathcal{L}}{\partial \mathbf{W}_{\mathrm{se}}} = (1 - g) (\hat{\mathbf{Y}}_{\mathrm{norm}} - \mathbf{Y}_{\mathrm{norm}}) \mathbf{X}_{\mathrm{seasonal}}^T$. As $g \to 0$, $(1-g) \to 1$, while $\frac{\partial g}{\partial \mathbf{z}_g} = g(1-g) \to 0$.
+
+(3) Applying the vector variance identity $\|\alpha \mathbf{a} + (1-\alpha)\mathbf{b}\|_2^2 = \alpha \|\mathbf{a}\|_2^2 + (1-\alpha)\|\mathbf{b}\|_2^2 - \alpha(1-\alpha)\|\mathbf{a} - \mathbf{b}\|_2^2$ with $\alpha = g(\mathbf{x})$, $\mathbf{a} = \mathbf{e}_{\mathrm{nonlin}}$, and $\mathbf{b} = \mathbf{e}_{\mathrm{lin}}$, taking expectations under the empirical data distribution yields Eq.~\eqref{eq:variance_decomp}. Minimizing the scalar objective $\mathcal{V}(g) = (1-g)^2 \sigma_{\mathrm{lin}}^2 + g^2 \sigma_{\mathrm{nonlin}}^2 + 2g(1-g)\rho \sigma_{\mathrm{lin}}\sigma_{\mathrm{nonlin}}$ over $g \in [0, 1]$ gives the stationary point $g^* = (\sigma_{\mathrm{lin}}^2 - \rho \sigma_{\mathrm{lin}}\sigma_{\mathrm{nonlin}}) / (\sigma_{\mathrm{lin}}^2 + \sigma_{\mathrm{nonlin}}^2 - 2\rho \sigma_{\mathrm{lin}}\sigma_{\mathrm{nonlin}})$, satisfying Eq.~\eqref{eq:bayes_minimax}.
+\end{proof}
+
+%% =========================================================================
+%% 4. B-SPLINE BOUNDARY COLLAPSE AND EXTENDED RANGE ANALYSIS
+%% =========================================================================
+\subsection{Mathematical Analysis of B-Spline Basis Boundary Collapse}\label{subsec:bspline_collapse}
+
+\begin{theorem}[B-Spline Compact Support and Boundary Derivative Collapse]
+\label{thm:bspline_collapse}
+Let $\mathbf{t} = (t_1, t_2, \dots, t_M)$ be a non-decreasing knot sequence in $\mathbb{R}$ with $M = G + p + 1$, where $p \ge 1$ is the spline degree and $G$ is the number of basis functions. Let $B_{i, p}(x)$ denote the $i$-th Cox--de Boor B-spline basis function:
+\begin{align}
+B_{i, 0}(x) &= \begin{cases} 1, & \text{if } t_i \le x < t_{i+1}, \\ 0, & \text{otherwise}, \end{cases} \label{eq:cox_deboor_0} \\
+B_{i, k}(x) &= \frac{x - t_i}{t_{i+k} - t_i} B_{i, k-1}(x) + \frac{t_{i+k+1} - x}{t_{i+k+1} - t_{i+1}} B_{i+1, k-1}(x), \quad 1 \le k \le p. \label{eq:cox_deboor_k}
+\end{align}
+Then:
+\begin{enumerate}
+    \item \textbf{Compact Support}: For all $i \in \{1, \dots, G\}$, $\operatorname{supp}(B_{i, p}) = [t_i, t_{i+p+1}] \subseteq [t_1, t_M]$. For any input $x \notin [t_1, t_M]$:
+    \begin{equation}
+    B_{i, p}(x) = 0, \quad \forall i \in \{1, \dots, G\}.
+    \label{eq:bspline_zero}
+    \end{equation}
+    \item \textbf{Vanishing Derivatives}: The analytical first derivative satisfies:
+    \begin{equation}
+    \frac{d}{dx} B_{i, p}(x) = \frac{p}{t_{i+p} - t_i} B_{i, p-1}(x) - \frac{p}{t_{i+p+1} - t_{i+1}} B_{i+1, p-1}(x) = 0, \quad \forall x \in \mathbb{R} \setminus [t_1, t_M].
+    \label{eq:bspline_deriv_zero}
+    \end{equation}
+    \item \textbf{Collapse to Static SiLU MLP}: In standard B-spline KAN where edge activation is $\phi(x) = w_b \operatorname{SiLU}(x) + \sum_{i=1}^G c_i B_{i, p}(x)$, any input $x \notin [t_1, t_M]$ reduces the edge transformation to a fixed linear scaling of SiLU:
+    \begin{equation}
+    \phi(x) = w_b \operatorname{SiLU}(x) + 0 \equiv w_b \operatorname{SiLU}(x), \quad \frac{\partial \mathcal{L}}{\partial c_i} = \frac{\partial \mathcal{L}}{\partial \phi} B_{i, p}(x) = 0,
+    \label{eq:spline_freezing}
+    \end{equation}
+    freezing all non-linear spline coefficient updates and extinguishing multiresolution learning.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+By induction on $k \in \{0, \dots, p\}$, $B_{i, k}(x) > 0$ strictly if and only if $x \in (t_i, t_{i+k+1})$. Outside $[t_i, t_{i+k+1}]$, $B_{i, k}(x) = 0$ identically. Because $\operatorname{supp}(B_{i, p-1}) = [t_i, t_{i+p}] \subset [t_1, t_M]$ and $\operatorname{supp}(B_{i+1, p-1}) = [t_{i+1}, t_{i+p+1}] \subset [t_1, t_M]$, both terms in Eq.~\eqref{eq:bspline_deriv_zero} vanish identically for all $x \notin [t_1, t_M]$.
+Substituting $B_{i, p}(x) = 0$ into $\phi(x)$ immediately yields Eq.~\eqref{eq:spline_freezing}.
+\end{proof}
+
+%% =========================================================================
+%% 5. ALGORITHM 1: CANONICAL CLPSO SURROGATE PRE-OPTIMIZATION
+%% =========================================================================
+\begin{algorithm}[htbp]
+\caption{Canonical Comprehensive Learning Particle Swarm Optimizer (CLPSO)}
+\label{algo:clpso}
+\begin{algorithmic}[1]
+\Require Swarm population size $N_{\mathrm{swarm}} = 20$, generations $G_{\max} = 10$, refresh gap $m = 3$, acceleration coefficient $c_{\mathrm{CLPSO}} = 1.49618$, Clerc parameter $\phi_{\mathrm{clerc}} = 4.10$, search bounds $[\mathbf{lb}, \mathbf{ub}] \subset \mathbb{R}^D$.
+\Require Objective surrogate fitness function $\mathcal{F}: \mathbb{R}^D \to \mathbb{R}$ evaluated on trailing leak-free surrogate proxy $\mathcal{D}_{\mathrm{sur\_val}}$.
+\Ensure Global optimal hyperparameter vector $\mathbf{g}_{\mathrm{best}} \in \mathbb{R}^D$ and minimum surrogate validation error.
+
+\State Compute Clerc constriction factor: $\chi \leftarrow \frac{2}{|2 - \phi_{\mathrm{clerc}} - \sqrt{\phi_{\mathrm{clerc}}^2 - 4\phi_{\mathrm{clerc}}}|} = 1.05 - 0.5\sqrt{0.41} \approx 0.72984$.
+\State Compute velocity bounds: $\mathbf{v}_{\max} \leftarrow 0.20 \times (\mathbf{ub} - \mathbf{lb})$ and search space diagonal $|\mathcal{L}| \leftarrow \sqrt{\sum_{d=1}^D (ub_d - lb_d)^2}$.
+\State Compute exemplar probabilities: $P_{c, i} \leftarrow 0.05 + 0.45 \cdot \frac{\exp\left(\frac{10(i - 1)}{N_{\mathrm{swarm}} - 1}\right) - 1}{\exp(10) - 1}, \quad \forall i \in \{1, \dots, N_{\mathrm{swarm}}\}$.
+
+\State \textbf{Swarm Initialization ($t = 0$):}
+\For{each particle $i = 1, \dots, N_{\mathrm{swarm}}$}
+    \State Sample position $\mathbf{x}_i^{(0)} \sim \mathcal{U}(\mathbf{lb}, \mathbf{ub})$ and velocity $\mathbf{v}_i^{(0)} \sim \mathcal{U}(-\mathbf{v}_{\max}, \mathbf{v}_{\max})$.
+    \State Evaluate fitness: $f_i^{(0)} \leftarrow \mathcal{F}(\mathbf{x}_i^{(0)})$.
+    \State Set personal best: $\mathbf{p}_{\mathrm{best}, i} \leftarrow \mathbf{x}_i^{(0)}$, $f_{\mathrm{best}, i} \leftarrow f_i^{(0)}$, and stagnation counter $\mathrm{stag}_i \leftarrow 0$.
+\EndFor
+\State Initialize global best: $\mathbf{g}_{\mathrm{best}} \leftarrow \arg\min_{\mathbf{p}_{\mathrm{best}, i}} f_{\mathrm{best}, i}$.
+
+\State \textbf{Initial Exemplar Assignment ($t = 0$):}
+\For{each particle $i = 1, \dots, N_{\mathrm{swarm}}$}
+    \State Assign exemplar vector $\mathbf{f}_i \leftarrow \operatorname{SelectExemplars}(i, P_{c, i}, \{\mathbf{p}_{\mathrm{best}, k}, f_{\mathrm{best}, k}\}_{k=1}^{N_{\mathrm{swarm}}})$.
+\EndFor
+
+\State \textbf{Swarm Optimization Loop:}
+\For{generation $t = 1$ to $G_{\max}$}
+    \State \Comment{\textbf{Step 1: Fitness Evaluation \& Memory Update}}
+    \For{each particle $i = 1, \dots, N_{\mathrm{swarm}}$}
+        \State Evaluate fitness: $f_i^{(t)} \leftarrow \mathcal{F}(\mathbf{x}_i^{(t)})$.
+        \If{$f_i^{(t)} < f_{\mathrm{best}, i}$}
+            \State $\mathbf{p}_{\mathrm{best}, i} \leftarrow \mathbf{x}_i^{(t)}$, \quad $f_{\mathrm{best}, i} \leftarrow f_i^{(t)}$, \quad $\mathrm{stag}_i \leftarrow 0$.
+        \Else
+            \State $\mathrm{stag}_i \leftarrow \mathrm{stag}_i + 1$.
+        \EndIf
+        \If{$f_i^{(t)} < \mathcal{F}(\mathbf{g}_{\mathrm{best}})$}
+            \State $\mathbf{g}_{\mathrm{best}} \leftarrow \mathbf{x}_i^{(t)}$.
+        \EndIf
+    \EndFor
+
+    \State \Comment{\textbf{Step 2: Stagnation Refresh Gap Check}}
+    \For{each particle $i = 1, \dots, N_{\mathrm{swarm}}$}
+        \If{$\mathrm{stag}_i \ge m$}
+            \State $\mathbf{f}_i \leftarrow \operatorname{SelectExemplars}(i, P_{c, i}, \{\mathbf{p}_{\mathrm{best}, k}, f_{\mathrm{best}, k}\}_{k=1}^{N_{\mathrm{swarm}}})$.
+            \State $\mathrm{stag}_i \leftarrow 0$.
+        \EndIf
+    \EndFor
+
+    \State \Comment{\textbf{Step 3: Diversity Telemetry}}
+    \State Compute centroid $\bar{\mathbf{x}} \leftarrow \frac{1}{N_{\mathrm{swarm}}} \sum_{i=1}^{N_{\mathrm{swarm}}} \mathbf{x}_i^{(t)}$ and diversity $\mathcal{D}_{\mathrm{pop}}(t) \leftarrow \frac{1}{N_{\mathrm{swarm}} \cdot |\mathcal{L}|} \sum_{i=1}^{N_{\mathrm{swarm}}} \|\mathbf{x}_i^{(t)} - \bar{\mathbf{x}}\|_2$.
+
+    \State \Comment{\textbf{Step 4: Canonical Single-Exemplar Velocity \& Position Update}}
+    \For{each particle $i = 1, \dots, N_{\mathrm{swarm}}$}
+        \For{dimension $d = 1, \dots, D$}
+            \State Draw random weight: $r_{i, d} \sim \mathcal{U}(0, 1)$.
+            \State Update velocity (single exemplar, zero dual social pull):
+            \State \quad $v_{i, d}^{(t+1)} \leftarrow \chi [ v_{i, d}^{(t)} + c_{\mathrm{CLPSO}} \cdot r_{i, d} \cdot ( p_{\mathrm{best}, f_i(d), d} - x_{i, d}^{(t)} ) ]$.
+            \State Clamp velocity: $v_{i, d}^{(t+1)} \leftarrow \operatorname{clip}(v_{i, d}^{(t+1)}, -v_{\max, d}, v_{\max, d})$.
+            \State Propose position: $x_{\mathrm{prop}} \leftarrow x_{i, d}^{(t)} + v_{i, d}^{(t+1)}$.
+            \If{$x_{\mathrm{prop}} < lb_d$}
+                \State $x_{i, d}^{(t+1)} \leftarrow lb_d$, \quad $v_{i, d}^{(t+1)} \leftarrow 0.0$. \Comment{Boundary damping}
+            \ElsIf{$x_{\mathrm{prop}} > ub_d$}
+                \State $x_{i, d}^{(t+1)} \leftarrow ub_d$, \quad $v_{i, d}^{(t+1)} \leftarrow 0.0$. \Comment{Boundary damping}
+            \Else
+                \State $x_{i, d}^{(t+1)} \leftarrow x_{\mathrm{prop}}$.
+            \EndIf
+        \EndFor
+    \EndFor
+\EndFor
+\State \Return Optimal hyperparameters $\mathbf{x}^* \leftarrow \mathbf{g}_{\mathrm{best}}$ and minimum surrogate MSE.
+
+\Statex
+\Function{SelectExemplars}{$i, P_{c, i}, \{\mathbf{p}_{\mathrm{best}}, f_{\mathrm{best}}\}$}
+    \State Initialize $\mathbf{f} \leftarrow [i, \dots, i]^T \in \mathbb{N}^D$.
+    \For{dimension $d = 1, \dots, D$}
+        \If{$\mathcal{U}(0, 1) < P_{c, i}$}
+            \State Draw candidates $p_1, p_2 \sim \operatorname{UniformWithoutReplacement}(\{1, \dots, N_{\mathrm{swarm}}\}, 2)$.
+            \State $f_d \leftarrow p_1$ \textbf{if} $f_{\mathrm{best}, p_1} \le f_{\mathrm{best}, p_2}$ \textbf{else} $p_2$.
+        \Else
+            \State $f_d \leftarrow i$. \Comment{Self-learning}
+        \EndIf
+    \EndFor
+    \If{$N_{\mathrm{swarm}} > 1$ \textbf{and} $\forall d \in \{1, \dots, D\}, f_d = i$} \Comment{Self-learning guard}
+        \State Pick random dimension $d_{\mathrm{rand}} \in \{1, \dots, D\}$ and $p_1, p_2 \in \{1, \dots, N_{\mathrm{swarm}}\} \setminus \{i\}$.
+        \State $f_{d_{\mathrm{rand}}} \leftarrow p_1$ \textbf{if} $f_{\mathrm{best}, p_1} \le f_{\mathrm{best}, p_2}$ \textbf{else} $p_2$.
+    \EndIf
+    \State \Return $\mathbf{f}$.
+\EndFunction
+\end{algorithmic}
+\end{algorithm}

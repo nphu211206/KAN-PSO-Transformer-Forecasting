@@ -1,0 +1,17 @@
+\begin{table*}[htbp]
+\centering
+\caption{Edge deployment resource profile on NVIDIA Tesla T4 (FP32 weights, single-sample batch $B=1$).}
+\label{tab:edge_profile}
+\begin{tabular}{lccccc}
+\toprule
+Model & Config $(L, H, B_{\\mathrm{tr}})$ & Total Params & Train VRAM (MB) & Infer VRAM $B=1$ (MB) & Latency $B=1$ (ms) \\\\
+\midrule
+pso_tcwavkan & $(336, 720, 32)$ & 863,313 & 54.5 & 4.49 & 1.12 \\
+dlinear & $(336, 720, 32)$ & 485,280 & 37.2 & 3.05 & 0.10 \\
+nlinear & $(336, 720, 32)$ & 242,640 & 26.1 & 2.13 & 0.05 \\
+patchtst & $(336, 720, 32)$ & 1,960,656 & 104.8 & 8.68 & 0.69 \\
+itransformer & $(336, 720, 32)$ & 400,976 & 33.4 & 2.73 & 0.21 \\
+timekan & $(336, 720, 32)$ & 8,089,920 & 385.3 & 32.06 & 2.12 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,21 @@
+\begin{table*}[htbp]
+\centering
+\caption{Paired non-parametric Wilcoxon signed-rank significance tests with Holm-Bonferroni step-down correction against canonical baselines across all 16 canonical configurations.}
+\label{tab:wilcoxon_significance}
+\begin{tabular}{lcccccccc}
+\toprule
+Paired Comparison & $W^+$ & $W^-$ & $z$-stat & Exact $p$ & Asymp. $p$ & Holm $p_{\\mathrm{adj}}$ & Decision & W / D / L \\\\
+\midrule
+PSO-TCWavKAN vs itransformer & 174.0 & 646.0 & -- & 0.00111 & -- & 0.00775 & Reject $H_0$ & 13 / 0 / 27 \\
+PSO-TCWavKAN vs moderntcn & 90.0 & 730.0 & -- & 0.00000 & -- & 0.00003 & Reject $H_0$ & 7 / 0 / 33 \\
+PSO-TCWavKAN vs patchtst & 197.0 & 623.0 & -- & 0.00352 & -- & 0.02112 & Reject $H_0$ & 14 / 0 / 26 \\
+PSO-TCWavKAN vs timekan & 80.0 & 740.0 & -- & 0.00000 & -- & 0.00001 & Reject $H_0$ & 6 / 0 / 34 \\
+PSO-TCWavKAN vs nlinear & 17.0 & 803.0 & -- & 0.00000 & -- & 0.00000 & Reject $H_0$ & 2 / 0 / 38 \\
+PSO-TCWavKAN vs dlinear & 227.0 & 593.0 & -- & 0.01303 & -- & 0.03908 & Reject $H_0$ & 12 / 0 / 28 \\
+PSO-TCWavKAN vs thermal_ode & 144.0 & 486.0 & -- & 0.00427 & -- & 0.02133 & Reject $H_0$ & 10 / 0 / 25 \\
+PSO-TCWavKAN vs random_search & 102.0 & 108.0 & -- & 0.92728 & -- & 0.92728 & Fail to reject & 8 / 0 / 12 \\
+PSO-TCWavKAN vs no_pso & 72.0 & 138.0 & -- & 0.23051 & -- & 0.46103 & Fail to reject & 5 / 0 / 15 \\
+PSO-TCWavKAN vs fedformer & 214.0 & 606.0 & -- & 0.00758 & -- & 0.03034 & Reject $H_0$ & 16 / 0 / 24 \\
+\bottomrule
+\end{tabular}
+\end{table*}

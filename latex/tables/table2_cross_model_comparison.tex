@@ -1,0 +1,21 @@
+\begin{table*}[htbp]
+\centering
+\caption{Cross-model multi-horizon MSE comparison on ETTh1 and ETTh2 ($L=336$). Best result per configuration is in \textbf{bold}; second-best is \underline{underlined}.}
+\label{tab:cross_model_comparison}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{llcccccc}
+\toprule
+Dataset & $(L, H)$ & DLinear & NLinear & PatchTST Lite & B-Spline KAN & TCWavKAN (No PSO) & PSO-TCWavKAN Master \\
+\midrule
+ETTh1 & (336, 96) & \underline{0.0574} & \textbf{0.0537} & 0.0587 & 0.0611 & 0.0619 & 0.0759 \\
+ETTh1 & (336, 192) & 0.0773 & \textbf{0.0694} & 0.0853 & 0.0784 & \underline{0.0767} & 0.0820 \\
+ETTh1 & (336, 336) & 0.1016 & \textbf{0.0813} & 0.1025 & 0.0861 & 0.0900 & \underline{0.0842} \\
+ETTh1 & (336, 720) & 0.1758 & \textbf{0.0800} & 0.1231 & \underline{0.0879} & 0.1242 & 0.1081 \\
+\midrule
+ETTh2 & (336, 96) & \underline{0.1319} & \textbf{0.1299} & 0.1695 & 0.1324 & -- & 0.2685 \\
+ETTh2 & (336, 192) & 0.1757 & \underline{0.1692} & 0.1734 & \textbf{0.1671} & -- & 0.2942 \\
+ETTh2 & (336, 336) & 0.2118 & \textbf{0.1963} & 0.2141 & \underline{0.2029} & -- & 0.2579 \\
+ETTh2 & (336, 720) & 0.2978 & \textbf{0.2258} & 0.2990 & \underline{0.2696} & -- & 0.3065 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
