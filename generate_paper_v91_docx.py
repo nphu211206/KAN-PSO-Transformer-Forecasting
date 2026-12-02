@@ -108,7 +108,7 @@ def add_header_footer(doc):
     header = sec.header
     hp = header.paragraphs[0]
     hp.alignment = WD_ALIGN_PARAGRAPH.RIGHT
-    hrun = hp.add_run("PSO-TCWavKAN for Power Transformer Thermal Dynamics | Neural Computing and Applications")
+    hrun = hp.add_run("PSO-TCWavKAN for Power Transformer Thermal Dynamics")
     hrun.font.name = "Times New Roman"
     hrun.font.size = Pt(8.5)
     hrun.font.italic = True
@@ -187,11 +187,15 @@ def _encode_sub_sup(s):
             if nxt == "{":
                 inner, close_idx = _extract_braced(s, i + 1)
                 clean_inner = _flatten_nested_sub_sup(inner)
-                out.append(f"{_TOK_START}{kind}:{clean_inner}{_TOK_END}")
+                # Map * to Unicode asterisk \u2217 so markdown italic regex never eats it!
+                clean_inner = clean_inner.replace("*", "\u2217")
+                if clean_inner:
+                    out.append(f"{_TOK_START}{kind}:{clean_inner}{_TOK_END}")
                 i = close_idx + 1
                 continue
             elif nxt.isalnum() or nxt in "+-*/()" or ord(nxt) > 127:
-                out.append(f"{_TOK_START}{kind}:{nxt}{_TOK_END}")
+                val = "\u2217" if nxt == "*" else nxt
+                out.append(f"{_TOK_START}{kind}:{val}{_TOK_END}")
                 i += 2
                 continue
         out.append(ch)
@@ -206,6 +210,18 @@ def latex_math_to_unicode(eq):
     # Protect escaped braces and underscores BEFORE stripping macros or sub/sup parsing
     eq = eq.replace(r"\{", _LBRACE).replace(r"\}", _RBRACE).replace(r"\_", _UNDER)
     eq = eq.replace(r"\|", "\u2016")
+
+    # Replace {,} and \% before macro unwrapping
+    eq = eq.replace("{,}", ",")
+    eq = eq.replace(r"\%", "%")
+    eq = eq.replace(r"\argmin", "arg min").replace(r"\argmax", "arg max")
+    eq = eq.replace(r"\arg\min", "arg min").replace(r"\arg\max", "arg max")
+    eq = eq.replace(r"\min", "min").replace(r"\max", "max")
+    eq = eq.replace(r"\clip", "clip").replace(r"\operatorname{clip}", "clip")
+    eq = eq.replace(r"\det", "det").replace(r"\operatorname{det}", "det")
+    eq = eq.replace(r"\leftarrow", " \u2190 ").replace(r"\to", " \u2192 ")
+    eq = eq.replace(r"\sim", " ~ ")
+    eq = eq.replace(r"\mathcal{U}", "U")
 
     # Convert degrees Celsius BEFORE stripping \mathrm/\text
     for deg_pat in [
@@ -223,6 +239,11 @@ def latex_math_to_unicode(eq):
         eq = eq.replace(delim, delim[-1] if delim[-1] != "." else "")
     eq = eq.replace(r"\lfloor", "\u230a").replace(r"\rfloor", "\u230b")
     eq = re.sub(r"\\(?:left|right)(?![a-zA-Z])", "", eq)
+
+    # Sanitize any accidental leading tab escapes or bare ext macros
+    eq = eq.replace("\t", " ")
+    eq = re.sub(r"\bext\{", r"text{", eq)
+    eq = re.sub(r"\\?text\{([^{}]+)\}", r"\1", eq)
 
     # Balanced-brace macro unwrapping (looped to fixed point for nested fractions/accents)
     for _ in range(6):
@@ -247,6 +268,8 @@ def latex_math_to_unicode(eq):
     # Blackboard bold & calligraphic fonts (Times New Roman / Cambria Math BMP-safe!)
     eq = eq.replace(r"\mathcal{O}", "O").replace(r"\mathcal{L}", "\u2112")
     eq = eq.replace(r"\mathcal{F}", "F").replace(r"\mathcal{K}", "K").replace(r"\mathcal{S}", "S")
+    eq = eq.replace(r"\mathcal{T}", "T").replace(r"\mathcal{D}", "D")
+    eq = re.sub(r"\\mathcal\{([^}]+)\}", r"\1", eq)
     eq = eq.replace(r"\mathbb{R}", "\u211d").replace(r"\mathbb{C}", "\u2102")
 
     # Standard operators and Greek/math symbols (ordered longest-first to avoid prefix shadowing)
@@ -339,32 +362,37 @@ def format_equation_text(raw_eq):
 def _add_styled_run_with_subsup(paragraph, text, base_font, base_size, base_color,
                                 is_bold=False, is_italic=False, is_underline=False):
     """Emits runs for plain text containing structured SUB/SUP tokens."""
-    tok_pat = re.compile(rf"({_TOK_START}(?:SUP|SUB):[^{_TOK_END}]+{_TOK_END})")
+    tok_pat = re.compile(rf"({_TOK_START}(?:SUP|SUB):[^{_TOK_END}]*{_TOK_END})")
     for part in tok_pat.split(text):
         if not part:
             continue
         if part.startswith(_TOK_START) and part.endswith(_TOK_END):
             inner = part[len(_TOK_START):-len(_TOK_END)]
-            kind, val = inner.split(":", 1)
-            r = paragraph.add_run(val)
-            r.font.name = base_font
-            r.font.size = Pt(base_size)
-            r.font.bold = is_bold
-            r.font.italic = is_italic
-            r.font.underline = is_underline
-            r.font.color.rgb = RGBColor(*base_color)
-            if kind == "SUP":
-                r.font.superscript = True
-            else:
-                r.font.subscript = True
+            if ":" in inner:
+                kind, val = inner.split(":", 1)
+                if not val:
+                    continue
+                r = paragraph.add_run(val)
+                r.font.name = base_font
+                r.font.size = Pt(base_size)
+                r.font.bold = is_bold
+                r.font.italic = is_italic
+                r.font.underline = is_underline
+                r.font.color.rgb = RGBColor(*base_color)
+                if kind == "SUP":
+                    r.font.superscript = True
+                else:
+                    r.font.subscript = True
         else:
-            r = paragraph.add_run(part)
-            r.font.name = base_font
-            r.font.size = Pt(base_size)
-            r.font.bold = is_bold
-            r.font.italic = is_italic
-            r.font.underline = is_underline
-            r.font.color.rgb = RGBColor(*base_color)
+            clean_part = part.replace(_TOK_START, "").replace(_TOK_END, "")
+            if clean_part:
+                r = paragraph.add_run(clean_part)
+                r.font.name = base_font
+                r.font.size = Pt(base_size)
+                r.font.bold = is_bold
+                r.font.italic = is_italic
+                r.font.underline = is_underline
+                r.font.color.rgb = RGBColor(*base_color)
 
 
 def add_formatted_runs(paragraph, text, base_font="Times New Roman", base_size=11,
@@ -417,21 +445,89 @@ def _get_table_layout_profile(parsed_rows):
     """Returns (col_widths_inches_sum_6_5, font_size_pt, lr_pad_dxa) tailored per table."""
     num_cols = max(len(r) for r in parsed_rows)
     header = " | ".join(parsed_rows[0])
-    if num_cols == 9 and "Seed MSEs" in header:  # Table 1
-        return [0.46, 0.34, 0.34, 0.40, 0.90, 0.90, 1.56, 0.54, 1.06], 7.8, 45
-    if num_cols == 8 and "DLinear" in header:  # Table 2
-        return [0.46, 0.56, 0.88, 0.88, 0.92, 0.92, 0.94, 0.94], 7.5, 36
-    if num_cols == 9 and "Paired Comparison" in header:  # Table 3
-        return [1.62, 0.44, 0.44, 0.50, 0.56, 0.60, 0.62, 1.06, 0.66], 7.8, 45
-    if num_cols == 5 and "Ablation Variant" in header:  # Table 4
-        return [2.40, 1.15, 1.15, 0.85, 0.95], 8.5, 65
-    if num_cols == 6 and "Total Params" in header:  # Table 5
-        return [1.25, 1.35, 0.95, 1.05, 0.95, 0.95], 8.2, 55
-    if num_cols == 6 and "Feature / Criterion" in header:  # Table 6
-        return [1.10, 1.00, 1.02, 1.00, 1.10, 1.28], 8.0, 55
+    if num_cols == 11 and ("Mean MSE" in header or "H = 96" in header):  # Tables 1 & 2 (11-model benchmarks)
+        return [1.10, 0.49, 0.49, 0.49, 0.49, 0.49, 0.49, 0.49, 0.49, 0.74, 0.74], 6.5, 25
+    if num_cols == 9 and ("Comparator Baseline" in header or "Decision" in header or "Paired Comparison" in header):  # Table 3 (Hypothesis)
+        return [1.50, 0.35, 0.45, 0.45, 0.60, 0.60, 0.70, 1.15, 0.70], 7.5, 35
+    if num_cols == 6 and "Ablation Variant" in header:  # Table 4 (Ablation)
+        return [1.40, 2.10, 0.95, 0.95, 0.60, 0.50], 8.0, 45
+    if num_cols == 7 and ("Total Parameters" in header or "Theoretical MACs" in header or "Total Params" in header):  # Table 5 (Hardware)
+        return [1.25, 0.85, 0.95, 0.85, 0.85, 0.90, 0.85], 7.8, 35
+    if num_cols == 7 and ("Paradigm" in header or "Representation Basis" in header or "Feature / Criterion" in header):  # Table 6 (Taxonomy)
+        return [0.80, 1.00, 1.05, 0.95, 0.95, 0.95, 0.80], 7.5, 35
     # Generic fallback proportional to content width
     w = 6.50 / max(num_cols, 1)
-    return [w] * num_cols, 8.2, 60
+    return [w] * num_cols, 8.0, 40
+
+
+def format_algorithm_block(doc, code_lines):
+    """Formats an Algorithm block as a publication-grade float matching Springer Nature typography."""
+    tbl = doc.add_table(rows=1, cols=1)
+    tbl.alignment = WD_TABLE_ALIGNMENT.CENTER
+    set_table_fixed_layout(tbl, [6.50])
+    set_row_cant_split(tbl.rows[0])
+    cell = tbl.rows[0].cells[0]
+    set_cell_margins(cell, top=70, bottom=70, left=110, right=110)
+    set_cell_shading(cell, "FAFAFA")
+    tcPr = cell._tc.get_or_add_tcPr()
+    tcPr.append(
+        parse_xml(
+            f'<w:tcBorders {nsdecls("w")}>'
+            f'  <w:top w:val="single" w:sz="12" w:space="0" w:color="000000"/>'
+            f'  <w:left w:val="none"/>'
+            f'  <w:bottom w:val="single" w:sz="12" w:space="0" w:color="000000"/>'
+            f'  <w:right w:val="none"/>'
+            f"</w:tcBorders>"
+        )
+    )
+
+    first_p = cell.paragraphs[0]
+    is_first = True
+
+    for line_idx, cl in enumerate(code_lines):
+        cl_str = cl.strip()
+        if not cl_str:
+            continue
+
+        p = first_p if is_first else cell.add_paragraph()
+        is_first = False
+
+        p.paragraph_format.line_spacing = 1.10
+        p.paragraph_format.space_before = Pt(0)
+        p.paragraph_format.space_after = Pt(2)
+
+        if cl_str.startswith("Algorithm "):
+            p.paragraph_format.space_before = Pt(2)
+            p.paragraph_format.space_after = Pt(5)
+            add_formatted_runs(p, f"**{cl_str}**", base_font="Times New Roman", base_size=10.5,
+                               base_color=(0, 32, 96), is_bold=True)
+            p_border = parse_xml(
+                f'<w:pBdr {nsdecls("w")}><w:bottom w:val="single" w:sz="6" w:space="3" w:color="000000"/></w:pBdr>'
+            )
+            p._p.get_or_add_pPr().append(p_border)
+        elif cl_str.startswith("Require:") or cl_str.startswith("Ensure:"):
+            colon_idx = cl_str.find(":")
+            label = cl_str[:colon_idx + 1]
+            content = cl_str[colon_idx + 1:].strip()
+            p.paragraph_format.left_indent = Inches(0.18)
+            p.paragraph_format.first_line_indent = Inches(-0.18)
+            add_formatted_runs(p, f"**{label}** {content}", base_font="Times New Roman", base_size=9.2)
+        else:
+            l_spaces = len(cl) - len(cl.lstrip(" "))
+            step_match = re.match(r"^(\s*\d+[:.])\s*(.*)", cl)
+            if step_match:
+                step_num = step_match.group(1).strip()
+                step_body = step_match.group(2).strip()
+                indent_in = 0.22 + max(0, (l_spaces - 1) // 2) * 0.15
+                p.paragraph_format.left_indent = Inches(indent_in + 0.22)
+                p.paragraph_format.first_line_indent = Inches(-0.22)
+                formatted_body = re.sub(r"\b(for|to|do:|if|then:|else:|return)\b", r"**\1**", step_body)
+                add_formatted_runs(p, f"**{step_num}** {formatted_body}", base_font="Times New Roman", base_size=9.0)
+            else:
+                indent_in = 0.44 + max(0, l_spaces // 2) * 0.15
+                p.paragraph_format.left_indent = Inches(indent_in)
+                formatted_body = re.sub(r"\b(for|to|do:|if|then:|else:|return)\b", r"**\1**", cl_str)
+                add_formatted_runs(p, formatted_body, base_font="Times New Roman", base_size=9.0)
 
 
 def build_manuscript():
@@ -440,6 +536,26 @@ def build_manuscript():
 
     with open(md_path, encoding="utf-8") as f:
         md_text = f.read()
+
+    # Sanitize escaped control chars that originated from Python string escaping
+    md_text = (
+        md_text
+        .replace("\x07lpha", "\\alpha")
+        .replace("\x07pprox", "\\approx")
+        .replace("\x0crac", "\\frac")
+        .replace("\t" + "ext", "\\text")
+        .replace("\t" + "o ", "\\to ")
+        .replace("\t" + "imes", "\\times")
+        .replace("\t" + "au", "\\tau")
+        .replace("\t" + "heta", "\\theta")
+        .replace("\r" + "ho", "\\rho")
+    )
+    md_text = re.sub(r"\bext\{", r"text{", md_text)
+    md_text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", md_text)
+    md_text = md_text.replace(r"\%", "%")
+    md_text = md_text.replace("{,}", ",")
+    md_text = md_text.replace(r"\min", "min")
+    md_text = md_text.replace(r"\max", "max")
 
     lines = md_text.split("\n")
     doc = docx.Document()
@@ -625,36 +741,39 @@ def build_manuscript():
                 i += 1
 
             if code_lines:
-                tbl = doc.add_table(rows=1, cols=1)
-                tbl.alignment = WD_TABLE_ALIGNMENT.CENTER
-                set_table_fixed_layout(tbl, [6.50])
-                set_row_cant_split(tbl.rows[0])
-                cell = tbl.rows[0].cells[0]
-                set_cell_margins(cell, top=90, bottom=90, left=130, right=130)
-                set_cell_shading(cell, "F8FAFC")
-                tcPr = cell._tc.get_or_add_tcPr()
-                tcPr.append(
-                    parse_xml(
-                        f'<w:tcBorders {nsdecls("w")}>'
-                        f'  <w:top w:val="single" w:sz="12" w:space="0" w:color="1A365D"/>'
-                        f'  <w:left w:val="none"/>'
-                        f'  <w:bottom w:val="single" w:sz="12" w:space="0" w:color="1A365D"/>'
-                        f'  <w:right w:val="none"/>'
-                        f"</w:tcBorders>"
+                if any(cl.strip().startswith("Algorithm ") for cl in code_lines):
+                    format_algorithm_block(doc, code_lines)
+                else:
+                    tbl = doc.add_table(rows=1, cols=1)
+                    tbl.alignment = WD_TABLE_ALIGNMENT.CENTER
+                    set_table_fixed_layout(tbl, [6.50])
+                    set_row_cant_split(tbl.rows[0])
+                    cell = tbl.rows[0].cells[0]
+                    set_cell_margins(cell, top=90, bottom=90, left=130, right=130)
+                    set_cell_shading(cell, "F8FAFC")
+                    tcPr = cell._tc.get_or_add_tcPr()
+                    tcPr.append(
+                        parse_xml(
+                            f'<w:tcBorders {nsdecls("w")}>'
+                            f'  <w:top w:val="single" w:sz="12" w:space="0" w:color="1A365D"/>'
+                            f'  <w:left w:val="none"/>'
+                            f'  <w:bottom w:val="single" w:sz="12" w:space="0" w:color="1A365D"/>'
+                            f'  <w:right w:val="none"/>'
+                            f"</w:tcBorders>"
+                        )
                     )
-                )
-                first_p = cell.paragraphs[0]
-                for c_idx, cl in enumerate(code_lines):
-                    p = first_p if c_idx == 0 else cell.add_paragraph()
-                    p.paragraph_format.space_before = Pt(0)
-                    p.paragraph_format.space_after = Pt(1)
-                    p.paragraph_format.line_spacing = 1.05
-                    run = p.add_run(cl)
-                    run.font.name = "Consolas"
-                    run.font.size = Pt(8.0)
-                    if cl.startswith("Algorithm ") or cl.startswith("Require") or cl.startswith("Ensure"):
-                        run.font.bold = True
-                        run.font.color.rgb = RGBColor(0x1A, 0x36, 0x5D)
+                    first_p = cell.paragraphs[0]
+                    for c_idx, cl in enumerate(code_lines):
+                        p = first_p if c_idx == 0 else cell.add_paragraph()
+                        p.paragraph_format.space_before = Pt(0)
+                        p.paragraph_format.space_after = Pt(1)
+                        p.paragraph_format.line_spacing = 1.05
+                        run = p.add_run(cl)
+                        run.font.name = "Consolas"
+                        run.font.size = Pt(8.0)
+                        if cl.startswith("Algorithm ") or cl.startswith("Require") or cl.startswith("Ensure"):
+                            run.font.bold = True
+                            run.font.color.rgb = RGBColor(0x1A, 0x36, 0x5D)
                 after_block = True
             continue
 

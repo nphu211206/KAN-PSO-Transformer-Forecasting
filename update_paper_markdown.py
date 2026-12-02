@@ -171,7 +171,7 @@ def build_table5_md():
         ("nlinear", "NLinear"),
         ("patchtst_lite", "PatchTST Lite"),
         ("bspline_kan", "B-Spline KAN"),
-        ("tcwavkan_master", "**PSO-TCWavKAN Master**"),
+        ("pso_tcwavkan", "**PSO-TCWavKAN Master**"),
     ]
     lines = [
         r"| Model | Config $(L, H, B_{\mathrm{tr}})$ | Total Params | Train VRAM (MB) | Infer VRAM $B=1$ (MB) | Latency $B=1$ (ms) |",
@@ -185,7 +185,7 @@ def build_table5_md():
         tv_str = f"{float(r0.peak_train_vram_mb):.3f} / {float(r1.peak_train_vram_mb):.3f}"
         iv_str = f"{float(r0.peak_infer_vram_b1_mb):.3f} / {float(r1.peak_infer_vram_b1_mb):.3f}"
         lt_str = f"{float(r0.infer_latency_b1_ms_mean):.2f} / {float(r1.infer_latency_b1_ms_mean):.2f}"
-        if m_key == "tcwavkan_master":
+        if m_key == "pso_tcwavkan":
             p_str, tv_str, iv_str, lt_str = f"**{p_str}**", f"**{tv_str}**", f"**{iv_str}**", f"**{lt_str}**"
         lines.append(f"| {m_label} | (96, 96, 128) / (336, 720, 32) | {p_str} | {tv_str} | {iv_str} | {lt_str} |")
     return "\n".join(lines)

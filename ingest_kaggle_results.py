@@ -367,7 +367,15 @@ def execute_pipeline(args):
             print(f"[INGEST-VERIFY] Verified {fpath}")
 
         pred_dir = os.path.join("predictions")
-        npz_files = [f for f in os.listdir(pred_dir) if f.endswith(".npz")] if os.path.exists(pred_dir) else []
+        npz_files = (
+            [
+                f
+                for f in os.listdir(pred_dir)
+                if f.endswith(".npz") and (f.startswith("ETTh") or f.startswith("ground_truth"))
+            ]
+            if os.path.exists(pred_dir)
+            else []
+        )
         print(f"[INGEST-VERIFY] Validated {len(npz_files)} prediction/ground-truth NPZ files in {pred_dir}.")
         if len(npz_files) != 144:
             raise ValueError(f"Expected 144 Option A NPZ files in predictions/, found {len(npz_files)}")
